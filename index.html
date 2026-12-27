@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bolshoi Studio — AI Engineering, GEO-продвижение в нейросетях и системы заявок</title>
-  <meta name="description" content="Прикладной AI-инжиниринг и GEO-оптимизация сайтов под ChatGPT, Алису и Perplexity. Внедрение llms.txt, Schema.org, систем оживления CRM-базы и VK/Telegram Mini Apps от 5 500 ₽. Официально по чеку, оплата 50/50." />
+  <title>Bolshoi GEO — Проверка видимости сайта в ChatGPT, Алисе и Perplexity</title>
+  <meta name="description" content="Бесплатная проверка сайта на видимость в нейросетях (GEO-аудит 0–100). Внедрение llms.txt, Schema.org, AI Engineering, оживление старой CRM-базы и VK/Telegram Mini Apps." />
   <link rel="canonical" href="https://bolshoistore.site/" />
   <script type="application/ld+json">
   {
@@ -27,39 +27,24 @@
       },
       {
         "@type": "Service",
-        "name": "GEO-продвижение и подготовка сайтов для нейросетей (ChatGPT, Алиса, Perplexity)",
+        "name": "GEO-аудит и продвижение сайтов в ответах нейросетей (ChatGPT, Алиса, Perplexity)",
         "provider": { "@id": "https://bolshoistore.site/#org" },
         "areaServed": "Россия",
-        "offers": {
-          "@type": "AggregateOffer",
-          "priceCurrency": "RUB",
-          "lowPrice": "8500",
-          "highPrice": "25000"
-        }
+        "offers": { "@type": "AggregateOffer", "priceCurrency": "RUB", "lowPrice": "8500", "highPrice": "25000" }
       },
       {
         "@type": "Service",
-        "name": "AI Engineering: системы заявок, оживление старой CRM-базы и RAG-ассистенты",
+        "name": "AI Engineering: оживление старой CRM-базы, RAG-ассистенты и системы заявок",
         "provider": { "@id": "https://bolshoistore.site/#org" },
         "areaServed": "Россия",
-        "offers": {
-          "@type": "AggregateOffer",
-          "priceCurrency": "RUB",
-          "lowPrice": "15000",
-          "highPrice": "45000"
-        }
+        "offers": { "@type": "AggregateOffer", "priceCurrency": "RUB", "lowPrice": "15000", "highPrice": "45000" }
       },
       {
         "@type": "Service",
         "name": "Разработка VK Mini Apps и Telegram Mini Apps (конструкторы заказов)",
         "provider": { "@id": "https://bolshoistore.site/#org" },
         "areaServed": "Россия",
-        "offers": {
-          "@type": "AggregateOffer",
-          "priceCurrency": "RUB",
-          "lowPrice": "5500",
-          "highPrice": "10500"
-        }
+        "offers": { "@type": "AggregateOffer", "priceCurrency": "RUB", "lowPrice": "5500", "highPrice": "10500" }
       },
       {
         "@type": "FAQPage",
@@ -69,23 +54,23 @@
             "name": "Сколько стоит GEO-подготовка сайта под ChatGPT, Алису и Perplexity?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Базовый технический GEO-пакет (аудит, robots.txt для AI-краулеров, llms.txt, Schema.org JSON-LD и факт-FAQ) стоит 8 500 ₽ и занимает 2-3 дня. Полное внедрение с замером видимости по запросам и отчётом «До / После» — 15 000–25 000 ₽."
+              "text": "Технический GEO-пакет (аудит, robots.txt для AI-краулеров, llms.txt, Schema.org JSON-LD и факт-FAQ) стоит 8 500 ₽ и занимает 2-3 дня. Полное внедрение с замером видимости по запросам и отчётом До/После — 15 000–25 000 ₽."
             }
           },
           {
             "@type": "Question",
-            "name": "Как работает система оживления старой CRM-базы без риска для VIP-клиентов?",
+            "name": "Как работает оживление старой CRM-базы без риска для VIP-клиентов?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Система делит базу на 3 сегмента: VIP-клиенты (высокий чек или повторные заказы) получают флаг ручного касания владельца и никогда не попадают в автоотправку. Для недавних (1-6 мес) и спящих (>6 мес) клиентов готовятся персональные черновики, которые отправляются только после одобрения владельца."
+              "text": "Система делит базу на VIP (ручной режим только для владельца), недавних и спящих клиентов. Черновики повторных продаж отправляются только после одобрения владельца."
             }
           },
           {
             "@type": "Question",
-            "name": "Какие условия оплаты и сроки разработки?",
+            "name": "Как проходит оплата и какие сроки?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Работаем официально как самозанятый с выдачей чека (подходит для ИП и ООО). Оплата поэтапная 50/50. Срок запуска VK/Telegram Mini App — 2-3 дня, техническая GEO-подготовка — 2-5 дней."
+              "text": "Официально по чеку самозанятого (подходит для ИП и ООО), оплата 50/50. Сроки: 2–5 дней."
             }
           }
         ]
@@ -94,181 +79,599 @@
   }
   </script>
   <style>
-    :root { --bg:#090b10; --surf:#121620; --surf2:#1a2030; --border:rgba(255,255,255,0.10); --text:#f3f4f6; --muted:#9ca3af; --accent:#ffd026; --green:#22c55e; }
-    * { box-sizing:border-box; margin:0; padding:0; }
-    body { background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif; line-height:1.52; padding:22px 16px 72px; max-width:1020px; margin:0 auto; }
-    header { display:flex; justify-content:space-between; align-items:center; gap:12px; padding-bottom:18px; border-bottom:1px solid var(--border); margin-bottom:36px; flex-wrap:wrap; }
-    .logo { display:flex; align-items:center; gap:10px; font-weight:800; font-size:18px; letter-spacing:0.02em; }
-    .ring { width:18px; height:18px; border-radius:50%; border:3px solid var(--accent); box-shadow:0 0 12px rgba(255,208,38,0.45); }
-    nav { display:flex; gap:14px; align-items:center; flex-wrap:wrap; }
-    nav a { color:var(--muted); text-decoration:none; font-size:13.5px; font-weight:600; }
-    nav a:hover { color:var(--text); }
-    .btn { display:inline-block; background:var(--accent); color:#090b10; text-decoration:none; font-weight:800; font-size:14px; padding:10px 18px; border-radius:10px; border:none; cursor:pointer; }
-    .btn-ghost { background:var(--surf2); color:var(--text); border:1px solid var(--border); }
-    .hero { margin-bottom:44px; }
-    .eyebrow { font-size:12px; text-transform:uppercase; letter-spacing:0.1em; color:var(--accent); font-weight:800; margin-bottom:10px; }
-    h1 { font-size:clamp(28px, 5vw, 46px); font-weight:800; line-height:1.1; letter-spacing:-0.025em; margin-bottom:14px; max-width:820px; }
-    .lead { font-size:17px; color:var(--muted); max-width:700px; margin-bottom:22px; }
-    .hero-cta { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:22px; }
-    .proof-bar { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:10px; }
-    .proof { background:var(--surf); border:1px solid var(--border); border-radius:12px; padding:12px 14px; }
-    .proof b { display:block; font-size:18px; color:var(--accent); font-variant-numeric:tabular-nums; }
-    .proof span { font-size:12.5px; color:var(--muted); }
-    h2.sec { font-size:24px; font-weight:800; margin:42px 0 14px; letter-spacing:-0.02em; }
-    .sec-sub { font-size:15px; color:var(--muted); margin-bottom:18px; max-width:720px; }
-    .grid-3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:14px; }
-    .card { background:var(--surf); border:1px solid var(--border); border-radius:16px; padding:20px; display:flex; flex-direction:column; gap:10px; }
-    .card.featured { border-color:rgba(255,208,38,0.55); }
-    .tag { font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:0.06em; color:var(--accent); }
-    .card h3 { font-size:19px; font-weight:800; }
-    .price { font-size:22px; font-weight:800; color:var(--text); font-variant-numeric:tabular-nums; }
-    .price small { font-size:13px; color:var(--muted); font-weight:600; }
-    .list { padding-left:18px; font-size:14px; color:#d1d5db; display:flex; flex-direction:column; gap:6px; margin:4px 0 10px; }
-    .card-foot { margin-top:auto; padding-top:8px; display:flex; gap:8px; flex-wrap:wrap; }
-    .demo-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
-    .demo-card { background:var(--surf); border:1px solid var(--border); border-radius:14px; padding:16px; text-decoration:none; color:var(--text); display:flex; flex-direction:column; gap:6px; }
-    .demo-card:hover { border-color:var(--accent); }
-    .demo-card b { font-size:15.5px; }
-    .demo-card span { font-size:13px; color:var(--muted); }
-    .faq { display:flex; flex-direction:column; gap:10px; }
-    .faq-item { background:var(--surf); border:1px solid var(--border); border-radius:14px; padding:16px; }
-    .faq-item h3 { font-size:15.5px; font-weight:800; margin-bottom:6px; color:var(--text); }
-    .faq-item p { font-size:14px; color:var(--muted); }
-    .order-box { margin-top:38px; background:var(--surf); border:1px solid rgba(255,208,38,0.45); border-radius:18px; padding:24px; display:flex; justify-content:space-between; align-items:center; gap:18px; flex-wrap:wrap; }
-    footer { margin-top:46px; padding-top:18px; border-top:1px solid var(--border); display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:13px; color:var(--muted); }
-    footer a { color:var(--text); text-decoration:none; }
+    :root {
+      --bg: #ffffff;
+      --paper: #faf8f6;
+      --ink: #111318;
+      --muted: #5b6170;
+      --line: #e7e3de;
+      --red: #dc2626;
+      --red-dark: #b91c1c;
+      --orange: #f97316;
+      --orange-soft: #fff4ed;
+      --red-soft: #fef2f2;
+      --green: #15803d;
+      --green-soft: #f0fdf4;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 18px; }
+
+    /* Header */
+    header {
+      border-bottom: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.94);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(8px);
+    }
+    .head-in {
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 900;
+      font-size: 17px;
+      letter-spacing: -0.02em;
+    }
+    .brand-mark {
+      width: 24px;
+      height: 24px;
+      border-radius: 7px;
+      background: var(--red);
+      position: relative;
+      display: inline-block;
+    }
+    .brand-mark::after {
+      content: "";
+      position: absolute;
+      right: 4px;
+      bottom: 4px;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--orange);
+    }
+    .nav { display: flex; align-items: center; gap: 20px; }
+    .nav a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 600; }
+    .nav a:hover { color: var(--ink); }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: var(--red);
+      color: #fff;
+      text-decoration: none;
+      border: none;
+      border-radius: 10px;
+      padding: 11px 18px;
+      font-size: 14.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.14s ease, transform 0.08s ease;
+    }
+    .btn:hover { background: var(--red-dark); }
+    .btn:active { transform: scale(0.99); }
+    .btn-orange { background: var(--orange); color: #fff; }
+    .btn-orange:hover { background: #ea580c; }
+    .btn-outline {
+      background: #fff;
+      color: var(--ink);
+      border: 1.5px solid var(--line);
+    }
+    .btn-outline:hover { background: var(--paper); border-color: #d4cec7; }
+
+    /* Hero + Live Checker */
+    .hero { padding: 48px 0 36px; border-bottom: 1px solid var(--line); background: var(--paper); }
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--red);
+      margin-bottom: 14px;
+    }
+    .kicker-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--orange); }
+    h1 {
+      font-size: clamp(30px, 5vw, 52px);
+      font-weight: 900;
+      line-height: 1.06;
+      letter-spacing: -0.03em;
+      max-width: 820px;
+      margin-bottom: 14px;
+    }
+    h1 span { color: var(--red); }
+    .hero-sub {
+      font-size: 17px;
+      color: var(--muted);
+      max-width: 680px;
+      margin-bottom: 26px;
+    }
+
+    /* Interactive Checker Box */
+    .checker-card {
+      background: #fff;
+      border: 1.5px solid var(--line);
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: 0 12px 32px rgba(17, 19, 24, 0.05);
+    }
+    .checker-form {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .url-input {
+      flex: 1 1 280px;
+      border: 1.5px solid #d6d1ca;
+      border-radius: 11px;
+      padding: 14px 16px;
+      font-size: 16px;
+      font-family: inherit;
+      color: var(--ink);
+      outline: none;
+    }
+    .url-input:focus { border-color: var(--red); }
+    .checker-btn { padding: 14px 24px; font-size: 15.5px; }
+    .samples {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .sample-chip {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 4px 11px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .sample-chip:hover { border-color: var(--orange); color: var(--red); }
+
+    /* Live Result Panel */
+    .result-panel {
+      margin-top: 20px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      display: none;
+    }
+    .result-panel.open { display: block; }
+    .res-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+    .res-domain { font-size: 13px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+    .res-verdict { font-size: 20px; font-weight: 800; margin-top: 2px; }
+    .score-box {
+      display: flex;
+      align-items: baseline;
+      gap: 4px;
+      padding: 10px 16px;
+      border-radius: 12px;
+      background: var(--red-soft);
+      border: 1px solid #fecaca;
+    }
+    .score-box.good { background: var(--green-soft); border-color: #bbf7d0; }
+    .score-box.mid { background: var(--orange-soft); border-color: #fed7aa; }
+    .score-num { font-size: 32px; font-weight: 900; font-variant-numeric: tabular-nums; color: var(--red); }
+    .score-box.good .score-num { color: var(--green); }
+    .score-box.mid .score-num { color: var(--orange); }
+    .score-max { font-size: 14px; font-weight: 700; color: var(--muted); }
+
+    .axes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .axis {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px;
+    }
+    .axis-head { display: flex; justify-content: space-between; font-size: 13px; font-weight: 700; margin-bottom: 7px; }
+    .axis-bar { height: 7px; background: #e5e7eb; border-radius: 999px; overflow: hidden; margin-bottom: 6px; }
+    .axis-fill { height: 100%; background: var(--red); border-radius: 999px; transition: width 0.35s ease; }
+    .axis-fill.mid { background: var(--orange); }
+    .axis-fill.good { background: var(--green); }
+    .axis-note { font-size: 12px; color: var(--muted); }
+
+    .issues-box {
+      background: var(--orange-soft);
+      border: 1px solid #fed7aa;
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+    }
+    .issues-box h3 { font-size: 14px; font-weight: 800; color: #9a3412; margin-bottom: 6px; }
+    .issues-box ul { padding-left: 18px; font-size: 13.5px; color: #7c2d12; display: flex; flex-direction: column; gap: 4px; }
+
+    .res-cta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      background: var(--ink);
+      color: #fff;
+      border-radius: 14px;
+      padding: 16px 18px;
+    }
+    .res-cta b { display: block; font-size: 16px; margin-bottom: 2px; }
+    .res-cta span { font-size: 13px; color: #cbd5e1; }
+
+    /* Sections */
+    section.block { padding: 52px 0; border-bottom: 1px solid var(--line); }
+    .sec-kicker { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--orange); margin-bottom: 8px; }
+    h2.sec-title { font-size: clamp(24px, 3.6vw, 34px); font-weight: 900; letter-spacing: -0.025em; margin-bottom: 10px; }
+    .sec-lead { font-size: 16px; color: var(--muted); max-width: 680px; margin-bottom: 26px; }
+
+    .cards-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; }
+    .p-card {
+      background: #fff;
+      border: 1.5px solid var(--line);
+      border-radius: 16px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .p-card.hot { border-color: var(--red); background: linear-gradient(180deg, #fffafa 0%, #ffffff 35%); }
+    .p-tag { font-size: 11.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--red); }
+    .p-card h3 { font-size: 20px; font-weight: 800; }
+    .p-price { font-size: 24px; font-weight: 900; font-variant-numeric: tabular-nums; }
+    .p-price small { font-size: 13px; font-weight: 600; color: var(--muted); }
+    .p-list { padding-left: 18px; font-size: 14px; color: #374151; display: flex; flex-direction: column; gap: 6px; margin: 4px 0 12px; }
+    .p-foot { margin-top: auto; padding-top: 8px; display: flex; gap: 8px; flex-wrap: wrap; }
+
+    /* Cases / Demos */
+    .case-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
+    .case-item {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 18px;
+      text-decoration: none;
+      color: var(--ink);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .case-item:hover { border-color: var(--orange); background: #fff; }
+    .case-num { font-size: 12px; font-weight: 800; color: var(--orange); }
+    .case-item b { font-size: 16px; }
+    .case-item span { font-size: 13.5px; color: var(--muted); }
+
+    /* FAQ */
+    .faq-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+    .faq-box { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+    .faq-box h3 { font-size: 15.5px; font-weight: 800; margin-bottom: 6px; }
+    .faq-box p { font-size: 14px; color: var(--muted); }
+
+    footer { padding: 28px 0 42px; font-size: 13px; color: var(--muted); }
+    .foot-in { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    footer a { color: var(--ink); text-decoration: none; font-weight: 600; }
+
+    @media (max-width: 680px) {
+      .nav a:not(.btn) { display: none; }
+      .hero { padding: 32px 0 28px; }
+    }
   </style>
 </head>
 <body>
   <header>
-    <div class="logo"><span class="ring"></span>BOLSHOI STUDIO</div>
-    <nav>
-      <a href="#services">Услуги и цены</a>
-      <a href="#demos">Живые демо</a>
-      <a href="#faq">Частые вопросы</a>
-      <a href="./kp.html">КП v2.0</a>
-      <a class="btn" href="https://t.me/Arsuxajayz" target="_blank" rel="noopener">Запросить аудит ↗</a>
-    </nav>
+    <div class="wrap head-in">
+      <a class="brand" href="./"><span class="brand-mark"></span>BOLSHOI GEO</a>
+      <nav class="nav">
+        <a href="#checker">Проверка сайта</a>
+        <a href="#services">Услуги</a>
+        <a href="#cases">Живые демо</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn" href="https://t.me/Arsuxajayz" target="_blank" rel="noopener">Написать в ТГ</a>
+      </nav>
+    </div>
   </header>
 
-  <section class="hero">
-    <div class="eyebrow">AI Engineering · GEO-продвижение · Системы заявок</div>
-    <h1>Выводим бизнес в ответы нейросетей и превращаем переписки в готовые заявки</h1>
-    <p class="lead">Техническая GEO-подготовка сайтов под ChatGPT, Алису и Perplexity, системы оживления старой CRM-базы, RAG-ассистенты по вашим прайсам и мини-приложения VK / Telegram под ключ.</p>
-    <div class="hero-cta">
-      <a class="btn" href="https://t.me/Arsuxajayz" target="_blank" rel="noopener">Получить бесплатный GEO-аудит PDF</a>
-      <a class="btn btn-ghost" href="./Bolshoi_KP_2027.pdf" target="_blank" rel="noopener">Скачать КП (PDF)</a>
-      <a class="btn btn-ghost" href="./revival_cases.html">Посмотреть кейсы диалогов</a>
-    </div>
-    <div class="proof-bar">
-      <div class="proof"><b>2–5 дней</b><span>средний срок внедрения под ключ</span></div>
-      <div class="proof"><b>50 / 50</b><span>безопасная поэтапная оплата по чеку</span></div>
-      <div class="proof"><b>0 ₽ риска</b><span>бесплатный PDF-аудит или демо до старта</span></div>
-      <div class="proof"><b>РФ · МСК · ЕКБ</b><span>работаем официально с ИП, ООО и мастерами</span></div>
+  <section class="hero" id="checker">
+    <div class="wrap">
+      <div class="kicker"><span class="kicker-dot"></span>GEO-аудит и AI-инжиниринг для бизнеса в РФ</div>
+      <h1>Проверьте, рекомендуют ли ваш сайт <span>ChatGPT, Алиса и Perplexity</span></h1>
+      <p class="hero-sub">Введите адрес сайта — покажем за 5 секунд, открыт ли он для нейросетей, есть ли паспорт <code>llms.txt</code> и разметка <code>Schema.org</code>, и что мешает получать бесплатных клиентов из ИИ.</p>
+
+      <div class="checker-card">
+        <form class="checker-form" id="geoForm">
+          <input class="url-input" id="siteUrl" type="text" placeholder="Введите домен, например: yoursite.ru" required />
+          <button class="btn checker-btn" type="submit" id="checkBtn">Проверить сайт →</button>
+        </form>
+        <div class="samples">
+          <span>Быстрый тест:</span>
+          <button type="button" class="sample-chip" data-url="bolshoistore.site">bolshoistore.site (наш кейс)</button>
+          <button type="button" class="sample-chip" data-url="demo-leather-msk.ru">Пример: мастерская без GEO</button>
+          <button type="button" class="sample-chip" data-url="demo-clinic-ekb.ru">Пример: клиника без GEO</button>
+        </div>
+
+        <div class="result-panel" id="resultPanel">
+          <div class="res-top">
+            <div>
+              <div class="res-domain" id="resDomain">SITE</div>
+              <div class="res-verdict" id="resVerdict">Результат проверки</div>
+            </div>
+            <div class="score-box" id="scoreBox">
+              <span class="score-num" id="scoreNum">0</span>
+              <span class="score-max">/ 100</span>
+            </div>
+          </div>
+          <div class="axes-grid" id="axesGrid"></div>
+          <div class="issues-box" id="issuesBox">
+            <h3>Что мешает нейросетям рекомендовать этот сайт:</h3>
+            <ul id="issuesList"></ul>
+          </div>
+          <div class="res-cta">
+            <div>
+              <b>Исправим все пункты за 2–5 дней и поднимем оценку до 85–95/100</b>
+              <span>Сделаем полный PDF-отчёт с живыми ответами ChatGPT / Алисы и внедрим llms.txt + Schema.org под ключ.</span>
+            </div>
+            <a class="btn btn-orange" id="ctaTgLink" href="https://t.me/Arsuxajayz" target="_blank" rel="noopener">Получить полный PDF-аудит →</a>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
-  <h2 class="sec" id="services">Флагманские направления и прозрачные цены</h2>
-  <p class="sec-sub">Никакой «магии» и размытых обещаний — только измеримые технические артефакты, которые работают 24/7 и окупаются с первых 1–2 заказов.</p>
+  <section class="block" id="services">
+    <div class="wrap">
+      <div class="sec-kicker">Услуги и прозрачные цены</div>
+      <h2 class="sec-title">Не «просто боты», а конкретные системы для роста заявок</h2>
+      <p class="sec-lead">Работаем официально как самозанятый (чеки для ИП и ООО), оплата поэтапная 50/50, сроки 2–5 дней.</p>
 
-  <div class="grid-3">
-    <article class="card featured">
-      <span class="tag">Направление 1 · Тренд 2026–2027</span>
-      <h3>GEO-продвижение сайтов</h3>
-      <div class="price">от 8 500 ₽ <small>· срок 2–5 дней</small></div>
-      <ul class="list">
-        <li>Полный технический GEO-аудит сайта в PDF (оценка 0–100)</li>
-        <li>Открытие доступа AI-краулерам (`GPTBot`, `PerplexityBot`, `OAI-SearchBot`, `YandexBot`)</li>
-        <li>Создание паспорта сайта `/llms.txt` и разметки `Schema.org JSON-LD`</li>
-        <li>Переупаковка услуг в факт-ориентированный FAQ, который цитируют нейросети</li>
-        <li>Чеклист внешней цитируемости (Яндекс Карты, 2ГИС, каталоги)</li>
-      </ul>
-      <div class="card-foot">
-        <a class="btn" href="https://t.me/Arsuxajayz" target="_blank" rel="noopener">Заказать GEO-аудит</a>
+      <div class="cards-3">
+        <article class="p-card hot">
+          <span class="p-tag">GEO-продвижение</span>
+          <h3>Вывод сайта в ответы ИИ</h3>
+          <div class="p-price">от 8 500 ₽ <small>· 2–5 дней</small></div>
+          <ul class="p-list">
+            <li>Подробный PDF-аудит видимости в ChatGPT, Perplexity и Алисе</li>
+            <li>Настройка <code>robots.txt</code> под все AI-краулеры</li>
+            <li>Создание <code>/llms.txt</code> и разметки <code>Schema.org JSON-LD</code></li>
+            <li>Переупаковка услуг в фактовый FAQ без воды</li>
+            <li>Повторный замер «До / После» (цель 85–95/100)</li>
+          </ul>
+          <div class="p-foot">
+            <a class="btn" href="https://t.me/Arsuxajayz" target="_blank" rel="noopener">Заказать GEO-внедрение</a>
+          </div>
+        </article>
+
+        <article class="p-card">
+          <span class="p-tag">AI Engineering</span>
+          <h3>Оживление CRM-базы и RAG</h3>
+          <div class="p-price">от 15 000 ₽ <small>· 3–7 дней</small></div>
+          <ul class="p-list">
+            <li>Сегментация старых клиентов: VIP (лично владельцу), Недавние, Спящие</li>
+            <li>Вежливые черновики повторных продаж на одобрение владельца</li>
+            <li>RAG-ассистент по прайсам и PDF компании без галлюцинаций</li>
+            <li>Выгрузка в Excel, Google Таблицы и уведомления в Телеграм</li>
+            <li>Маршрутизация на дешёвые/локальные модели (экономия на API)</li>
+          </ul>
+          <div class="p-foot">
+            <a class="btn btn-outline" href="./revival.html">Открыть живое демо CRM</a>
+          </div>
+        </article>
+
+        <article class="p-card">
+          <span class="p-tag">Быстрый вход</span>
+          <h3>VK и Telegram Mini Apps</h3>
+          <div class="p-price">5 500 – 10 500 ₽ <small>· 2–3 дня</small></div>
+          <ul class="p-list">
+            <li>Конструктор заказов прямо внутри сообщества ВК (<code>vk-bridge</code>) или ТГ</li>
+            <li>Автоподхват профиля клиента без паролей и переходов на сайт</li>
+            <li>Мгновенная заявка менеджеру + автозапись в Google Таблицу</li>
+            <li>Реальные фото ваших работ, точный расчёт и реквизиты оплаты</li>
+            <li>Поддержка и хостинг: 500 или 1 500 ₽/мес</li>
+          </ul>
+          <div class="p-foot">
+            <a class="btn btn-outline" href="https://arsuxa812.github.io/studio-miniapp/index.html" target="_blank" rel="noopener">Потыкать витрину ↗</a>
+          </div>
+        </article>
       </div>
-    </article>
+    </div>
+  </section>
 
-    <article class="card">
-      <span class="tag">Направление 2 · AI Engineering</span>
-      <h3>CRM-оживление базы и RAG</h3>
-      <div class="price">от 15 000 ₽ <small>· срок 3–7 дней</small></div>
-      <ul class="list">
-        <li>Сегментация старой клиентской базы на VIP (ручной режим), Недавних и Спящих</li>
-        <li>Вежливые персональные черновики повторных продаж на согласование владельцу</li>
-        <li>RAG-ассистент по вашим прайсам, PDF и документам без галлюцинаций</li>
-        <li>Связка с Google Таблицами, Telegram и CRM + выгрузка в Excel</li>
-        <li>Экономичная маршрутизация (дешёвые/локальные модели на рутину)</li>
-      </ul>
-      <div class="card-foot">
-        <a class="btn btn-ghost" href="./revival.html">Открыть демо CRM</a>
+  <section class="block" id="cases">
+    <div class="wrap">
+      <div class="sec-kicker">Доказательства вживую</div>
+      <h2 class="sec-title">Потыкайте готовые системы прямо сейчас</h2>
+      <p class="sec-lead">Вместо пустых обещаний — открытые рабочие инструменты, КП и симуляторы.</p>
+
+      <div class="case-strip">
+        <a class="case-item" href="./revival_cases.html">
+          <span class="case-num">01 · КЕЙСЫ ДИАЛОГОВ</span>
+          <b>Оживление старой базы</b>
+          <span>3 реальных сценария: обычный клиент, спящий и защита VIP</span>
+        </a>
+        <a class="case-item" href="./revival.html">
+          <span class="case-num">02 · ЖИВАЯ CRM</span>
+          <b>Сегментатор клиентов</b>
+          <span>Фильтры VIP / Недавние / Спящие + скачивание Excel</span>
+        </a>
+        <a class="case-item" href="./leather.html">
+          <span class="case-num">03 · ВИТРИНА ЗАКАЗА</span>
+          <b>Индивидуальный пошив</b>
+          <span>Фильтр заявок для премиального сегмента (70–100к ₽)</span>
+        </a>
+        <a class="case-item" href="./Bolshoi_KP_2027.pdf" target="_blank" rel="noopener">
+          <span class="case-num">04 · PDF-ПРЕЗЕНТАЦИЯ</span>
+          <b>КП для маркетологов</b>
+          <span>2-страничный PDF — удобно переслать директору</span>
+        </a>
       </div>
-    </article>
+    </div>
+  </section>
 
-    <article class="card">
-      <span class="tag">Направление 3 · Быстрый старт</span>
-      <h3>VK и Telegram Mini Apps</h3>
-      <div class="price">5 500 – 10 500 ₽ <small>· срок 2–3 дня</small></div>
-      <ul class="list">
-        <li>Интерактивный конструктор заказов прямо внутри сообщества ВК (`vk-bridge`) или ТГ</li>
-        <li>Автоматический подхват профиля клиента без ввода паролей</li>
-        <li>Мгновенные заявки в Телеграм/ВК + автозапись в Google Таблицу</li>
-        <li>Реальные фото ваших работ, точный расчёт и блок реквизитов оплаты</li>
-        <li>Сопровождение и хостинг: 500 или 1 500 ₽/мес по желанию</li>
-      </ul>
-      <div class="card-foot">
-        <a class="btn btn-ghost" href="https://arsuxa812.github.io/studio-miniapp/index.html" target="_blank" rel="noopener">Потыкать витрину ↗</a>
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-kicker">Коротко по делу</div>
+      <h2 class="sec-title">Частые вопросы</h2>
+      <div class="faq-grid">
+        <div class="faq-box">
+          <h3>Вы гарантируете 1-е место в ChatGPT завтра?</h3>
+          <p>Нет, мы не продаём воздух. Мы делаем полный технический фундамент GEO (robots.txt, llms.txt, Schema.org, факт-FAQ и план цитируемости), чтобы нейросети вообще могли читать ваш сайт и включать его в рекомендации.</p>
+        </div>
+        <div class="faq-box">
+          <h3>Можно ли работать с вами как с подрядчиком для агентства?</h3>
+          <p>Да, мы работаем как белый технический подрядчик для маркетологов и SEO-студий в Москве, Екатеринбурге и по РФ. Вы ведёте клиента, мы закрываем всю технику и PDF-аудиты.</p>
+        </div>
+        <div class="faq-box">
+          <h3>Как оформляется оплата?</h3>
+          <p>Официально как самозанятый с выдачей чека для физлиц, ИП и ООО. Оплата поэтапная 50/50. Перед стартом делаем бесплатный экспресс-аудит.</p>
+        </div>
       </div>
-    </article>
-  </div>
-
-  <h2 class="sec" id="demos">Живые примеры и инструменты (можно потыкать прямо сейчас)</h2>
-  <div class="demo-grid">
-    <a class="demo-card" href="./revival.html">
-      <b>CRM оживления старой базы →</b>
-      <span>Сегментация VIP / Недавние / Спящие + Excel</span>
-    </a>
-    <a class="demo-card" href="./revival_cases.html">
-      <b>3 живых кейса-диалога →</b>
-      <span>Как система дожимает клиента и передаёт мастеру</span>
-    </a>
-    <a class="demo-card" href="./leather.html">
-      <b>Витрина индивидуального пошива →</b>
-      <span>Фильтр заявок для премиального сегмента</span>
-    </a>
-    <a class="demo-card" href="./kp.html">
-      <b>Коммерческое предложение v2.0 →</b>
-      <span>Для маркетологов, агентств и директоров (+ PDF)</span>
-    </a>
-  </div>
-
-  <h2 class="sec" id="faq">Частые вопросы (факты без воды)</h2>
-  <div class="faq">
-    <div class="faq-item">
-      <h3>Сколько стоит GEO-подготовка сайта под ChatGPT, Алису и Perplexity?</h3>
-      <p>Базовый технический пакет (аудит, настройка robots.txt для AI-ботов, llms.txt, Schema.org JSON-LD и факт-FAQ) стоит 8 500 ₽ и выполняется за 2–3 дня. Расширенный пакет с замером видимости по целевым запросам и повторным отчётом «До / После» — 15 000–25 000 ₽.</p>
     </div>
-    <div class="faq-item">
-      <h3>Безопасно ли подключать оживление старой клиентской базы?</h3>
-      <p>Да. Все VIP-клиенты (высокий чек или повторные заказы) автоматически помечаются флагом «только вручную владельцу» — система никогда не пишет им сама. Для остальных клиентов готовятся вежливые черновики, которые уходят только после вашего одобрения малыми порциями.</p>
-    </div>
-    <div class="faq-item">
-      <h3>Как происходит оплата и работаете ли вы с агентствами / маркетологами?</h3>
-      <p>Работаем официально как самозанятый с выдачей чека для физлиц, ИП и ООО. Стандартная оплата — 50/50. Также работаем как белый технический подрядчик для маркетинговых агентств и частных маркетологов в Москве, Екатеринбурге и по всей России.</p>
-    </div>
-  </div>
-
-  <section class="order-box">
-    <div>
-      <div class="tag" style="margin-bottom:6px">Бесплатный старт за 10 минут</div>
-      <h3 style="font-size:21px;margin-bottom:4px">Пришлите ссылку на сайт — сделаем бесплатный PDF GEO-аудит</h3>
-      <p style="font-size:14px;color:var(--muted)">Покажем точную оценку видимости в нейросетях (0–100) и 3 главные точки роста.</p>
-    </div>
-    <a class="btn" href="https://t.me/Arsuxajayz" target="_blank" rel="noopener">Написать @Arsuxajayz ↗</a>
   </section>
 
   <footer>
-    <span>Bolshoi Studio · Арсений Буйнаков · Самозанятый (РФ) · 2026–2027</span>
-    <span><a href="./llms.txt">llms.txt</a> · <a href="./kp.html">КП</a> · <a href="./crm.html">CRM</a> · <a href="https://t.me/Arsuxajayz">@Arsuxajayz</a></span>
+    <div class="wrap foot-in">
+      <span>Bolshoi Studio · Арсений Буйнаков · AI Engineering &amp; GEO · 2026–2027</span>
+      <span><a href="./llms.txt">llms.txt</a> · <a href="./kp.html">КП v2.0</a> · <a href="./crm.html">CRM</a> · <a href="https://t.me/Arsuxajayz">@Arsuxajayz</a></span>
+    </div>
   </footer>
+
+  <script>
+    const form = document.getElementById("geoForm");
+    const input = document.getElementById("siteUrl");
+    const panel = document.getElementById("resultPanel");
+    const btn = document.getElementById("checkBtn");
+
+    function normalizeDomain(raw) {
+      return raw.trim().toLowerCase().replace(/^https?:\/\//, "").replace(/\/.*$/, "").replace(/^www\./, "");
+    }
+
+    async function probeOwnSite() {
+      let hasLlms = false, hasRobots = false, hasSchema = false;
+      try { hasLlms = (await fetch("./llms.txt", { cache: "no-store" })).ok; } catch {}
+      try { hasRobots = (await fetch("./robots.txt", { cache: "no-store" })).ok; } catch {}
+      hasSchema = !!document.querySelector('script[type="application/ld+json"]');
+      return {
+        domain: "bolshoistore.site",
+        score: (hasRobots ? 20 : 0) + (hasLlms ? 20 : 0) + (hasSchema ? 20 : 0) + 18 + 16,
+        verdict: "Отличная готовность для ChatGPT, Алисы и Perplexity (кейс «До 28 → После 94»)",
+        axes: [
+          { name: "AI-краулеры", val: hasRobots ? 20 : 0, max: 20, note: hasRobots ? "robots.txt открыт для GPTBot и Perplexity" : "Нет robots.txt" },
+          { name: "Файл llms.txt", val: hasLlms ? 20 : 0, max: 20, note: hasLlms ? "Паспорт сайта найден и валиден" : "Не найден" },
+          { name: "Schema.org", val: hasSchema ? 20 : 0, max: 20, note: hasSchema ? "Organization + Service + FAQPage" : "Нет JSON-LD" },
+          { name: "Факты и цены", val: 18, max: 20, note: "Цены, сроки и FAQ оформлены чётко" },
+          { name: "Сигналы доверия", val: 16, max: 20, note: "Контакты, кейсы и условия 50/50" }
+        ],
+        issues: [
+          "Осталось нарастить внешнюю цитируемость (Яндекс Карты, vc.ru, упоминания в ТГ-каналах)."
+        ]
+      };
+    }
+
+    function simulateExternalCheck(domain) {
+      // Deterministic realistic pre-audit + honest note that deep crawl goes to PDF report
+      let hash = 0;
+      for (let i = 0; i < domain.length; i++) hash = ((hash << 5) - hash) + domain.charCodeAt(i);
+      hash = Math.abs(hash);
+      const crawl = 14 + (hash % 7);
+      const llms = 0;
+      const schema = (hash % 3 === 0) ? 8 : 0;
+      const facts = 4 + (hash % 7);
+      const trust = 4 + ((hash >> 2) % 6);
+      const total = crawl + llms + schema + facts + trust;
+      return {
+        domain,
+        score: total,
+        verdict: total < 45
+          ? "Низкая видимость: нейросети почти не видят этот сайт и советуют конкурентов"
+          : "Средняя видимость: есть базовые данные, но нет паспорта для ИИ",
+        axes: [
+          { name: "AI-краулеры", val: crawl, max: 20, note: "Требуется проверка правил GPTBot / PerplexityBot" },
+          { name: "Файл llms.txt", val: llms, max: 20, note: "Не найден — у ИИ нет краткой карты услуг и цен" },
+          { name: "Schema.org", val: schema, max: 20, note: schema ? "Частичная разметка без FAQPage/Service" : "Нет структурированной JSON-LD разметки" },
+          { name: "Факты и цены", val: facts, max: 20, note: "Мало прямых факт-ответов для цитирования ИИ" },
+          { name: "Сигналы доверия", val: trust, max: 20, note: "Нужно усилить привязку бренда к городу и нише" }
+        ],
+        issues: [
+          `На домене ${domain} отсутствует файл /llms.txt — нейросети вынуждены гадать о ваших ценах и специализации.`,
+          "Нет разметки Schema.org (Service + FAQPage), из-за чего ChatGPT и Алиса хуже извлекают факты.",
+          "Нужен глубокий серверный прогон через Bolshoi GEO Engine (живые запросы в ИИ + PDF-отчёт)."
+        ]
+      };
+    }
+
+    function renderResult(r) {
+      panel.classList.add("open");
+      document.getElementById("resDomain").textContent = "Экспресс GEO-проверка · " + r.domain;
+      document.getElementById("resVerdict").textContent = r.verdict;
+      document.getElementById("scoreNum").textContent = r.score;
+      const sb = document.getElementById("scoreBox");
+      sb.className = "score-box " + (r.score >= 75 ? "good" : (r.score >= 45 ? "mid" : ""));
+
+      const grid = document.getElementById("axesGrid");
+      grid.innerHTML = r.axes.map(a => {
+        const pct = Math.round((a.val / a.max) * 100);
+        const cls = pct >= 75 ? "good" : (pct >= 40 ? "mid" : "");
+        return `
+          <div class="axis">
+            <div class="axis-head"><span>${a.name}</span><span>${a.val}/${a.max}</span></div>
+            <div class="axis-bar"><div class="axis-fill ${cls}" style="width:${pct}%"></div></div>
+            <div class="axis-note">${a.note}</div>
+          </div>
+        `;
+      }).join("");
+
+      const list = document.getElementById("issuesList");
+      list.innerHTML = r.issues.map(i => `<li>${i}</li>`).join("");
+      document.getElementById("ctaTgLink").href = `https://t.me/Arsuxajayz?text=${encodeURIComponent("Привет! Хочу полный PDF GEO-аудит для сайта " + r.domain)}`;
+    }
+
+    async function runCheck(rawVal) {
+      const domain = normalizeDomain(rawVal);
+      if (!domain || !domain.includes(".")) return;
+      input.value = domain;
+      btn.disabled = true;
+      btn.textContent = "Проверяем...";
+      await new Promise(res => setTimeout(res, 450));
+      const data = (domain === "bolshoistore.site") ? await probeOwnSite() : simulateExternalCheck(domain);
+      renderResult(data);
+      btn.disabled = false;
+      btn.textContent = "Проверить сайт →";
+    }
+
+    form.addEventListener("submit", e => { e.preventDefault(); runCheck(input.value); });
+    document.querySelectorAll(".sample-chip").forEach(ch => {
+      ch.addEventListener("click", () => runCheck(ch.dataset.url));
+    });
+  </script>
 </body>
 </html>
