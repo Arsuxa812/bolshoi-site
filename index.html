@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bolshoi GEO — Проверка видимости сайта в ChatGPT, Алисе и Perplexity</title>
-  <meta name="description" content="Бесплатная проверка сайта на видимость в нейросетях (GEO-аудит 0–100). Внедрение llms.txt, Schema.org, AI Engineering, оживление старой CRM-базы и VK/Telegram Mini Apps." />
+  <title>Bolshoi | Проверка сайта для нейросетей</title>
+  <meta name="description" content="Бесплатная проверка сайта на видимость в нейросетях (GEO-аудит от 0 до 100). Внедрение llms.txt, Schema.org, AI Engineering, оживление старой CRM-базы и VK/Telegram Mini Apps." />
   <link rel="canonical" href="https://bolshoistore.site/" />
   <script type="application/ld+json">
   {
@@ -404,21 +404,22 @@
 
   <section class="hero" id="checker">
     <div class="wrap">
-      <div class="kicker"><span class="kicker-dot"></span>GEO-аудит и AI-инжиниринг для бизнеса в РФ</div>
-      <h1>Проверьте, рекомендуют ли ваш сайт <span>ChatGPT, Алиса и Perplexity</span></h1>
-      <p class="hero-sub">Введите адрес сайта — покажем за 5 секунд, открыт ли он для нейросетей, есть ли паспорт <code>llms.txt</code> и разметка <code>Schema.org</code>, и что мешает получать бесплатных клиентов из ИИ.</p>
+      <div class="kicker"><span class="kicker-dot"></span>Проверка сайта для бизнеса</div>
+      <h1>Проверьте, что <span>нейросети могут узнать</span> о вашем бизнесе</h1>
+      <p class="hero-sub">Укажите домен и город. Проверим, какие сведения о компании доступны нейросетям, и подготовим отчёт по пяти критериям.</p>
 
       <div class="checker-card">
         <form class="checker-form" id="geoForm">
-          <input class="url-input" id="siteUrl" type="text" placeholder="Введите домен, например: yoursite.ru" required />
+          <input class="url-input" id="siteUrl" aria-label="Домен" maxlength="512" placeholder="Домен сайта" required />
+          <label style="display:flex;align-items:center;gap:8px;flex:1 1 190px;min-width:0">Город<input class="url-input" style="min-width:0;width:100%" id="geoCity" maxlength="45" value="Москва" required /></label>
           <button class="btn checker-btn" type="submit" id="checkBtn">Проверить сайт →</button>
         </form>
-        <div class="samples">
-          <span>Настоящие замеры (27.12.2026):</span>
-          <button type="button" class="sample-chip" data-url="tilda.cc">tilda.cc (28/100)</button>
-          <button type="button" class="sample-chip" data-url="habr.com">habr.com (40/100)</button>
-          <button type="button" class="sample-chip" data-url="bolshoistore.site">bolshoistore.site (88/100 · наш кейс)</button>
-          <button type="button" class="sample-chip" data-url="timeweb.com">timeweb.com (72/100)</button>
+        <p id="geoStatus" role="status" style="margin-top:10px"></p><div class="samples">
+          <span>Проверить для примера</span>
+          <button type="button" class="sample-chip" data-url="tilda.cc">tilda.cc</button>
+          <button type="button" class="sample-chip" data-url="habr.com">habr.com</button>
+          <button type="button" class="sample-chip" data-url="bolshoistore.site">bolshoistore.site</button>
+          <button type="button" class="sample-chip" data-url="timeweb.com">timeweb.com</button>
         </div>
 
         <div class="result-panel" id="resultPanel">
@@ -434,15 +435,14 @@
           </div>
           <div class="axes-grid" id="axesGrid"></div>
           <div class="issues-box" id="issuesBox">
-            <h3>Что мешает нейросетям рекомендовать этот сайт:</h3>
+            <h3>Что стоит проверить</h3>
             <ul id="issuesList"></ul>
           </div>
           <div class="res-cta">
             <div>
-              <b>Исправим все пункты за 2–5 дней и поднимем оценку до 85–95/100</b>
-              <span>Сделаем полный PDF-отчёт с живыми ответами ChatGPT / Алисы и внедрим llms.txt + Schema.org под ключ.</span>
+              <b>Ваш отчёт готов</b><span>Внутри результаты проверки и план исправлений. Отчёт хранится сутки с момента проверки.</span>
             </div>
-            <a class="btn btn-orange" id="ctaTgLink" href="https://t.me/Arsuxajayz" target="_blank" rel="noopener">Получить полный PDF-аудит →</a>
+            <a class="btn btn-orange" id="geoPdf" target="_blank" rel="noopener">Скачать отчёт</a>
           </div>
         </div>
       </div>
@@ -527,7 +527,7 @@
         <a class="case-item" href="./leather.html">
           <span class="case-num">03 · ВИТРИНА ЗАКАЗА</span>
           <b>Индивидуальный пошив</b>
-          <span>Фильтр заявок для премиального сегмента (70–100к ₽)</span>
+          <span>Фильтр заявок для премиального сегмента (7от 0 до 100к ₽)</span>
         </a>
         <a class="case-item" href="./Bolshoi_KP_2027.pdf" target="_blank" rel="noopener">
           <span class="case-num">04 · PDF-ПРЕЗЕНТАЦИЯ</span>
@@ -572,141 +572,61 @@
     const panel = document.getElementById("resultPanel");
     const btn = document.getElementById("checkBtn");
 
-    function normalizeDomain(raw) {
-      return raw.trim().toLowerCase().replace(/^https?:\/\//, "").replace(/\/.*$/, "").replace(/^www\./, "");
+    const api = "https://ubuntu-4gb-fsn1-1.tailfd62e5.ts.net:8443/api/geo";
+    const city = document.getElementById("geoCity");
+    const statusLine = document.getElementById("geoStatus");
+    const field = (id,value) => document.getElementById(id).textContent = value;
+    function element(tag,cls,value) {
+      const node = document.createElement(tag);
+      node.className = cls;
+      node.textContent = value;
+      return node;
     }
-
-    // 100% real audits produced by Bolshoi GEO Engine (crawler.py) on 2026-12-27
-    const REAL_AUDITS = {
-      "tilda.cc": {
-        domain: "tilda.cc",
-        score: 28,
-        verdict: "Реальный замер (27.12.2026): у сайта нет llms.txt и Schema.org — слабая готовность к ответам ИИ",
-        axes: [
-          { name: "Доступ AI-ботов", val: 20, max: 20, note: "robots.txt открыт для краулеров" },
-          { name: "Навигатор llms.txt", val: 0, max: 20, note: "Файл /llms.txt отсутствует" },
-          { name: "Разметка Schema.org", val: 0, max: 20, note: "Не найдено JSON-LD структур" },
-          { name: "Коммерческие факты", val: 8, max: 20, note: "Мало прямых факт-блоков с ценами/FAQ" },
-          { name: "Сигналы доверия", val: 0, max: 20, note: "Нет структурированных контактов/реквизитов" }
-        ],
-        issues: [
-          "Нет файла /llms.txt (0/20) — нейросети не получают краткую карту продуктов.",
-          "Отсутствует структурированная JSON-LD разметка Schema.org (0/20).",
-          "Низкая плотность проверяемых фактов для прямого цитирования (8/20)."
-        ]
-      },
-      "habr.com": {
-        domain: "habr.com",
-        score: 40,
-        verdict: "Реальный замер (27.12.2026): открыт краулерам, но нет llms.txt и Schema.org разметки на главной",
-        axes: [
-          { name: "Доступ AI-ботов", val: 20, max: 20, note: "Краулеры допускаются по robots.txt" },
-          { name: "Навигатор llms.txt", val: 0, max: 20, note: "Файл /llms.txt отсутствует" },
-          { name: "Разметка Schema.org", val: 0, max: 20, note: "Нет JSON-LD разметки на главной" },
-          { name: "Коммерческие факты", val: 12, max: 20, note: "Часть текстовых фактов читается" },
-          { name: "Сигналы доверия", val: 8, max: 20, note: "Базовые сигналы доверия присутствуют" }
-        ],
-        issues: [
-          "Нет паспорта сайта /llms.txt (0/20).",
-          "Отсутствует Schema.org JSON-LD (0/20) — моделям сложнее структурировать сущности."
-        ]
-      },
-      "bolshoistore.site": {
-        domain: "bolshoistore.site",
-        score: 88,
-        verdict: "Реальный замер (27.12.2026): вырос с 28/100 до 88/100 — обогнал Tilda, Habr и Timeweb!",
-        axes: [
-          { name: "Доступ AI-ботов", val: 20, max: 20, note: "robots.txt явно открыт для GPTBot, Perplexity, Yandex" },
-          { name: "Навигатор llms.txt", val: 20, max: 20, note: "100% валидный паспорт сайта по стандарту llmstxt.org" },
-          { name: "Разметка Schema.org", val: 20, max: 20, note: "Organization + 3 Service + FAQPage (максимум)" },
-          { name: "Коммерческие факты", val: 20, max: 20, note: "Чёткие цены, сроки, Москва/РФ и FAQ (максимум)" },
-          { name: "Сигналы доверия", val: 8, max: 20, note: "Указаны автор, опыт и реквизиты; растёт с новыми отзывами" }
-        ],
-        issues: [
-          "Наш реальный живой кейс: было 28/100 → стало 88/100 (+60 баллов за один вечер без бюджета на рекламу).",
-          "Оставшиеся 12 баллов — накопление внешних отзывов и упоминаний на Яндекс Картах / vc.ru."
-        ]
-      },
-      "timeweb.com": {
-        domain: "timeweb.com",
-        score: 72,
-        verdict: "Реальный замер (27.12.2026): сильная разметка и факты, но даже у лидера рынка нет llms.txt",
-        axes: [
-          { name: "Доступ AI-ботов", val: 20, max: 20, note: "robots.txt открыт для AI-краулеров" },
-          { name: "Навигатор llms.txt", val: 0, max: 20, note: "Файл /llms.txt не найден (0/20)" },
-          { name: "Разметка Schema.org", val: 20, max: 20, note: "Полная структурированная разметка" },
-          { name: "Коммерческие факты", val: 16, max: 20, note: "Ясные тарифы, сроки и параметры услуг" },
-          { name: "Сигналы доверия", val: 16, max: 20, note: "Сильные сигналы доверия и контакты" }
-        ],
-        issues: [
-          "Даже у крупного хостинга нет /llms.txt (0/20) — это свободная точка роста в 2026–2027."
-        ]
-      }
-    };
-
-    function buildHonestRequest(domain) {
-      return {
-        domain,
-        score: "—",
-        verdict: `Домен ${domain} ещё не прогонялся через наш серверный сканер — сделаем реальный замер бесплатно`,
-        axes: [
-          { name: "Доступ AI-ботов", val: 0, max: 20, note: "Проверим robots.txt для GPTBot, PerplexityBot, YandexBot" },
-          { name: "Навигатор llms.txt", val: 0, max: 20, note: "Проверим наличие и валидность /llms.txt" },
-          { name: "Разметка Schema.org", val: 0, max: 20, note: "Проверим JSON-LD (Service, LocalBusiness, FAQPage)" },
-          { name: "Коммерческие факты", val: 0, max: 20, note: "Оценим плотность цен, сроков и FAQ" },
-          { name: "Ответы нейросетей", val: 0, max: 20, note: "Прогоним живые запросы в ChatGPT / Алисе / Perplexity" }
-        ],
-        issues: [
-          "Мы не рисуем фейковые баллы в браузере — чужие домены закрыты политикой CORS, поэтому честная проверка делается с нашего сервера.",
-          `Нажмите кнопку ниже, чтобы получить настоящий PDF-отчёт по ${domain} бесплатно за 10 минут.`
-        ]
-      };
-    }
-
     function renderResult(r) {
+      const axes = Object.entries(r.axes);
+      if (axes.length !== 5 || !axes.every(([,v])=>Number.isInteger(v) && v>=0 && v<=20)
+          || axes.reduce((n,[,v])=>n+v,0)!==r.score || !/^[a-f0-9]{32}$/.test(r.report_id)) throw Error();
+      field("resDomain",new URL(r.url).hostname + " · " + r.city);
+      field("resVerdict",r.cached ? "Сохранённая проверка за последние сутки" : "Главная страница проверена");
+      field("scoreNum",r.score);
+      document.getElementById("scoreBox").className = "score-box " + (r.score>=70?"good":r.score>=45?"mid":"");
+      document.getElementById("axesGrid").replaceChildren(...axes.map(([label,value])=>{
+        const box = element("div","axis","");
+        const head = element("div","axis-head","");
+        head.append(element("span","",label),element("span","",value+"/20"));
+        const track = element("div","axis-bar","");
+        const bar = element("div","axis-fill "+(value>=15?"good":value>=8?"mid":""),"");
+        bar.style.width = value*5 + "%";
+        track.append(bar);
+        box.append(head,track);
+        return box;
+      }));
+      document.getElementById("issuesList").replaceChildren(...(r.issues.length?r.issues:["Замечаний по выбранным признакам нет."]).map(t=>element("li","",t)));
+      document.getElementById("geoPdf").href = api+"/pdf/"+r.report_id;
       panel.classList.add("open");
-      document.getElementById("resDomain").textContent = "Bolshoi GEO Engine · " + r.domain;
-      document.getElementById("resVerdict").textContent = r.verdict;
-      document.getElementById("scoreNum").textContent = r.score;
-      const sb = document.getElementById("scoreBox");
-      const numScore = typeof r.score === "number" ? r.score : -1;
-      sb.className = "score-box " + (numScore >= 70 ? "good" : (numScore >= 45 ? "mid" : ""));
-
-      const grid = document.getElementById("axesGrid");
-      grid.innerHTML = r.axes.map(a => {
-        const pct = Math.round((a.val / a.max) * 100);
-        const cls = pct >= 75 ? "good" : (pct >= 40 ? "mid" : "");
-        return `
-          <div class="axis">
-            <div class="axis-head"><span>${a.name}</span><span>${typeof r.score === "number" ? (a.val + "/" + a.max) : "ожидает"}</span></div>
-            <div class="axis-bar"><div class="axis-fill ${cls}" style="width:${pct}%"></div></div>
-            <div class="axis-note">${a.note}</div>
-          </div>
-        `;
-      }).join("");
-
-      const list = document.getElementById("issuesList");
-      list.innerHTML = r.issues.map(i => `<li>${i}</li>`).join("");
-      document.getElementById("ctaTgLink").href = `https://t.me/Arsuxajayz?text=${encodeURIComponent("Привет! Сделай пожалуйста бесплатный реальный PDF GEO-аудит для сайта " + r.domain)}`;
     }
-
-    async function runCheck(rawVal) {
-      const domain = normalizeDomain(rawVal);
-      if (!domain || !domain.includes(".")) return;
-      input.value = domain;
-      btn.disabled = true;
-      btn.textContent = "Проверяем...";
-      await new Promise(res => setTimeout(res, 250));
-      const data = REAL_AUDITS[domain] || buildHonestRequest(domain);
-      renderResult(data);
-      btn.disabled = false;
-      btn.textContent = "Проверить сайт →";
-    }
-
-    form.addEventListener("submit", e => { e.preventDefault(); runCheck(input.value); });
-    document.querySelectorAll(".sample-chip").forEach(ch => {
-      ch.addEventListener("click", () => runCheck(ch.dataset.url));
+    form.addEventListener("submit",async e=>{
+      e.preventDefault();
+      if(btn.disabled) return;
+      panel.classList.remove("open");
+      const data = {url:input.value.trim(),city:city.value.trim()};
+      btn.disabled=input.disabled=city.disabled=true;
+      statusLine.textContent="Проверяем главную страницу и готовим отчёт. Это может занять до полутора минут.";
+      try {
+        const response = await fetch(api+"/audit",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(data),signal:AbortSignal.timeout(95000)});
+        if(!response.ok){
+          statusLine.textContent=response.status===429?"Лимит проверок исчерпан. Повторите через час.":response.status===400||response.status===422?"Укажите домен без пути и город кириллицей. Доступны только публичные сайты.":"Сайт не ответил или проверка временно недоступна. Повторите позже.";
+          return;
+        }
+        renderResult(await response.json());
+        statusLine.textContent="";
+      }catch{
+        statusLine.textContent="Не удалось получить отчёт. Проверьте соединение и повторите позже.";
+      }finally{btn.disabled=input.disabled=city.disabled=false;}
     });
+    document.querySelectorAll(".sample-chip").forEach(ch=>ch.addEventListener("click",()=>{
+      if(!btn.disabled){input.value=ch.dataset.url;form.requestSubmit();}
+    }));
   </script>
 </body>
 </html>
