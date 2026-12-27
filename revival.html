@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bolshoi CRM · Оживление старой базы</title>
+  <style>
+    :root { --bg:#090b10; --surf:#13161f; --surf2:#1a1e2a; --border:rgba(255,255,255,0.1); --text:#f3f4f6; --muted:#9ca3af; --accent:#ffd026; --green:#22c55e; --blue:#60a5fa; --purple:#c084fc; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif; padding:18px; max-width:1040px; margin:0 auto; line-height:1.45; }
+    header { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; padding-bottom:16px; border-bottom:1px solid var(--border); margin-bottom:18px; }
+    .brand { display:flex; align-items:center; gap:10px; font-weight:800; font-size:18px; }
+    .badge { background:var(--accent); color:#090b10; font-size:11px; font-weight:800; padding:3px 8px; border-radius:7px; }
+    .nav { display:flex; gap:8px; flex-wrap:wrap; }
+    .btn { background:var(--surf2); color:var(--text); border:1px solid var(--border); border-radius:10px; padding:8px 14px; font-size:13px; font-weight:700; text-decoration:none; cursor:pointer; }
+    .btn-accent { background:var(--accent); color:#090b10; border-color:var(--accent); }
+    .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; margin-bottom:18px; }
+    .kpi { background:var(--surf); border:1px solid var(--border); border-radius:14px; padding:14px 16px; }
+    .kpi-lbl { font-size:12px; color:var(--muted); margin-bottom:4px; }
+    .kpi-val { font-size:24px; font-weight:800; font-variant-numeric:tabular-nums; }
+    .tabs { display:flex; gap:8px; margin-bottom:16px; flex-wrap:wrap; }
+    .tab { background:var(--surf); color:var(--muted); border:1px solid var(--border); border-radius:999px; padding:7px 14px; font-size:13px; font-weight:700; cursor:pointer; }
+    .tab.active { background:var(--accent); color:#090b10; border-color:var(--accent); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(310px,1fr)); gap:12px; }
+    .card { background:var(--surf); border:1px solid var(--border); border-radius:14px; padding:14px; display:flex; flex-direction:column; gap:8px; }
+    .card-top { display:flex; justify-content:space-between; align-items:center; gap:8px; }
+    .name { font-weight:800; font-size:15px; }
+    .seg { font-size:11px; font-weight:800; padding:3px 8px; border-radius:999px; }
+    .seg-VIP { background:rgba(192,132,252,0.16); color:var(--purple); border:1px solid rgba(192,132,252,0.4); }
+    .seg-WARM_REGULAR { background:rgba(34,197,94,0.16); color:var(--green); border:1px solid rgba(34,197,94,0.4); }
+    .seg-SLEEPING { background:rgba(96,165,250,0.16); color:var(--blue); border:1px solid rgba(96,165,250,0.4); }
+    .meta { font-size:12.5px; color:var(--muted); }
+    .draft { background:#0d1017; border:1px solid var(--border); border-radius:10px; padding:10px 12px; font-size:13px; color:#e5e7eb; white-space:pre-wrap; }
+    .foot { display:flex; justify-content:space-between; align-items:center; margin-top:auto; padding-top:4px; }
+    .act { font-size:11px; color:var(--muted); font-weight:700; }
+    .copy-btn { background:var(--surf2); color:var(--text); border:1px solid var(--border); border-radius:8px; padding:5px 10px; font-size:12px; font-weight:700; cursor:pointer; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <span class="badge">BOLSHOI CRM</span>
+      <span>Оживление старой базы клиентов</span>
+    </div>
+    <div class="nav">
+      <a class="btn" href="./crm.html">← Отдел продаж</a>
+      <a class="btn btn-accent" href="./revival_preview.xlsx" download>Скачать Excel</a>
+    </div>
+  </header>
+
+  <div class="kpis" id="kpis"></div>
+  <div class="tabs" id="tabs">
+    <button class="tab active" data-f="ALL">Все клиенты</button>
+    <button class="tab" data-f="VIP">VIP · Только лично владельцу</button>
+    <button class="tab" data-f="WARM_REGULAR">Недавние (1–6 мес)</button>
+    <button class="tab" data-f="SLEEPING">Спящие (&gt;6 мес)</button>
+  </div>
+  <div class="grid" id="grid">Загрузка...</div>
+
+  <script>
+    let allItems = [];
+    let filter = "ALL";
+
+    function fmt(n) { return new Intl.NumberFormat("ru-RU").format(Math.round(n || 0)) + " ₽"; }
+
+    function render() {
+      const grid = document.getElementById("grid");
+      const list = filter === "ALL" ? allItems : allItems.filter(x => x.segment === filter);
+      grid.innerHTML = "";
+      list.forEach(item => {
+        const card = document.createElement("div");
+        card.className = "card";
+        const segLabel = item.segment === "VIP" ? "VIP · ВРУЧНУЮ" : (item.segment === "WARM_REGULAR" ? "НЕДАВНИЙ" : "СПЯЩИЙ");
+        card.innerHTML = `
+          <div class="card-top">
+            <span class="name">${item.name} · ${fmt(item.amount)}</span>
+            <span class="seg seg-${item.segment}">${segLabel}</span>
+          </div>
+          <div class="meta">Заказ: <b>${item.product}</b> · ${item.last_purchase} · покупок: ${item.purchases}</div>
+          <div class="meta">${item.reason}${item.notes ? " · " + item.notes : ""}</div>
+          <div class="draft">${item.draft}</div>
+          <div class="foot">
+            <span class="act">${item.action === "MANUAL_OWNER_ONLY" ? "Автоотправка запрещена (личное касание)" : "На согласование владельцу"}</span>
+            <button class="copy-btn">Скопировать</button>
+          </div>
+        `;
+        const btn = card.querySelector(".copy-btn");
+        btn.onclick = async () => {
+          try { await navigator.clipboard.writeText(item.draft); btn.textContent = "Скопировано"; setTimeout(() => btn.textContent = "Скопировать", 1500); } catch {}
+        };
+        grid.appendChild(card);
+      });
+    }
+
+    fetch("./revival_queue.json").then(r => r.json()).then(d => {
+      const owner = d.owner_only || [];
+      const queue = d.approval_queue || [];
+      allItems = [...owner, ...queue];
+      const warm = queue.filter(x => x.segment === "WARM_REGULAR").length;
+      const sleep = queue.filter(x => x.segment === "SLEEPING").length;
+      const pot = allItems.reduce((s, x) => s + (x.amount || 0), 0) * (d.conversion || 0.1);
+      document.getElementById("kpis").innerHTML = `
+        <div class="kpi"><div class="kpi-lbl">VIP (только лично владельцу)</div><div class="kpi-val" style="color:var(--purple)">${owner.length}</div></div>
+        <div class="kpi"><div class="kpi-lbl">Недавние 1–6 мес (на согласование)</div><div class="kpi-val" style="color:var(--green)">${warm}</div></div>
+        <div class="kpi"><div class="kpi-lbl">Спящие &gt;6 мес (возврат)</div><div class="kpi-val" style="color:var(--blue)">${sleep}</div></div>
+        <div class="kpi"><div class="kpi-lbl">Потенциал при 10% конверсии</div><div class="kpi-val" style="color:var(--accent)">${fmt(pot)}</div></div>
+      `;
+      render();
+    }).catch(() => { document.getElementById("grid").textContent = "Ошибка загрузки базы."; });
+
+    document.querySelectorAll(".tab").forEach(t => {
+      t.onclick = () => {
+        document.querySelectorAll(".tab").forEach(x => x.classList.remove("active"));
+        t.classList.add("active");
+        filter = t.dataset.f;
+        render();
+      };
+    });
+  </script>
+</body>
+</html>
