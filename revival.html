@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bolshoi CRM · Оживление старой базы</title>
+  <title>Большой · Оживление старой базы</title>
   <style>
     :root { --bg:#090b10; --surf:#13161f; --surf2:#1a1e2a; --border:rgba(255,255,255,0.1); --text:#f3f4f6; --muted:#9ca3af; --accent:#ffd026; --green:#22c55e; --blue:#60a5fa; --purple:#c084fc; }
     * { box-sizing:border-box; margin:0; padding:0; }
@@ -39,20 +39,21 @@
 <body>
   <header>
     <div class="brand">
-      <span class="badge">BOLSHOI CRM</span>
+      <span class="badge">БОЛЬШОЙ</span>
       <span>Оживление старой базы клиентов</span>
     </div>
     <div class="nav">
+      <a class="btn" href="./revival_cases.html">Три диалога</a>
       <a class="btn" href="./crm.html">← Отдел продаж</a>
-      <a class="btn btn-accent" href="./revival_preview.xlsx" download>Скачать Excel</a>
+      <a class="btn btn-accent" href="./revival_preview.xlsx" download>Скачать таблицу</a>
     </div>
   </header>
 
   <div class="kpis" id="kpis"></div>
   <div class="tabs" id="tabs">
     <button class="tab active" data-f="ALL">Все клиенты</button>
-    <button class="tab" data-f="VIP">VIP · Только лично владельцу</button>
-    <button class="tab" data-f="WARM_REGULAR">Недавние (1–6 мес)</button>
+    <button class="tab" data-f="VIP">Особые · Только лично владельцу</button>
+    <button class="tab" data-f="WARM_REGULAR">Недавние (1-6 мес)</button>
     <button class="tab" data-f="SLEEPING">Спящие (&gt;6 мес)</button>
   </div>
   <div class="grid" id="grid">Загрузка...</div>
@@ -63,6 +64,12 @@
 
     function fmt(n) { return new Intl.NumberFormat("ru-RU").format(Math.round(n || 0)) + " ₽"; }
 
+    function safeText(value) {
+      const node = document.createElement("span");
+      node.textContent = String(value ?? "");
+      return node.innerHTML;
+    }
+
     function render() {
       const grid = document.getElementById("grid");
       const list = filter === "ALL" ? allItems : allItems.filter(x => x.segment === filter);
@@ -70,15 +77,15 @@
       list.forEach(item => {
         const card = document.createElement("div");
         card.className = "card";
-        const segLabel = item.segment === "VIP" ? "VIP · ВРУЧНУЮ" : (item.segment === "WARM_REGULAR" ? "НЕДАВНИЙ" : "СПЯЩИЙ");
+        const segLabel = item.segment === "VIP" ? "Особые · ВРУЧНУЮ" : (item.segment === "WARM_REGULAR" ? "НЕДАВНИЙ" : "СПЯЩИЙ");
         card.innerHTML = `
           <div class="card-top">
-            <span class="name">${item.name} · ${fmt(item.amount)}</span>
-            <span class="seg seg-${item.segment}">${segLabel}</span>
+            <span class="name">${safeText(item.name)} · ${fmt(item.amount)}</span>
+            <span class="seg seg-${["VIP","WARM_REGULAR","SLEEPING"].includes(item.segment) ? item.segment : "SLEEPING"}">${segLabel}</span>
           </div>
-          <div class="meta">Заказ: <b>${item.product}</b> · ${item.last_purchase} · покупок: ${item.purchases}</div>
-          <div class="meta">${item.reason}${item.notes ? " · " + item.notes : ""}</div>
-          <div class="draft">${item.draft}</div>
+          <div class="meta">Заказ: <b>${safeText(item.product)}</b> · ${safeText(item.last_purchase)} · покупок: ${safeText(item.purchases)}</div>
+          <div class="meta">${safeText(item.reason)}${item.notes ? " · " + safeText(item.notes) : ""}</div>
+          <div class="draft">${safeText(item.draft)}</div>
           <div class="foot">
             <span class="act">${item.action === "MANUAL_OWNER_ONLY" ? "Автоотправка запрещена (личное касание)" : "На согласование владельцу"}</span>
             <button class="copy-btn">Скопировать</button>
@@ -100,8 +107,8 @@
       const sleep = queue.filter(x => x.segment === "SLEEPING").length;
       const pot = allItems.reduce((s, x) => s + (x.amount || 0), 0) * (d.conversion || 0.1);
       document.getElementById("kpis").innerHTML = `
-        <div class="kpi"><div class="kpi-lbl">VIP (только лично владельцу)</div><div class="kpi-val" style="color:var(--purple)">${owner.length}</div></div>
-        <div class="kpi"><div class="kpi-lbl">Недавние 1–6 мес (на согласование)</div><div class="kpi-val" style="color:var(--green)">${warm}</div></div>
+        <div class="kpi"><div class="kpi-lbl">Особые (только лично владельцу)</div><div class="kpi-val" style="color:var(--purple)">${owner.length}</div></div>
+        <div class="kpi"><div class="kpi-lbl">Недавние 1-6 мес (на согласование)</div><div class="kpi-val" style="color:var(--green)">${warm}</div></div>
         <div class="kpi"><div class="kpi-lbl">Спящие &gt;6 мес (возврат)</div><div class="kpi-val" style="color:var(--blue)">${sleep}</div></div>
         <div class="kpi"><div class="kpi-lbl">Потенциал при 10% конверсии</div><div class="kpi-val" style="color:var(--accent)">${fmt(pot)}</div></div>
       `;

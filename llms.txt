@@ -1,0 +1,10 @@
+# Большой Студио
+
+> Студия создаёт конструкторы заказов и помогает компаниям возобновлять общение с клиентами.
+
+## Услуги
+
+- [Главная](https://bolshoistore.site/): Система приёма заявок
+- [Повторные продажи](https://bolshoistore.site/revival.html)
+- [Пример заказа](https://bolshoistore.site/leather.html)
+- [Отдел продаж](https://bolshoistore.site/crm.html)
