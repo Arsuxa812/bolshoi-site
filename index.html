@@ -436,19 +436,32 @@
               <div class="res-domain" id="resDomain">SITE</div>
               <div class="res-verdict" id="resVerdict">Результат проверки</div>
             </div>
-            <div class="score-box" id="scoreBox">
-              <span class="score-num" id="scoreNum">0</span>
-              <span class="score-max">/ 100</span>
+            <div style="display:flex;gap:10px;flex-wrap:wrap">
+              <div class="score-box" id="seoScoreBox" style="flex-direction:column;align-items:center;gap:2px">
+                <div style="font-size:11px;font-weight:800;text-transform:uppercase;color:var(--muted)">SEO (Яндекс/Google)</div>
+                <div><span class="score-num" id="seoScoreNum">0</span><span class="score-max"> / 100</span></div>
+              </div>
+              <div class="score-box" id="scoreBox" style="flex-direction:column;align-items:center;gap:2px">
+                <div style="font-size:11px;font-weight:800;text-transform:uppercase;color:var(--muted)">GEO (Нейросети)</div>
+                <div><span class="score-num" id="scoreNum">0</span><span class="score-max"> / 100</span></div>
+              </div>
             </div>
           </div>
+          <div style="font-size:12px;font-weight:800;text-transform:uppercase;color:var(--orange);margin:4px 0 8px">Классическое SEO (5 критериев)</div>
+          <div class="axes-grid" id="seoAxesGrid"></div>
+          <div style="font-size:12px;font-weight:800;text-transform:uppercase;color:var(--red);margin:6px 0 8px">GEO для нейросетей (5 критериев)</div>
           <div class="axes-grid" id="axesGrid"></div>
           <div class="issues-box" id="issuesBox">
-            <h3>Что стоит проверить</h3>
+            <h3>Что стоит исправить (SEO и GEO)</h3>
             <ul id="issuesList"></ul>
+          </div>
+          <div id="llmsPreviewBox" style="display:none;background:#111318;color:#e5e7eb;border-radius:12px;padding:14px 16px;margin-bottom:16px">
+            <div style="font-size:12px;font-weight:800;text-transform:uppercase;color:#fb923c;margin-bottom:6px">Превью рекомендуемого /llms.txt для вашего сайта</div>
+            <pre id="llmsPreviewText" style="white-space:pre-wrap;font-family:ui-monospace,Consolas,monospace;font-size:12.5px;line-height:1.5;margin:0"></pre>
           </div>
           <div class="res-cta">
             <div>
-              <b>Ваш отчёт готов</b><span>Внутри результаты проверки и план исправлений. Отчёт хранится сутки.</span>
+              <b>Ваш PDF-отчёт SEO + GEO готов</b><span>Внутри обе шкалы (0–100) и план исправлений. Отчёт хранится сутки.</span>
             </div>
             <div style="display:flex;gap:8px;flex-wrap:wrap">
               <a class="btn btn-orange" id="geoPdf" target="_blank" rel="noopener">Скачать PDF</a>
@@ -593,15 +606,8 @@
       node.textContent = value;
       return node;
     }
-    function renderResult(r) {
-      const axes = Object.entries(r.axes);
-      if (axes.length !== 5 || !axes.every(([,v])=>Number.isInteger(v) && v>=0 && v<=20)
-          || axes.reduce((n,[,v])=>n+v,0)!==r.score || !/^[a-f0-9]{32}$/.test(r.report_id)) throw Error();
-      field("resDomain",new URL(r.url).hostname + " · " + r.city);
-      field("resVerdict",r.cached ? "Сохранённая проверка за последние сутки" : "Главная страница проверена");
-      field("scoreNum",r.score);
-      document.getElementById("scoreBox").className = "score-box " + (r.score>=70?"good":r.score>=45?"mid":"");
-      document.getElementById("axesGrid").replaceChildren(...axes.map(([label,value])=>{
+    function buildAxesNodes(entries) {
+      return entries.map(([label,value])=>{
         const box = element("div","axis","");
         const head = element("div","axis-head","");
         head.append(element("span","",label),element("span","",value+"/20"));
@@ -611,8 +617,34 @@
         track.append(bar);
         box.append(head,track);
         return box;
-      }));
-      document.getElementById("issuesList").replaceChildren(...(r.issues.length?r.issues:["Замечаний по выбранным признакам нет."]).map(t=>element("li","",t)));
+      });
+    }
+    function renderResult(r) {
+      const axes = Object.entries(r.axes);
+      if (axes.length !== 5 || !axes.every(([,v])=>Number.isInteger(v) && v>=0 && v<=20)
+          || axes.reduce((n,[,v])=>n+v,0)!==r.score || !/^[a-f0-9]{32}$/.test(r.report_id)) throw Error();
+      field("resDomain",new URL(r.url).hostname + " · " + r.city);
+      field("resVerdict",r.cached ? "Сохранённая проверка за последние сутки" : "Главная страница проверена (методика v" + (r.methodology_version || "2.0") + ")");
+      field("scoreNum",r.score);
+      document.getElementById("scoreBox").className = "score-box " + (r.score>=70?"good":r.score>=45?"mid":"");
+      document.getElementById("axesGrid").replaceChildren(...buildAxesNodes(axes));
+
+      if (typeof r.seo_score === "number" && r.seo_axes) {
+        field("seoScoreNum", r.seo_score);
+        document.getElementById("seoScoreBox").className = "score-box " + (r.seo_score>=70?"good":r.seo_score>=45?"mid":"");
+        document.getElementById("seoAxesGrid").replaceChildren(...buildAxesNodes(Object.entries(r.seo_axes)));
+      }
+
+      const allIssues = [...(r.seo_issues || []).map(x => "SEO: " + x), ...(r.issues || []).map(x => "GEO: " + x)];
+      document.getElementById("issuesList").replaceChildren(...(allIssues.length?allIssues:["Замечаний по выбранным признакам нет."]).map(t=>element("li","",t)));
+
+      const llmsBox = document.getElementById("llmsPreviewBox");
+      if (r.llms_preview) {
+        field("llmsPreviewText", r.llms_preview);
+        llmsBox.style.display = "block";
+      } else {
+        llmsBox.style.display = "none";
+      }
       document.getElementById("geoPdf").href = api+"/pdf/"+r.report_id;
       panel.classList.add("open");
     }
