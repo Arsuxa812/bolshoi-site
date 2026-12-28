@@ -22,5 +22,5 @@ Allow: /
 User-agent: YandexBot
 Allow: /
 
-Sitemap: https://bolshoistore.site/sitemap.xml
-llms.txt: https://bolshoistore.site/llms.txt
+Sitemap: https://bolshoistore.ru/sitemap.xml
+llms.txt: https://bolshoistore.ru/llms.txt
