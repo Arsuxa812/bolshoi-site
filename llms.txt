@@ -15,6 +15,7 @@
 - [Демо CRM оживления старой базы](https://bolshoistore.site/revival.html): сегментация VIP, недавних и спящих клиентов с выгрузкой Excel
 - [3 живых кейса-диалога](https://bolshoistore.site/revival_cases.html): примеры вежливого дожима старых клиентов и блокировки автоотправки VIP
 - [Витрина индивидуального пошива](https://bolshoistore.site/leather.html): пример интерактивного фильтра заявок для премиального сегмента
+- [HoReCa AI Suite 3-в-1 демо](https://bolshoistore.site/horeca-ai.html): AI-радар отзывов, AI-РОП колл-центра и RAG-база для доставок еды и франшиз
 - [Портфолио мини-конструкторов](https://arsuxa812.github.io/studio-miniapp/index.html): 4 ниши для ВК и Телеграма
 
 ## Контакты и реквизиты
