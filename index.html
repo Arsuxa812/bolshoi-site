@@ -575,7 +575,9 @@
     const panel = document.getElementById("resultPanel");
     const btn = document.getElementById("checkBtn");
 
-    const api = "https://ubuntu-4gb-fsn1-1.tailfd62e5.ts.net:8443/api/geo";
+    const api = location.protocol === "http:"
+      ? "http://crm.bolshoistore.ru:8090/api/geo"
+      : "https://ubuntu-4gb-fsn1-1.tailfd62e5.ts.net:8443/api/geo";
     const city = document.getElementById("geoCity");
     const statusLine = document.getElementById("geoStatus");
     const field = (id,value) => document.getElementById(id).textContent = value;
