@@ -23,3 +23,4 @@ User-agent: YandexBot
 Allow: /
 
 Sitemap: https://bolshoistore.site/sitemap.xml
+llms.txt: https://bolshoistore.site/llms.txt
