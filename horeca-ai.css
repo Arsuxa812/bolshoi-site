@@ -1,4 +1,4 @@
-.ops {margin-top:32px; --wash:#f3f6ff; --warning:#a43417; color:#171c24}
+.ops {margin-top:32px; --wash:#fff5f2; --warning:#a43417; color:#111318}
 .ops [hidden] {display:none}
 .ops button, .ops select, .ops input {
   border:1px solid var(--line); background:white; color:inherit; border-radius:4px;
@@ -19,13 +19,13 @@
 .ops-tools {display:flex; align-items:center; gap:16px; margin:24px 0 18px}
 .ops label, .ops-note, .ops small, .ops-label {font-size:13px; color:var(--muted)}
 .ops label {display:flex; align-items:center; gap:8px}
-.ops select {color:#171c24; padding:8px; font-size:14px}
+.ops select {color:#111318; padding:8px; font-size:14px}
 .ops-totals {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border:1px solid var(--line); border-bottom:none}
 .ops-totals div {padding:16px 20px; display:flex; flex-direction:column; justify-content:space-between}
 .ops-totals div+div {border-left:1px solid var(--line)}
 .ops-totals strong {font:500 clamp(20px,3vw,32px)/1.2 var(--mono); letter-spacing:-.055em; margin-top:5px}
 .ops-split {display:grid; grid-template-columns:minmax(0,1.52fr) minmax(0,1fr); align-items:stretch; border:1px solid var(--line)}
-.ops-detail {padding:22px; background:#f8f9fb; line-height:1.5}
+.ops-detail {padding:22px; background:#faf8f6; line-height:1.5}
 .ops-split .ops-detail {border-left:1px solid var(--line)}
 .ops-detail h3 {margin:4px 0 8px}
 .ops-detail p {margin:6px 0 14px}
@@ -36,11 +36,11 @@
 }
 .ops .ops-cols > :first-child {font-family:Arial,sans-serif; text-align:left}
 .ops .ops-cols small {display:block}
-.ops .ops-label {background:#f8f9fb; font:13px/1.5 Arial,sans-serif}
+.ops .ops-label {background:#faf8f6; font:13px/1.5 Arial,sans-serif}
 .ops button.ops-cols, .ops #checklist button {border-top:1px solid var(--line)}
 .ops button[aria-pressed=true] {box-shadow:inset 3px 0 var(--blue)}
 .ops-rate {display:flex; align-items:center; justify-content:flex-end; gap:8px}
-.ops-rate i {height:6px; flex:1; background:#e2e6ef}
+.ops-rate i {height:6px; flex:1; background:#e8e3dc}
 .ops-rate b {display:block; background:var(--blue); height:100%}
 .ops .alert {color:var(--warning)}
 .ops .alert b {background:var(--warning)}

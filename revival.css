@@ -1,8 +1,8 @@
 .rv {
   margin-top: 32px;
-  --rv-bg: #f5f7fa;
-  --rv-active: #eef3ff;
-  color: #171c24;
+  --rv-bg: #faf8f6;
+  --rv-active: #fff5f2;
+  color: #111318;
   font-size: 14px;
   overflow-wrap: anywhere;
 }
@@ -19,7 +19,7 @@
 .rv :is(input,select,textarea,button,summary):focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
 .rv button:disabled { opacity: .48; cursor: default; }
 .rv :is(#rv-export,#rv-copy) { color: white; border-color: var(--blue); background: var(--blue); }
-.rv :is(#rv-export,#rv-copy):hover:enabled { color: white; background: #1238af; }
+.rv :is(#rv-export,#rv-copy):hover:enabled { color: white; background: #b91c1c; }
 .rv-bar, .rv-source { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
 .rv-source { font-weight: 600; }
 .rv-source select { font-weight: 400; min-width: 0; max-width: 100%; }
@@ -48,7 +48,7 @@
 .rv-actions { justify-content: space-between; margin: 24px 0 12px; }
 #rv-segments { display: flex; flex-wrap: wrap; gap: 4px; }
 #rv-segments button { padding: 8px 10px; border-color: transparent; }
-#rv-segments button[aria-pressed=true] { color: var(--blue); border-color: #b7c8fa; background: var(--rv-active); }
+#rv-segments button[aria-pressed=true] { color: var(--blue); border-color: #fca5a5; background: var(--rv-active); }
 #rv-segments span { font: 13px var(--mono); margin-left: 4px; }
 .rv-table { width: 100%; border-collapse: collapse; table-layout: fixed; }
 .rv-table :is(th,td) { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: middle; }
