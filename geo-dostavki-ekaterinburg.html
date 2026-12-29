@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Рейтинг видимости доставок еды Екатеринбурга в нейросетях (GEO 2026–2027) | Bolshoi</title>
+  <meta name="description" content="Технический GEO-замер доставок еды Екатеринбурга: как сайты видят ChatGPT, Яндекс Алиса и Perplexity. Реальные баллы 0–100, разбор ошибок robots.txt, llms.txt и Schema.org." />
+  <link rel="canonical" href="https://bolshoistore.ru/geo-dostavki-ekaterinburg.html" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23dc2626'/%3E%3Ccircle cx='22' cy='22' r='5' fill='%23f97316'/%3E%3C/svg%3E" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Рейтинг видимости доставок еды Екатеринбурга для нейросетей (GEO 2026–2027)" />
+  <meta property="og:description" content="Замерили реальные доставки еды Екатеринбурга по 5 осям GEO: только 1 лидер набрал 88/100, остальные застряли на 32–61. Полная таблица и разбор." />
+  <meta property="og:url" content="https://bolshoistore.ru/geo-dostavki-ekaterinburg.html" />
+  <meta property="og:image" content="https://bolshoistore.ru/og-cover.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Рейтинг видимости доставок еды Екатеринбурга в нейросетях (GEO 2026–2027)",
+        "datePublished": "2026-12-29",
+        "dateModified": "2026-12-29",
+        "author": { "@type": "Person", "name": "Арсений Буйнаков" },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Bolshoi Studio",
+          "url": "https://bolshoistore.ru/",
+          "logo": "https://bolshoistore.ru/og-cover.png"
+        },
+        "mainEntityOfPage": "https://bolshoistore.ru/geo-dostavki-ekaterinburg.html"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Bolshoi GEO", "item": "https://bolshoistore.ru/" },
+          { "@type": "ListItem", "position": 2, "name": "GEO Екатеринбург", "item": "https://bolshoistore.ru/geo-ekaterinburg.html" },
+          { "@type": "ListItem", "position": 3, "name": "Рейтинг доставок ЕКБ", "item": "https://bolshoistore.ru/geo-dostavki-ekaterinburg.html" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Почему большинство доставок еды в Екатеринбурге плохо видны нейросетям?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "В декабре 2026 года у большинства проверенных сайтов доставок отсутствует файл llms.txt, не прописаны правила доступа для AI-краулеров в robots.txt, нет структурированной разметки Schema.org (Organization, LocalBusiness, FAQPage) и явных текстовых фактов о городе и доставке."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Как бесплатно проверить свой сайт по той же методике?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "На главной странице bolshoistore.ru работает бесплатный онлайн-чекер SEO + GEO 2.0: введите домен и город и получите оценку по 10 критериям (0–100) и PDF-отчёт."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#ffffff; --paper:#faf8f6; --ink:#111318; --muted:#5b616e; --line:#e8e3dc; --red:#dc2626; --orange:#f97316; --green:#16a34a; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
+    .wrap { max-width:920px; margin:0 auto; padding:24px 20px 64px; }
+    header { border-bottom:1px solid var(--line); padding:14px 20px; background:#fff; position:sticky; top:0; z-index:10; }
+    .nav { max-width:920px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+    .brand { font-weight:800; color:var(--ink); text-decoration:none; letter-spacing:-0.02em; }
+    .brand span { color:var(--red); }
+    .nav a.btn { background:var(--red); color:#fff; text-decoration:none; padding:9px 16px; border-radius:10px; font-weight:600; font-size:14px; }
+    .kicker { color:var(--red); font-weight:700; font-size:13px; text-transform:uppercase; letter-spacing:0.06em; margin-top:20px; }
+    h1 { font-size:clamp(28px,4.5vw,42px); line-height:1.15; margin:10px 0 14px; letter-spacing:-0.02em; }
+    .lead { font-size:18px; color:var(--muted); margin:0 0 28px; }
+    .card { background:var(--paper); border:1px solid var(--line); border-radius:16px; padding:22px; margin:20px 0; }
+    table { width:100%; border-collapse:collapse; background:#fff; border-radius:12px; overflow:hidden; border:1px solid var(--line); font-size:15px; }
+    th, td { text-align:left; padding:12px 14px; border-bottom:1px solid var(--line); }
+    th { background:var(--paper); font-weight:700; }
+    .badge { display:inline-block; padding:3px 10px; border-radius:999px; font-weight:700; font-size:13px; }
+    .good { background:#dcfce7; color:#15803d; }
+    .mid { background:#ffedd5; color:#c2410c; }
+    .low { background:#fee2e2; color:#b91c1c; }
+    h2 { font-size:24px; margin:32px 0 12px; }
+    ul { padding-left:20px; }
+    li { margin:6px 0; }
+    .cta { background:#111318; color:#fff; border-radius:18px; padding:28px; margin-top:32px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; }
+    .cta h3 { margin:0 0 6px; font-size:22px; }
+    .cta p { margin:0; color:#d1d5db; font-size:15px; }
+    .cta a { background:var(--red); color:#fff; text-decoration:none; padding:12px 20px; border-radius:12px; font-weight:700; white-space:nowrap; }
+    footer { margin-top:40px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; }
+    footer a { color:var(--ink); text-decoration:none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="./">BOLSHOI <span>GEO</span></a>
+      <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap;">
+        <a href="./geo-ekaterinburg.html" style="color:#5b616e;text-decoration:none;font-size:14px;">GEO Екатеринбург</a>
+        <a href="./horeca-ai.html" style="color:#5b616e;text-decoration:none;font-size:14px;">HoReCa AI</a>
+        <a class="btn" href="./">Проверить свой сайт →</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="kicker">Исследование Bolshoi Studio · Декабрь 2026</div>
+    <h1>Рейтинг видимости доставок еды Екатеринбурга для нейросетей (GEO)</h1>
+    <p class="lead">Мы прогнали публичные сайты доставок еды и суши Екатеринбурга через технический аудит SEO + GEO 2.0 (5 осей видимости для ChatGPT, Яндекс Алисы и Perplexity). В декабре 2026 года только один федеральный игрок закрыл технический фундамент на 88/100 — остальные теряют до 68 баллов на базовых файлах.</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Сайт доставки</th>
+          <th>GEO-оценка</th>
+          <th>llms.txt</th>
+          <th>Главный пробел</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>dostavkakaifa.ru</strong> (ориентир рынка)</td>
+          <td><span class="badge good">88 / 100</span></td>
+          <td>Есть</td>
+          <td>Отсутствуют нативные VK/TG Mini Apps</td>
+        </tr>
+        <tr>
+          <td><strong>sushibai.ru</strong> (Суши Бай, ЕКБ)</td>
+          <td><span class="badge mid">61 / 100</span></td>
+          <td>Нет</td>
+          <td>Нет llms.txt и факт-FAQ для ИИ-выдачи</td>
+        </tr>
+        <tr>
+          <td><strong>sushi-market.com</strong></td>
+          <td><span class="badge low">33 / 100</span></td>
+          <td>Нет</td>
+          <td>Слабая Schema.org, нет навигатора для моделей</td>
+        </tr>
+        <tr>
+          <td><strong>bunter.ru</strong> (Бантер Групп, ЕКБ)</td>
+          <td><span class="badge low">32 / 100</span></td>
+          <td>Нет</td>
+          <td>Не размечены AI-краулеры, нет llms.txt и FAQPage</td>
+        </tr>
+        <tr>
+          <td><strong>fishtorg96.ru</strong> (Фишторг 96, ЕКБ)</td>
+          <td><span class="badge low">32 / 100</span></td>
+          <td>Нет</td>
+          <td>Нет llms.txt, неполная разметка LocalBusiness и OG</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="card">
+      <h2 style="margin-top:0;">Что проверяет методика GEO 2.0 (0–100 баллов)</h2>
+      <ul>
+        <li><strong>Доступ по правилам сайта (0–20):</strong> не блокирует ли <code>robots.txt</code> краулеры <code>OAI-SearchBot</code>, <code>GPTBot</code>, <code>PerplexityBot</code>, <code>ClaudeBot</code> и <code>Yandex</code>.</li>
+        <li><strong>Навигатор для моделей (0–20):</strong> наличие и структура <code>/llms.txt</code> с реальными услугами, городом, ценами и контактами.</li>
+        <li><strong>Разметка данных (0–20):</strong> валидный JSON-LD <code>Organization</code>, <code>LocalBusiness</code>, <code>FAQPage</code>.</li>
+        <li><strong>Коммерческие факты (0–20):</strong> явные цены, сроки, зона доставки и условия без скрытия в картинках.</li>
+        <li><strong>Проверяемость и доверие (0–20):</strong> реквизиты, ссылки на официальные соцсети (<code>sameAs</code>), прозрачные контакты.</li>
+      </ul>
+    </div>
+
+    <h2>Сколько времени занимает закрыть разрыв до 85–95/100</h2>
+    <p>Технический пакет SEO + GEO (готовые <code>robots.txt</code>, <code>llms.txt</code>, мета-теги, Schema.org JSON-LD, блок факт-FAQ и пропинговка IndexNow) собирается за <strong>2–3 дня</strong> и стоит <strong>8 500 ₽</strong> (внедрение под ключ на сайт — <strong>15 000 ₽</strong>). Работаем официально по чеку самозанятого для ИП и ООО.</p>
+
+    <div class="cta">
+      <div>
+        <h3>Проверьте свой сайт бесплатно за 30 секунд</h3>
+        <p>Онлайн-чекер SEO + GEO 2.0 покажет обе оценки (0–100), слабые места и соберёт PDF-отчёт.</p>
+      </div>
+      <a href="./">Открыть бесплатный чекер →</a>
+    </div>
+
+    <footer>
+      <span>© 2026–2027 Bolshoi Studio · Екатеринбург / РФ</span>
+      <span><a href="./">Главная</a> · <a href="./geo-ekaterinburg.html">GEO Екатеринбург</a> · <a href="./proverka-saita-dlya-ii.html">Проверка для ИИ</a> · <a href="https://t.me/Arsuxajayz">Telegram @Arsuxajayz</a></span>
+    </footer>
+  </main>
+</body>
+</html>
