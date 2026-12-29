@@ -1,0 +1,95 @@
+.ops {margin-top:32px; --wash:#f3f6ff; --warning:#a43417; color:#171c24}
+.ops [hidden] {display:none}
+.ops button, .ops select, .ops input {
+  border:1px solid var(--line); background:white; color:inherit; border-radius:4px;
+  min-height:44px; padding:9px 13px; font:inherit; max-width:100%;
+}
+.ops button, .ops select, .ops summary {cursor:pointer}
+.ops button:hover, .ops button[aria-pressed=true] {background:var(--wash); color:var(--blue)}
+.ops :focus-visible {outline:2px solid var(--blue); outline-offset:-2px}
+.ops [role=tablist] {display:flex; gap:28px; border-bottom:1px solid var(--line)}
+.ops [role=tab] {
+  border:none; border-radius:0; border-bottom:2px solid transparent; color:var(--muted);
+  font-weight:600; padding:8px 0 12px; margin-bottom:-1px;
+}
+.ops [role=tab][aria-selected=true] {color:var(--blue); border-color:currentColor}
+.ops [role=tabpanel] {margin:0; padding:0; border:none}
+.ops h2 {font-size:23px; letter-spacing:-.03em; flex:1}
+.ops h3 {font-size:17px; line-height:1.35; letter-spacing:-.015em}
+.ops-tools {display:flex; align-items:center; gap:16px; margin:24px 0 18px}
+.ops label, .ops-note, .ops small, .ops-label {font-size:13px; color:var(--muted)}
+.ops label {display:flex; align-items:center; gap:8px}
+.ops select {color:#171c24; padding:8px; font-size:14px}
+.ops-totals {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border:1px solid var(--line); border-bottom:none}
+.ops-totals div {padding:16px 20px; display:flex; flex-direction:column; justify-content:space-between}
+.ops-totals div+div {border-left:1px solid var(--line)}
+.ops-totals strong {font:500 clamp(20px,3vw,32px)/1.2 var(--mono); letter-spacing:-.055em; margin-top:5px}
+.ops-split {display:grid; grid-template-columns:minmax(0,1.52fr) minmax(0,1fr); align-items:stretch; border:1px solid var(--line)}
+.ops-detail {padding:22px; background:#f8f9fb; line-height:1.5}
+.ops-split .ops-detail {border-left:1px solid var(--line)}
+.ops-detail h3 {margin:4px 0 8px}
+.ops-detail p {margin:6px 0 14px}
+.ops-detail p:last-child {margin-bottom:0}
+.ops .ops-cols {
+  display:grid; grid-template-columns:1.5fr .58fr .65fr 1fr; gap:6px; align-items:center;
+  text-align:right; width:100%; padding:11px 20px; font:14px/1.45 var(--mono); border:0; border-radius:0;
+}
+.ops .ops-cols > :first-child {font-family:Arial,sans-serif; text-align:left}
+.ops .ops-cols small {display:block}
+.ops .ops-label {background:#f8f9fb; font:13px/1.5 Arial,sans-serif}
+.ops button.ops-cols, .ops #checklist button {border-top:1px solid var(--line)}
+.ops button[aria-pressed=true] {box-shadow:inset 3px 0 var(--blue)}
+.ops-rate {display:flex; align-items:center; justify-content:flex-end; gap:8px}
+.ops-rate i {height:6px; flex:1; background:#e2e6ef}
+.ops-rate b {display:block; background:var(--blue); height:100%}
+.ops .alert {color:var(--warning)}
+.ops .alert b {background:var(--warning)}
+.ops-item {padding:13px 0; border-top:1px solid var(--line)}
+.ops-item:last-child {padding-bottom:0}
+.ops-item small, .ops-stamp {display:block; font:13px/1.5 var(--mono); margin-bottom:5px}
+.ops-stamp {color:var(--blue)}
+.ops .ops-note {margin:16px 0; max-width:90ch}
+.ops #call-list {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border:1px solid var(--line); border-bottom:0}
+.ops #call-list button {border:0; border-radius:0; padding:16px 20px; text-align:left}
+.ops #call-list button+button {border-left:1px solid var(--line)}
+.ops #call-list b {display:block; margin:4px 0}
+.ops .ops-caption {padding:15px 20px}
+.ops #checklist button {display:grid; width:100%; grid-template-columns:auto 1fr auto; gap:16px; align-items:center; border-radius:0; border-width:1px 0 0; padding:16px 20px; text-align:left}
+.ops #checklist .ops-stamp, .ops #call-list .ops-stamp {margin:0}
+.ops input {width:100%; font-size:17px; padding:13px; margin-top:8px}
+.ops #examples {display:flex; gap:8px; flex-wrap:wrap; margin:12px 0 22px}
+.ops #examples button {font-size:14px; text-align:left}
+.ops #answer {border:1px solid var(--line)}
+.ops #answer a {text-decoration:underline; color:var(--blue)}
+.ops summary {font-weight:bold; padding:12px 0}
+.ops #documents div {padding:18px; border-top:1px solid var(--line); scroll-margin-top:100px}
+.ops #documents p {margin-top:6px}
+.ops #documents :focus {background:var(--wash)}
+@media(max-width:950px) {
+  .ops-split {grid-template-columns:minmax(0,1fr)}
+  .ops-split .ops-detail {border-left:none; border-top:1px solid var(--line)}
+  .ops-tools {flex-wrap:wrap; gap:10px}
+  .ops h2 {flex-basis:100%}
+}
+@media(max-width:650px) {
+  .ops {font-size:14px; margin-top:20px}
+  .ops [role=tablist] {gap:4px; justify-content:space-between; font-size:clamp(11px,3.54vw,14px)}
+  .ops h2 {font-size:21px}
+  .ops-tools label {flex:1; min-width:0; display:block}
+  .ops select {display:block; width:100%; margin-top:4px; font-size:16px}
+  .ops-totals div {padding:12px 8px}
+  .ops-totals strong {font-size:clamp(16px,5vw,22px)}
+  .ops .ops-cols {grid-template-columns:1.65fr .73fr .86fr .72fr; padding:10px; gap:3px; font-size:13px}
+  .ops .ops-label {font-size:11px}
+  .ops-rate i {display:none}
+  .ops-detail, .ops .ops-caption {padding:16px 12px}
+  .ops .ops-stamp, .ops small {font-size:12px}
+  .ops #call-list {display:block}
+  .ops #call-list button {display:grid; width:100%; grid-template-columns:1fr auto; align-items:center; padding:10px}
+  .ops #call-list button+button {border-left:none; border-top:1px solid var(--line)}
+  .ops #call-list b {grid-row:2; margin:0}
+  .ops #call-list small {grid-row:1 / 3; grid-column:2}
+  .ops #checklist button {padding:12px; gap:8px}
+  .ops #examples {gap:4px}
+  .ops #examples button {min-height:40px; padding:6px 8px; font-size:13px}
+}

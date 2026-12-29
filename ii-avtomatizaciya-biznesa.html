@@ -1,83 +1,82 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ИИ-автоматизация бизнеса и оживление CRM-базы в Екатеринбурге и РФ | Bolshoi</title>
-  <meta name="description" content="Прикладной AI Engineering для малого и среднего бизнеса: оживление старой CRM-базы с защитой VIP, AI-радар отзывов, AI-РОП контроля звонков и RAG-база знаний от 15 000 ₽." />
-  <link rel="canonical" href="https://bolshoistore.ru/ii-avtomatizaciya-biznesa.html" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23dc2626'/%3E%3Ccircle cx='22' cy='22' r='5' fill='%23f97316'/%3E%3C/svg%3E" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="ИИ-автоматизация бизнеса и оживление CRM-базы | Bolshoi Studio" />
-  <meta property="og:description" content="Оживление спящей CRM-базы без спама, AI-радар отзывов и смен, AI-РОП звонков и RAG-база знаний. От 15 000 ₽ за 3–7 дней." />
-  <meta property="og:url" content="https://bolshoistore.ru/ii-avtomatizaciya-biznesa.html" />
-  <meta property="og:image" content="https://bolshoistore.ru/og-cover.png" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Service",
-        "name": "ИИ-автоматизация бизнеса, оживление CRM-базы и RAG-ассистенты",
-        "provider": { "@type": "Organization", "name": "Bolshoi Studio", "url": "https://bolshoistore.ru/" },
-        "areaServed": ["Россия", "Москва", "Екатеринбург"],
-        "offers": { "@type": "AggregateOffer", "priceCurrency": "RUB", "lowPrice": "15000", "highPrice": "45000" }
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ИИ-автоматизация бизнеса | Bolshoi Studio</title>
+  <meta name="description" content="Пилот по реактивации базы, контролю смен и поиску по регламентам. От 15 000 ₽ за один процесс, срок от 3 до 7 дней.">
+  <link rel="canonical" href="https://bolshoistore.ru/ii-avtomatizaciya-biznesa.html">
+  <meta property="og:url" content="https://bolshoistore.ru/ii-avtomatizaciya-biznesa.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ИИ-автоматизация бизнеса">
+  <meta property="og:description" content="Пилот по реактивации базы, контролю смен и поиску по регламентам. От 15 000 ₽ за один процесс, срок от 3 до 7 дней.">
+  <meta property="og:image" content="https://bolshoistore.ru/og-cover.png">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="studio.css">
+
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://bolshoistore.ru/#org",
+      "name": "Bolshoi Studio",
+      "url": "https://bolshoistore.ru/",
+      "founder": {
+        "@type": "Person",
+        "name": "Арсений Буйнаков"
+      },
+      "areaServed": "Россия",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "url": "https://t.me/Arsuxajayz",
+        "availableLanguage": "ru"
       }
-    ]
-  }
-  </script>
-  <style>
-    :root { --bg:#fff; --paper:#faf8f6; --ink:#111318; --muted:#5b616e; --line:#e8e3dc; --red:#dc2626; }
-    * { box-sizing:border-box; }
-    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
-    header { border-bottom:1px solid var(--line); padding:14px 20px; background:#fff; position:sticky; top:0; }
-    .nav { max-width:920px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
-    .brand { font-weight:800; color:var(--ink); text-decoration:none; }
-    .brand span { color:var(--red); }
-    .btn { background:var(--red); color:#fff; text-decoration:none; padding:10px 18px; border-radius:10px; font-weight:700; font-size:14px; display:inline-block; }
-    .wrap { max-width:920px; margin:0 auto; padding:28px 20px 64px; }
-    h1 { font-size:clamp(28px,4.5vw,42px); line-height:1.15; margin:8px 0 14px; }
-    .lead { font-size:18px; color:var(--muted); margin-bottom:28px; }
-    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; margin:22px 0; }
-    .card { background:var(--paper); border:1px solid var(--line); border-radius:16px; padding:20px; }
-    footer { margin-top:42px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; }
-    footer a { color:var(--ink); text-decoration:none; }
-  </style>
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bolshoistore.ru/ii-avtomatizaciya-biznesa.html#page",
+      "name": "ИИ-автоматизация бизнеса",
+      "description": "Пилот по реактивации базы, контролю смен и поиску по регламентам. От 15 000 ₽ за один процесс, срок от 3 до 7 дней.",
+      "url": "https://bolshoistore.ru/ii-avtomatizaciya-biznesa.html",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#org"
+      },
+      "areaServed": "Россия",
+      "serviceType": "ИИ-автоматизация бизнеса"
+    }
+  ]
+}</script>
+  <script src="studio.js" defer></script>
+
 </head>
 <body>
-  <header>
-    <div class="nav">
-      <a class="brand" href="./">BOLSHOI <span>AI</span></a>
-      <a class="btn" href="https://t.me/Arsuxajayz">Обсудить пилот в Telegram →</a>
-    </div>
-  </header>
-  <main class="wrap">
-    <div style="color:#dc2626;font-weight:700;font-size:13px;text-transform:uppercase;">AI Engineering · Екатеринбург, Москва и РФ</div>
-    <h1>ИИ-автоматизация бизнеса и оживление CRM-базы без спама</h1>
-    <p class="lead">Внедряем прикладные ИИ-системы, которые возвращают потерянную выручку и экономят часы руководителю. Работаем официально по чеку самозанятого, запуск пилота — 3–7 дней, от 15 000 ₽.</p>
-
-    <div class="grid">
-      <div class="card">
-        <h3>1. Оживление старой CRM-базы</h3>
-        <p>Делим выгрузку на VIP (строго ручной список владельца), недавних и спящих клиентов. Готовим персональные черновики касаний только на согласование. <a href="./revival.html">Живое демо →</a></p>
-      </div>
-      <div class="card">
-        <h3>2. HoReCa и доставки: AI-радар смен и отзывов</h3>
-        <p>Собираем негатив с карт и соцсетей, связываем просадку качества со сменой и филиалом, разбираем звонки колл-центра (AI-РОП) и даём RAG-базу франчайзи. <a href="./horeca-ai.html">Открыть демо 3-в-1 →</a></p>
-      </div>
-      <div class="card">
-        <h3>3. VK и Telegram Mini Apps</h3>
-        <p>Интерактивные конструкторы заказов прямо внутри сообщества ВК и Telegram с расчётом цены, выгрузкой в Google Таблицу и уведомлениями. <a href="./vk-mini-apps.html">Подробнее от 5 500 ₽ →</a></p>
-      </div>
-    </div>
-
-    <p style="margin-top:24px;"><a class="btn" href="https://t.me/Arsuxajayz">Запросить пилот под ваш бизнес →</a> &nbsp; <a href="./kp.html" style="color:#111318;font-weight:700;">Смотреть КП v2.0</a></p>
-
-    <footer>
-      <span>Bolshoi Studio · Арсений Буйнаков · 2026–2027</span>
-      <span><a href="./">Главная</a> · <a href="./geo-audit-saita.html">SEO + GEO аудит</a> · <a href="./horeca-ai.html">HoReCa AI</a> · <a href="./revival.html">Демо CRM</a></span>
-    </footer>
-  </main>
+<header class="mast"><div class="wrap top">
+  <a class="brand" href="./"><img src="mark.svg" width="34" height="34" alt="Знак Bolshoi Studio" aria-hidden="true">Bolshoi Studio</a>
+  <nav class="menu" id="nav" aria-label="Основное меню">
+    <a href="./#checker">Проверка сайта</a><a href="./#cases">Стенды</a><a href="./#services">Услуги</a><a href="geo-audit-saita.html">Методика</a>
+  </nav>
+  <a class="contact" href="https://t.me/Arsuxajayz">Связаться <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5H19V18"/></svg></a>
+  <button class="toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Меню"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6H22M2 12H22M2 18H22"/></svg></button>
+</div></header>
+<main class="wrap">
+<div class="intro"><span class="eyebrow">Прикладные системы</span><h1>ИИ-автоматизация бизнеса</h1><p class="lead">Для пилота выбираем один процесс и критерий приёмки. За 3–7 дней проверяем сценарий на согласованной выборке. Стоимость от 15 000 ₽.</p></div><div class="inline-links"><a href="https://t.me/Arsuxajayz">Обсудить проект ↗</a><a href="kp.html">Предложение для агентств ↗</a></div><section class="block"><h2>Задачи для пилота</h2><div class="spec"><span class="code-no">01</span><h3>Модуль реактивации клиентской базы</h3><p>Надстройка поверх вашей CRM. По выгрузке заказов выделяем спящих клиентов. VIP остаются у владельца, менеджер получает черновики для согласования.</p></div>
+<div class="spec"><span class="code-no">02</span><h3>Контроль смен и звонков</h3><p>Сопоставляем жалобы со временем заказа и филиалом. По каждому звонку показываем пропущенные пункты сценария и сумму заказа под риском.</p></div>
+<div class="spec"><span class="code-no">03</span><h3>Поиск по регламентам</h3><p>Сотрудник задаёт вопрос и получает ответ со ссылкой на пункт инструкции. Если подтверждения нет, вопрос передаётся ответственному.</p></div></section><div class="inline-links"><a href="revival.html">Проверить сегментацию ↗</a><a href="horeca-ai.html">Разобрать смену ↗</a></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="identity"><a class="brand" href="./"><img src="mark.svg" width="34" height="34" alt="Знак Bolshoi Studio" aria-hidden="true">Bolshoi Studio</a><span>Арсений Буйнаков · Екатеринбург</span><a class="textlink" href="https://t.me/Arsuxajayz">Телеграм @Arsuxajayz</a></div>
+  <nav aria-label="Услуги"><strong>Услуги</strong>
+    <a href="geo-ekaterinburg.html">SEO и GEO в Екатеринбурге</a>
+    <a href="ii-avtomatizaciya-biznesa.html">Автоматизация бизнеса</a>
+    <a href="vk-mini-apps.html">VK Mini Apps</a><a href="kp.html">Предложение для агентств</a>
+  </nav>
+  <nav aria-label="Материалы"><strong>Материалы</strong>
+    <a href="proverka-saita-dlya-ii.html">Проверка сайта для ИИ</a>
+    <a href="geo-dostavki-ekaterinburg.html">Замер сайтов доставок</a>
+    <a href="./#faq">Частые вопросы</a><a href="llms.txt">llms.txt</a>
+  </nav>
+</div></footer>
 </body>
 </html>

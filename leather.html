@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
+<link rel="icon" href="mark.svg">
+<meta name="robots" content="noindex">
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Индивидуальный пошив из премиальной кожи · Подбор заказа</title>
@@ -129,7 +131,7 @@
     <span class="pill">Без посредников</span>
   </div>
   <h1>Соберите изделие на заказ</h1>
-  <p class="sub">Выберите модель, кожу и детали. Мастер посмотрит заявку, пришлёт видео образцов кожи и согласует макет тиснения до старта работы.</p>
+  <p class="sub">Выберите модель, кожу и детали. Демонстрационный расчёт остаётся в этом браузере.</p>
 
   <div class="sec-title">1. Изделие</div>
   <div class="grid" id="itemsGrid">
@@ -162,7 +164,7 @@
 
   <div class="done-box" id="doneBox">
     <h2>Заявка сформирована</h2>
-    <p style="font-size:14px;color:var(--muted)">Вот готовая сводка, которая уходит мастеру (без лишних переписок):</p>
+    <p style="font-size:14px;color:var(--muted)">Скопируйте сводку. Данные не отправляются.</p>
     <pre id="doneText"></pre>
     <button class="cta" style="width:100%" id="copyBtn">Скопировать заявку</button>
   </div>
@@ -173,7 +175,7 @@
         <div class="price-lbl">Ориентир</div>
         <div class="price-val" id="priceVal">от 85 000 ₽</div>
       </div>
-      <button class="cta" id="submitBtn">Отправить на расчёт</button>
+      <button class="cta" id="submitBtn">Собрать заявку</button>
     </div>
   </div>
 
@@ -187,8 +189,8 @@
     function update() {
       const total = item.price + leather.add;
       document.getElementById("priceVal").textContent = fmt(total);
-      document.getElementById("summaryBox").innerHTML =
-        `<b>Ваш выбор:</b> ${item.name} · ${leather.val} · цвет «${color}».<br>После отправки мастер пришлёт живое видео кожи и согласует макет тиснения.`;
+      document.getElementById("summaryBox").textContent =
+        `Ваш выбор: ${item.name} · ${leather.val} · цвет «${color}». После отправки мастер пришлёт живое видео кожи и согласует макет тиснения.`;
     }
 
     document.querySelectorAll("#itemsGrid .opt").forEach(b => {

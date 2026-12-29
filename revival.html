@@ -1,128 +1,162 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Большой · Оживление старой базы</title>
-  <style>
-    :root { --bg:#090b10; --surf:#13161f; --surf2:#1a1e2a; --border:rgba(255,255,255,0.1); --text:#f3f4f6; --muted:#9ca3af; --accent:#ffd026; --green:#22c55e; --blue:#60a5fa; --purple:#c084fc; }
-    * { box-sizing:border-box; margin:0; padding:0; }
-    body { background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif; padding:18px; max-width:1040px; margin:0 auto; line-height:1.45; }
-    header { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; padding-bottom:16px; border-bottom:1px solid var(--border); margin-bottom:18px; }
-    .brand { display:flex; align-items:center; gap:10px; font-weight:800; font-size:18px; }
-    .badge { background:var(--accent); color:#090b10; font-size:11px; font-weight:800; padding:3px 8px; border-radius:7px; }
-    .nav { display:flex; gap:8px; flex-wrap:wrap; }
-    .btn { background:var(--surf2); color:var(--text); border:1px solid var(--border); border-radius:10px; padding:8px 14px; font-size:13px; font-weight:700; text-decoration:none; cursor:pointer; }
-    .btn-accent { background:var(--accent); color:#090b10; border-color:var(--accent); }
-    .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; margin-bottom:18px; }
-    .kpi { background:var(--surf); border:1px solid var(--border); border-radius:14px; padding:14px 16px; }
-    .kpi-lbl { font-size:12px; color:var(--muted); margin-bottom:4px; }
-    .kpi-val { font-size:24px; font-weight:800; font-variant-numeric:tabular-nums; }
-    .tabs { display:flex; gap:8px; margin-bottom:16px; flex-wrap:wrap; }
-    .tab { background:var(--surf); color:var(--muted); border:1px solid var(--border); border-radius:999px; padding:7px 14px; font-size:13px; font-weight:700; cursor:pointer; }
-    .tab.active { background:var(--accent); color:#090b10; border-color:var(--accent); }
-    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(310px,1fr)); gap:12px; }
-    .card { background:var(--surf); border:1px solid var(--border); border-radius:14px; padding:14px; display:flex; flex-direction:column; gap:8px; }
-    .card-top { display:flex; justify-content:space-between; align-items:center; gap:8px; }
-    .name { font-weight:800; font-size:15px; }
-    .seg { font-size:11px; font-weight:800; padding:3px 8px; border-radius:999px; }
-    .seg-VIP { background:rgba(192,132,252,0.16); color:var(--purple); border:1px solid rgba(192,132,252,0.4); }
-    .seg-WARM_REGULAR { background:rgba(34,197,94,0.16); color:var(--green); border:1px solid rgba(34,197,94,0.4); }
-    .seg-SLEEPING { background:rgba(96,165,250,0.16); color:var(--blue); border:1px solid rgba(96,165,250,0.4); }
-    .meta { font-size:12.5px; color:var(--muted); }
-    .draft { background:#0d1017; border:1px solid var(--border); border-radius:10px; padding:10px 12px; font-size:13px; color:#e5e7eb; white-space:pre-wrap; }
-    .foot { display:flex; justify-content:space-between; align-items:center; margin-top:auto; padding-top:4px; }
-    .act { font-size:11px; color:var(--muted); font-weight:700; }
-    .copy-btn { background:var(--surf2); color:var(--text); border:1px solid var(--border); border-radius:8px; padding:5px 10px; font-size:12px; font-weight:700; cursor:pointer; }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Модуль реактивации клиентской базы | Bolshoi Studio</title>
+  <meta name="description" content="Надстройка поверх вашей CRM. Загрузите CSV, настройте сегменты и порог VIP, оцените повторные продажи и выгрузите список.">
+  <link rel="canonical" href="https://bolshoistore.ru/revival.html">
+  <meta property="og:url" content="https://bolshoistore.ru/revival.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Модуль реактивации клиентской базы">
+  <meta property="og:description" content="Надстройка поверх вашей CRM. Загрузите CSV, настройте сегменты и порог VIP, оцените повторные продажи и выгрузите список.">
+  <meta property="og:image" content="https://bolshoistore.ru/og-cover.png">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="studio.css">
+  <link rel="stylesheet" href="revival.css">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://bolshoistore.ru/#org",
+      "name": "Bolshoi Studio",
+      "url": "https://bolshoistore.ru/",
+      "founder": {
+        "@type": "Person",
+        "name": "Арсений Буйнаков"
+      },
+      "areaServed": "Россия",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "url": "https://t.me/Arsuxajayz",
+        "availableLanguage": "ru"
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://bolshoistore.ru/revival.html#page",
+      "name": "Модуль реактивации клиентской базы",
+      "description": "Надстройка поверх вашей CRM. Загрузите CSV, настройте сегменты и порог VIP, оцените повторные продажи и выгрузите список.",
+      "url": "https://bolshoistore.ru/revival.html",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#org"
+      },
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "JavaScript"
+    }
+  ]
+}</script>
+  <script src="studio.js" defer></script>
+  <script src="revival.js" defer></script>
 </head>
 <body>
-  <header>
-    <div class="brand">
-      <span class="badge">БОЛЬШОЙ</span>
-      <span>Оживление старой базы клиентов</span>
+<header class="mast"><div class="wrap top">
+  <a class="brand" href="./"><img src="mark.svg" width="34" height="34" alt="Знак Bolshoi Studio" aria-hidden="true">Bolshoi Studio</a>
+  <nav class="menu" id="nav" aria-label="Основное меню">
+    <a href="./#checker">Проверка сайта</a><a href="./#cases">Стенды</a><a href="./#services">Услуги</a><a href="geo-audit-saita.html">Методика</a>
+  </nav>
+  <a class="contact" href="https://t.me/Arsuxajayz">Связаться <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5H19V18"/></svg></a>
+  <button class="toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Меню"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6H22M2 12H22M2 18H22"/></svg></button>
+</div></header>
+<main class="wrap lab">
+  <a class="eyebrow" href="./#cases">Инженерный стенд / 02</a>
+  <h1>Модуль реактивации клиентской базы</h1>
+  <p class="lead">Надстройка поверх вашей CRM. Настройте сегменты и оцените выручку от повторных заказов. Данные остаются в этой вкладке.</p>
+  <section class="rv" aria-label="Сегментация клиентов">
+    <div class="rv-bar">
+      <label class="rv-source">Набор данных
+        <select id="rv-source">
+          <option value="print">Типография · пример</option>
+          <option value="service">Автосервис · пример</option>
+          <option value="own" id="rv-own" hidden>Свой файл</option>
+        </select>
+      </label>
+      <button id="rv-import">Загрузить CSV</button>
+      <input type="file" id="rv-file" accept=".csv,text/csv" hidden>
+      <details class="rv-help">
+        <summary>Формат CSV</summary>
+        <div>
+          <p>Одна строка на клиента, до 10 000 клиентов и 2 МБ. Сохраните файл в UTF-8 с разделителем «,» или «;».</p>
+          <p>Обязательны имя, сумма всех заказов в рублях и дата последнего заказа (ГГГГ-ММ-ДД или ДД.ММ.ГГГГ). Вместо даты можно указать столбец «Дней» с длительностью перерыва.</p>
+          <p>Число заказов и название последнего заказа необязательны. Если число заказов не указано, расчёт учитывает один заказ. Чтобы очистить импорт, выберите любой пример.</p>
+          <button id="rv-template">Скачать шаблон CSV</button>
+        </div>
+      </details>
     </div>
-    <div class="nav">
-      <a class="btn" href="./revival_cases.html">Три диалога</a>
-      <a class="btn" href="./crm.html">← Отдел продаж</a>
-      <a class="btn btn-accent" href="./revival_preview.xlsx" download>Скачать таблицу</a>
+    <p id="rv-note" role="status"></p>
+    <div class="rv-controls">
+      <div>
+        <label for="rv-vip">Порог VIP <output id="rv-vip-value" for="rv-vip"></output></label>
+        <input id="rv-vip" type="range" min="30000" max="150000" step="1000" value="90000">
+        <small>Сумма всех заказов</small>
+      </div>
+      <div>
+        <label for="rv-days">Без заказов <output id="rv-days-value" for="rv-days"></output></label>
+        <input id="rv-days" type="range" min="30" max="180" value="90">
+        <small>Порог перехода в спящие</small>
+      </div>
+      <div>
+        <label for="rv-rate">Вернутся <output id="rv-rate-value" for="rv-rate"></output></label>
+        <input id="rv-rate" type="range" min="0" max="100" value="15">
+        <small>Доля спящих клиентов</small>
+      </div>
+      <div class="rv-total">
+        <span>Возможная выручка</span>
+        <strong id="rv-sum" aria-live="polite"></strong>
+        <small id="rv-formula"></small>
+      </div>
     </div>
-  </header>
-
-  <div class="kpis" id="kpis"></div>
-  <div class="tabs" id="tabs">
-    <button class="tab active" data-f="ALL">Все клиенты</button>
-    <button class="tab" data-f="VIP">Особые · Только лично владельцу</button>
-    <button class="tab" data-f="WARM_REGULAR">Недавние (1-6 мес)</button>
-    <button class="tab" data-f="SLEEPING">Спящие (&gt;6 мес)</button>
-  </div>
-  <div class="grid" id="grid">Загрузка...</div>
-
-  <script>
-    let allItems = [];
-    let filter = "ALL";
-
-    function fmt(n) { return new Intl.NumberFormat("ru-RU").format(Math.round(n || 0)) + " ₽"; }
-
-    function safeText(value) {
-      const node = document.createElement("span");
-      node.textContent = String(value ?? "");
-      return node.innerHTML;
-    }
-
-    function render() {
-      const grid = document.getElementById("grid");
-      const list = filter === "ALL" ? allItems : allItems.filter(x => x.segment === filter);
-      grid.innerHTML = "";
-      list.forEach(item => {
-        const card = document.createElement("div");
-        card.className = "card";
-        const segLabel = item.segment === "VIP" ? "Особые · ВРУЧНУЮ" : (item.segment === "WARM_REGULAR" ? "НЕДАВНИЙ" : "СПЯЩИЙ");
-        card.innerHTML = `
-          <div class="card-top">
-            <span class="name">${safeText(item.name)} · ${fmt(item.amount)}</span>
-            <span class="seg seg-${["VIP","WARM_REGULAR","SLEEPING"].includes(item.segment) ? item.segment : "SLEEPING"}">${segLabel}</span>
-          </div>
-          <div class="meta">Заказ: <b>${safeText(item.product)}</b> · ${safeText(item.last_purchase)} · покупок: ${safeText(item.purchases)}</div>
-          <div class="meta">${safeText(item.reason)}${item.notes ? " · " + safeText(item.notes) : ""}</div>
-          <div class="draft">${safeText(item.draft)}</div>
-          <div class="foot">
-            <span class="act">${item.action === "MANUAL_OWNER_ONLY" ? "Автоотправка запрещена (личное касание)" : "На согласование владельцу"}</span>
-            <button class="copy-btn">Скопировать</button>
-          </div>
-        `;
-        const btn = card.querySelector(".copy-btn");
-        btn.onclick = async () => {
-          try { await navigator.clipboard.writeText(item.draft); btn.textContent = "Скопировано"; setTimeout(() => btn.textContent = "Скопировать", 1500); } catch {}
-        };
-        grid.appendChild(card);
-      });
-    }
-
-    fetch("./revival_queue.json").then(r => r.json()).then(d => {
-      const owner = d.owner_only || [];
-      const queue = d.approval_queue || [];
-      allItems = [...owner, ...queue];
-      const warm = queue.filter(x => x.segment === "WARM_REGULAR").length;
-      const sleep = queue.filter(x => x.segment === "SLEEPING").length;
-      const pot = allItems.reduce((s, x) => s + (x.amount || 0), 0) * (d.conversion || 0.1);
-      document.getElementById("kpis").innerHTML = `
-        <div class="kpi"><div class="kpi-lbl">Особые (только лично владельцу)</div><div class="kpi-val" style="color:var(--purple)">${owner.length}</div></div>
-        <div class="kpi"><div class="kpi-lbl">Недавние 1-6 мес (на согласование)</div><div class="kpi-val" style="color:var(--green)">${warm}</div></div>
-        <div class="kpi"><div class="kpi-lbl">Спящие &gt;6 мес (возврат)</div><div class="kpi-val" style="color:var(--blue)">${sleep}</div></div>
-        <div class="kpi"><div class="kpi-lbl">Потенциал при 10% конверсии</div><div class="kpi-val" style="color:var(--accent)">${fmt(pot)}</div></div>
-      `;
-      render();
-    }).catch(() => { document.getElementById("grid").textContent = "Ошибка загрузки базы."; });
-
-    document.querySelectorAll(".tab").forEach(t => {
-      t.onclick = () => {
-        document.querySelectorAll(".tab").forEach(x => x.classList.remove("active"));
-        t.classList.add("active");
-        filter = t.dataset.f;
-        render();
-      };
-    });
-  </script>
+    <p class="rv-caption">Расчёт учитывает по одному повторному заказу на вернувшегося клиента по его среднему чеку. VIP исключены, автоотправка для них заблокирована.</p>
+    <div class="rv-bar rv-actions">
+      <div id="rv-segments" role="group" aria-label="Сегмент">
+        <button data-filter="all" aria-pressed="true">Все <span></span></button>
+        <button data-filter="sleep" aria-pressed="false">Спящие <span></span></button>
+        <button data-filter="recent" aria-pressed="false">Недавние <span></span></button>
+        <button data-filter="vip" aria-pressed="false">VIP <span></span></button>
+      </div>
+      <button id="rv-export">Экспорт в CSV</button>
+    </div>
+    <table class="rv-table" aria-label="Клиенты. Нажмите на имя, чтобы открыть историю и черновик">
+      <thead>
+        <tr><th>Клиент</th><th>Последний заказ</th><th>Дней без заказа</th><th>Заказов</th><th>Сумма</th><th>Сегмент</th></tr>
+      </thead>
+      <tbody id="rv-rows"></tbody>
+    </table>
+    <div class="rv-bar rv-pages">
+      <span id="rv-count" role="status"></span>
+      <button id="rv-prev">Назад</button>
+      <button id="rv-next">Далее</button>
+    </div>
+    <dialog id="rv-panel" aria-labelledby="rv-person">
+      <form method="dialog"><button autofocus>Закрыть</button></form>
+      <h2 id="rv-person"></h2>
+      <p id="rv-reason"></p>
+      <h3>История заказов</h3>
+      <p id="rv-history-note"></p>
+      <ol id="rv-history"></ol>
+      <h3><label for="rv-draft">Черновик на согласование</label></h3>
+      <textarea id="rv-draft" rows="5" maxlength="1500"></textarea>
+      <p>Правки сохраняются до смены набора или перезагрузки. Отправка отключена.</p>
+      <button id="rv-copy">Скопировать текст</button>
+      <p id="rv-copied" role="status"></p>
+    </dialog>
+  </section>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="identity"><a class="brand" href="./"><img src="mark.svg" width="34" height="34" alt="Знак Bolshoi Studio" aria-hidden="true">Bolshoi Studio</a><span>Арсений Буйнаков · Екатеринбург</span><a class="textlink" href="https://t.me/Arsuxajayz">Телеграм @Arsuxajayz</a></div>
+  <nav aria-label="Услуги"><strong>Услуги</strong>
+    <a href="geo-ekaterinburg.html">SEO и GEO в Екатеринбурге</a>
+    <a href="ii-avtomatizaciya-biznesa.html">Автоматизация бизнеса</a>
+    <a href="vk-mini-apps.html">VK Mini Apps</a><a href="kp.html">Предложение для агентств</a>
+  </nav>
+  <nav aria-label="Материалы"><strong>Материалы</strong>
+    <a href="proverka-saita-dlya-ii.html">Проверка сайта для ИИ</a>
+    <a href="geo-dostavki-ekaterinburg.html">Замер сайтов доставок</a>
+    <a href="./#faq">Частые вопросы</a><a href="llms.txt">llms.txt</a>
+  </nav>
+</div></footer>
 </body>
 </html>

@@ -1,688 +1,150 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SEO и GEO-продвижение сайтов в РФ — бесплатная проверка | Bolshoi</title>
-  <meta name="description" content="Бесплатная проверка сайта для Яндекса, Google и нейросетей (SEO + GEO аудит 0–100). Внедрение llms.txt, Schema.org, оживление CRM-базы и VK/Telegram Mini Apps в Екатеринбурге и РФ." />
-  <link rel="canonical" href="https://bolshoistore.ru/" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23dc2626'/%3E%3Ccircle cx='22' cy='22' r='5' fill='%23f97316'/%3E%3C/svg%3E" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="SEO и GEO-продвижение сайтов — бесплатная проверка | Bolshoi" />
-  <meta property="og:description" content="Проверьте сайт для Яндекса, Google, ChatGPT и Алисы бесплатно онлайн (отчёт 0–100 + PDF). Внедрение под ключ за 2–5 дней от 8 500 ₽." />
-  <meta property="og:url" content="https://bolshoistore.ru/" />
-  <meta property="og:image" content="https://bolshoistore.ru/og-cover.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="1200" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="SEO и GEO-продвижение сайтов — бесплатная проверка | Bolshoi" />
-  <meta name="twitter:description" content="Проверьте сайт для Яндекса, Google, ChatGPT и Алисы бесплатно онлайн (отчёт 0–100 + PDF)." />
-  <meta name="twitter:image" content="https://bolshoistore.ru/og-cover.png" />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://bolshoistore.ru/#org",
-        "name": "Bolshoi Studio",
-        "url": "https://bolshoistore.ru/",
-        "logo": "https://bolshoistore.ru/og-cover.png",
-        "founder": { "@type": "Person", "name": "Арсений Буйнаков" },
-        "areaServed": ["Россия", "Москва", "Екатеринбург"],
-        "sameAs": [
-          "https://github.com/Arsuxa812/bolshoi-site",
-          "https://t.me/bolshoistore",
-          "https://t.me/Arsuxajayz",
-          "https://t.me/studio_demo174_bot"
-        ],
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "contactType": "sales",
-          "url": "https://t.me/Arsuxajayz",
-          "availableLanguage": ["Russian"]
-        }
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Аудит сайта для поиска и нейросетей · SEO + GEO 2.0 | Bolshoi Studio</title>
+  <meta name="description" content="Бесплатная проверка главной страницы по 10 критериям. Две оценки, список технических проблем, черновик llms.txt и отчёт в PDF.">
+  <link rel="canonical" href="https://bolshoistore.ru/">
+  <meta property="og:url" content="https://bolshoistore.ru/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Аудит сайта для поиска и нейросетей · SEO + GEO 2.0">
+  <meta property="og:description" content="Бесплатная проверка главной страницы по 10 критериям. Две оценки, список технических проблем, черновик llms.txt и отчёт в PDF.">
+  <meta property="og:image" content="https://bolshoistore.ru/og-cover.png">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="studio.css">
+
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://bolshoistore.ru/#org",
+      "name": "Bolshoi Studio",
+      "url": "https://bolshoistore.ru/",
+      "founder": {
+        "@type": "Person",
+        "name": "Арсений Буйнаков"
       },
-      {
-        "@type": "Service",
-        "name": "GEO-аудит и продвижение сайтов в ответах нейросетей (ChatGPT, Алиса, Perplexity)",
-        "provider": { "@id": "https://bolshoistore.ru/#org" },
-        "areaServed": "Россия",
-        "offers": { "@type": "AggregateOffer", "priceCurrency": "RUB", "lowPrice": "8500", "highPrice": "25000" }
-      },
-      {
-        "@type": "Service",
-        "name": "AI Engineering: оживление старой CRM-базы, RAG-ассистенты и системы заявок",
-        "provider": { "@id": "https://bolshoistore.ru/#org" },
-        "areaServed": "Россия",
-        "offers": { "@type": "AggregateOffer", "priceCurrency": "RUB", "lowPrice": "15000", "highPrice": "45000" }
-      },
-      {
-        "@type": "Service",
-        "name": "Разработка VK Mini Apps и Telegram Mini Apps (конструкторы заказов)",
-        "provider": { "@id": "https://bolshoistore.ru/#org" },
-        "areaServed": "Россия",
-        "offers": { "@type": "AggregateOffer", "priceCurrency": "RUB", "lowPrice": "5500", "highPrice": "10500" }
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Сколько стоит GEO-подготовка сайта под ChatGPT, Алису и Perplexity?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Технический GEO-пакет (аудит, robots.txt для AI-краулеров, llms.txt, Schema.org JSON-LD и факт-FAQ) стоит 8 500 ₽ и занимает 2-3 дня. Полное внедрение с замером видимости по запросам и отчётом До/После — 15 000–25 000 ₽."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Как работает оживление старой CRM-базы без риска для VIP-клиентов?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Система делит базу на VIP (ручной режим только для владельца), недавних и спящих клиентов. Черновики повторных продаж отправляются только после одобрения владельца."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Как проходит оплата и какие сроки?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Официально по чеку самозанятого (подходит для ИП и ООО), оплата 50/50. Сроки: 2–5 дней."
-            }
-          }
-        ]
+      "areaServed": "Россия",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "url": "https://t.me/Arsuxajayz",
+        "availableLanguage": "ru"
       }
-    ]
-  }
-  </script>
-  <style>
-    :root {
-      --bg: #ffffff;
-      --paper: #faf8f6;
-      --ink: #111318;
-      --muted: #5b6170;
-      --line: #e7e3de;
-      --red: #dc2626;
-      --red-dark: #b91c1c;
-      --orange: #f97316;
-      --orange-soft: #fff4ed;
-      --red-soft: #fef2f2;
-      --green: #15803d;
-      --green-soft: #f0fdf4;
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bolshoistore.ru/#page",
+      "name": "Аудит сайта для поиска и нейросетей · SEO + GEO 2.0",
+      "description": "Бесплатная проверка главной страницы по 10 критериям. Две оценки, список технических проблем, черновик llms.txt и отчёт в PDF.",
+      "url": "https://bolshoistore.ru/",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#org"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://bolshoistore.ru/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Что означают высокие баллы SEO и GEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Они показывают, какие технические требования выполняет главная страница. Частоту упоминаний компании в ответах ИИ нужно измерять отдельно по конкретным запросам."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что понадобится для проверки?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Публичный домен и город, в котором работает компания. Доступ к системе управления сайтом не требуется."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Как устроена работа с агентствами?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Агентство ведёт проект и общается с заказчиком. Мы согласуем объём работ, подготовим изменения и передадим отчёт для проверки."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Как оформляется заказ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Автор проекта Арсений Буйнаков работает с 2025 года. До начала работ согласуем смету и сроки. Предоплата составляет 50%, остаток оплачивается после сдачи. После оплаты выдаём чек самозанятого."
+          }
+        }
+      ]
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      background: var(--bg);
-      color: var(--ink);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
-      line-height: 1.5;
-      -webkit-font-smoothing: antialiased;
-    }
-    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 18px; }
-
-    /* Header */
-    header {
-      border-bottom: 1px solid var(--line);
-      background: rgba(255, 255, 255, 0.94);
-      position: sticky;
-      top: 0;
-      z-index: 40;
-      backdrop-filter: blur(8px);
-    }
-    .head-in {
-      height: 64px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      text-decoration: none;
-      color: var(--ink);
-      font-weight: 900;
-      font-size: 17px;
-      letter-spacing: -0.02em;
-    }
-    .brand-mark {
-      width: 24px;
-      height: 24px;
-      border-radius: 7px;
-      background: var(--red);
-      position: relative;
-      display: inline-block;
-    }
-    .brand-mark::after {
-      content: "";
-      position: absolute;
-      right: 4px;
-      bottom: 4px;
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--orange);
-    }
-    .nav { display: flex; align-items: center; gap: 20px; }
-    .nav a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 600; }
-    .nav a:hover { color: var(--ink); }
-    .nav a.btn, .nav a.btn:hover { color: #fff; }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      background: var(--red);
-      color: #fff;
-      text-decoration: none;
-      border: none;
-      border-radius: 10px;
-      padding: 11px 18px;
-      font-size: 14.5px;
-      font-weight: 700;
-      cursor: pointer;
-      transition: background 0.14s ease, transform 0.08s ease;
-    }
-    .btn:hover { background: var(--red-dark); }
-    .btn:active { transform: scale(0.99); }
-    .btn-orange { background: var(--orange); color: #fff; }
-    .btn-orange:hover { background: #ea580c; }
-    .btn-outline {
-      background: #fff;
-      color: var(--ink);
-      border: 1.5px solid var(--line);
-    }
-    .btn-outline:hover { background: var(--paper); border-color: #d4cec7; }
-
-    /* Hero + Live Checker */
-    .hero { padding: 48px 0 36px; border-bottom: 1px solid var(--line); background: var(--paper); }
-    .kicker {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 12px;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--red);
-      margin-bottom: 14px;
-    }
-    .kicker-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--orange); }
-    h1 {
-      font-size: clamp(30px, 5vw, 52px);
-      font-weight: 900;
-      line-height: 1.06;
-      letter-spacing: -0.03em;
-      max-width: 820px;
-      margin-bottom: 14px;
-    }
-    h1 span { color: var(--red); }
-    .hero-sub {
-      font-size: 17px;
-      color: var(--muted);
-      max-width: 680px;
-      margin-bottom: 26px;
-    }
-
-    /* Interactive Checker Box */
-    .checker-card {
-      background: #fff;
-      border: 1.5px solid var(--line);
-      border-radius: 18px;
-      padding: 20px;
-      box-shadow: 0 12px 32px rgba(17, 19, 24, 0.05);
-    }
-    .checker-form {
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-    .url-input {
-      flex: 1 1 280px;
-      border: 1.5px solid #d6d1ca;
-      border-radius: 11px;
-      padding: 14px 16px;
-      font-size: 16px;
-      font-family: inherit;
-      color: var(--ink);
-      outline: none;
-    }
-    .url-input:focus { border-color: var(--red); }
-    .checker-btn { padding: 14px 24px; font-size: 15.5px; }
-    .samples {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-      margin-top: 12px;
-      font-size: 13px;
-      color: var(--muted);
-    }
-    .sample-chip {
-      background: var(--paper);
-      border: 1px solid var(--line);
-      color: var(--ink);
-      border-radius: 999px;
-      padding: 4px 11px;
-      font-size: 12.5px;
-      font-weight: 600;
-      cursor: pointer;
-    }
-    .sample-chip:hover { border-color: var(--orange); color: var(--red); }
-
-    /* Live Result Panel */
-    .result-panel {
-      margin-top: 20px;
-      padding-top: 20px;
-      border-top: 1px solid var(--line);
-      display: none;
-    }
-    .result-panel.open { display: block; }
-    .res-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 16px;
-      flex-wrap: wrap;
-      margin-bottom: 18px;
-    }
-    .res-domain { font-size: 13px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
-    .res-verdict { font-size: 20px; font-weight: 800; margin-top: 2px; }
-    .score-box {
-      display: flex;
-      align-items: baseline;
-      gap: 4px;
-      padding: 10px 16px;
-      border-radius: 12px;
-      background: var(--red-soft);
-      border: 1px solid #fecaca;
-    }
-    .score-box.good { background: var(--green-soft); border-color: #bbf7d0; }
-    .score-box.mid { background: var(--orange-soft); border-color: #fed7aa; }
-    .score-num { font-size: 32px; font-weight: 900; font-variant-numeric: tabular-nums; color: var(--red); }
-    .score-box.good .score-num { color: var(--green); }
-    .score-box.mid .score-num { color: var(--orange); }
-    .score-max { font-size: 14px; font-weight: 700; color: var(--muted); }
-
-    .axes-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
-      gap: 10px;
-      margin-bottom: 18px;
-    }
-    .axis {
-      background: var(--paper);
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      padding: 12px;
-    }
-    .axis-head { display: flex; justify-content: space-between; font-size: 13px; font-weight: 700; margin-bottom: 7px; }
-    .axis-bar { height: 7px; background: #e5e7eb; border-radius: 999px; overflow: hidden; margin-bottom: 6px; }
-    .axis-fill { height: 100%; background: var(--red); border-radius: 999px; transition: width 0.35s ease; }
-    .axis-fill.mid { background: var(--orange); }
-    .axis-fill.good { background: var(--green); }
-    .axis-note { font-size: 12px; color: var(--muted); }
-
-    .issues-box {
-      background: var(--orange-soft);
-      border: 1px solid #fed7aa;
-      border-radius: 12px;
-      padding: 14px 16px;
-      margin-bottom: 16px;
-    }
-    .issues-box h3 { font-size: 14px; font-weight: 800; color: #9a3412; margin-bottom: 6px; }
-    .issues-box ul { padding-left: 18px; font-size: 13.5px; color: #7c2d12; display: flex; flex-direction: column; gap: 4px; }
-
-    .res-cta {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 14px;
-      flex-wrap: wrap;
-      background: var(--ink);
-      color: #fff;
-      border-radius: 14px;
-      padding: 16px 18px;
-    }
-    .res-cta b { display: block; font-size: 16px; margin-bottom: 2px; }
-    .res-cta span { font-size: 13px; color: #cbd5e1; }
-
-    /* Sections */
-    section.block { padding: 52px 0; border-bottom: 1px solid var(--line); }
-    .sec-kicker { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--orange); margin-bottom: 8px; }
-    h2.sec-title { font-size: clamp(24px, 3.6vw, 34px); font-weight: 900; letter-spacing: -0.025em; margin-bottom: 10px; }
-    .sec-lead { font-size: 16px; color: var(--muted); max-width: 680px; margin-bottom: 26px; }
-
-    .cards-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; }
-    .p-card {
-      background: #fff;
-      border: 1.5px solid var(--line);
-      border-radius: 16px;
-      padding: 22px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-    .p-card.hot { border-color: var(--red); background: linear-gradient(180deg, #fffafa 0%, #ffffff 35%); }
-    .p-tag { font-size: 11.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--red); }
-    .p-card h3 { font-size: 20px; font-weight: 800; }
-    .p-price { font-size: 24px; font-weight: 900; font-variant-numeric: tabular-nums; }
-    .p-price small { font-size: 13px; font-weight: 600; color: var(--muted); }
-    .p-list { padding-left: 18px; font-size: 14px; color: #374151; display: flex; flex-direction: column; gap: 6px; margin: 4px 0 12px; }
-    .p-foot { margin-top: auto; padding-top: 8px; display: flex; gap: 8px; flex-wrap: wrap; }
-
-    /* Cases / Demos */
-    .case-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
-    .case-item {
-      background: var(--paper);
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      padding: 18px;
-      text-decoration: none;
-      color: var(--ink);
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-    .case-item:hover { border-color: var(--orange); background: #fff; }
-    .case-num { font-size: 12px; font-weight: 800; color: var(--orange); }
-    .case-item b { font-size: 16px; }
-    .case-item span { font-size: 13.5px; color: var(--muted); }
-
-    /* FAQ */
-    .faq-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
-    .faq-box { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
-    .faq-box h3 { font-size: 15.5px; font-weight: 800; margin-bottom: 6px; }
-    .faq-box p { font-size: 14px; color: var(--muted); }
-
-    footer { padding: 28px 0 42px; font-size: 13px; color: var(--muted); }
-    .foot-in { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
-    footer a { color: var(--ink); text-decoration: none; font-weight: 600; }
-
-    @media (max-width: 680px) {
-      .nav a:not(.btn) { display: none; }
-      .hero { padding: 32px 0 28px; }
-    }
-  </style>
+  ]
+}</script>
+  <script src="studio.js" defer></script>
+  <script src="audit.js" defer></script>
 </head>
 <body>
-  <header>
-    <div class="wrap head-in">
-      <a class="brand" href="./"><span class="brand-mark"></span>BOLSHOI GEO</a>
-      <nav class="nav">
-        <a href="#checker">Проверка сайта</a>
-        <a href="#services">Услуги</a>
-        <a href="#cases">Живые демо</a>
-        <a href="#faq">FAQ</a>
-        <a class="btn" href="https://t.me/Arsuxajayz" target="_blank" rel="noopener">Написать в ТГ</a>
-      </nav>
+<header class="mast"><div class="wrap top">
+  <a class="brand" href="./"><img src="mark.svg" width="34" height="34" alt="Знак Bolshoi Studio" aria-hidden="true">Bolshoi Studio</a>
+  <nav class="menu" id="nav" aria-label="Основное меню">
+    <a href="./#checker">Проверка сайта</a><a href="./#cases">Стенды</a><a href="./#services">Услуги</a><a href="geo-audit-saita.html">Методика</a>
+  </nav>
+  <a class="contact" href="https://t.me/Arsuxajayz">Связаться <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5H19V18"/></svg></a>
+  <button class="toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Меню"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6H22M2 12H22M2 18H22"/></svg></button>
+</div></header>
+<main class="wrap">
+<div class="hero">
+  <div><span class="eyebrow">SEO + GEO 2.0</span>
+    <h1>Как ваш сайт видят<br>поиск и нейросети</h1>
+    <p class="lead">Проверим главную страницу по 10 критериям. В PDF вы увидите оценки SEO и GEO, технические ошибки и рекомендации.</p>
+  </div>
+  <img src="layers.svg" alt="Слои проверки сайта от правил обхода до разметки и HTML" width="510" style="height:auto" height="324">
+</div>
+<section class="audit" id="checker" aria-labelledby="audit-title">
+  <div class="section-head"><h2 id="audit-title">Проверка сайта</h2><a class="textlink" href="geo-audit-saita.html">Методика оценки ↗</a></div>
+  <form id="audit-form" method="post" action="/api/geo/audit" novalidate>
+    <div class="controls">
+      <label>Домен сайта<span class="input-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12H22"/></svg><input id="domain" name="url" required maxlength="512" placeholder="example.ru" inputmode="url" autocomplete="url" spellcheck="false"></span></label>
+      <label>Город<span class="input-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg><input id="city" name="city" required maxlength="45" value="Екатеринбург" autocomplete="address-level2"></span></label>
+      <button class="action" id="submit-audit" type="submit"><span>Проверить сайт</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12H21M14 5L21 12 14 19"/></svg></button>
     </div>
-  </header>
-
-  <section class="hero" id="checker">
-    <div class="wrap">
-      <div class="kicker"><span class="kicker-dot"></span>Проверка сайта для бизнеса</div>
-      <h1>Проверьте, что <span>нейросети могут узнать</span> о вашем бизнесе</h1>
-      <p class="hero-sub">Укажите домен и город. Проверим, какие сведения о компании доступны нейросетям, и подготовим отчёт по пяти критериям.</p>
-
-      <div class="checker-card">
-        <form class="checker-form" id="geoForm">
-          <input class="url-input" id="siteUrl" aria-label="Домен" maxlength="512" placeholder="Домен сайта" required />
-          <label style="display:flex;align-items:center;gap:8px;flex:1 1 190px;min-width:0">Город<input class="url-input" style="min-width:0;width:100%" id="geoCity" maxlength="45" value="Москва" required /></label>
-          <button class="btn checker-btn" type="submit" id="checkBtn">Проверить сайт →</button>
-        </form>
-        <p id="geoStatus" role="status" style="margin-top:10px"></p>
-        <a style="display:inline-block;color:#993200;text-decoration:underline;font-size:14px" href="https://ubuntu-4gb-fsn1-1.tailfd62e5.ts.net:8443/api/geo/check" target="_blank" rel="noopener noreferrer">Если проверка не запускается, откройте её в отдельной вкладке</a>
-        <div class="samples">
-          <span>Проверить для примера</span>
-          <button type="button" class="sample-chip" data-url="tilda.cc">tilda.cc</button>
-          <button type="button" class="sample-chip" data-url="habr.com">habr.com</button>
-          <button type="button" class="sample-chip" data-url="bolshoistore.ru">bolshoistore.ru</button>
-          <button type="button" class="sample-chip" data-url="timeweb.com">timeweb.com</button>
-        </div>
-
-        <div class="result-panel" id="resultPanel">
-          <div class="res-top">
-            <div>
-              <div class="res-domain" id="resDomain">SITE</div>
-              <div class="res-verdict" id="resVerdict">Результат проверки</div>
-            </div>
-            <div style="display:flex;gap:10px;flex-wrap:wrap">
-              <div class="score-box" id="seoScoreBox" style="flex-direction:column;align-items:center;gap:2px">
-                <div style="font-size:11px;font-weight:800;text-transform:uppercase;color:var(--muted)">SEO (Яндекс/Google)</div>
-                <div><span class="score-num" id="seoScoreNum">0</span><span class="score-max"> / 100</span></div>
-              </div>
-              <div class="score-box" id="scoreBox" style="flex-direction:column;align-items:center;gap:2px">
-                <div style="font-size:11px;font-weight:800;text-transform:uppercase;color:var(--muted)">GEO (Нейросети)</div>
-                <div><span class="score-num" id="scoreNum">0</span><span class="score-max"> / 100</span></div>
-              </div>
-            </div>
-          </div>
-          <div style="font-size:12px;font-weight:800;text-transform:uppercase;color:var(--orange);margin:4px 0 8px">Классическое SEO (5 критериев)</div>
-          <div class="axes-grid" id="seoAxesGrid"></div>
-          <div style="font-size:12px;font-weight:800;text-transform:uppercase;color:var(--red);margin:6px 0 8px">GEO для нейросетей (5 критериев)</div>
-          <div class="axes-grid" id="axesGrid"></div>
-          <div class="issues-box" id="issuesBox">
-            <h3>Что стоит исправить (SEO и GEO)</h3>
-            <ul id="issuesList"></ul>
-          </div>
-          <div id="llmsPreviewBox" style="display:none;background:#111318;color:#e5e7eb;border-radius:12px;padding:14px 16px;margin-bottom:16px">
-            <div style="font-size:12px;font-weight:800;text-transform:uppercase;color:#fb923c;margin-bottom:6px">Превью рекомендуемого /llms.txt для вашего сайта</div>
-            <pre id="llmsPreviewText" style="white-space:pre-wrap;font-family:ui-monospace,Consolas,monospace;font-size:12.5px;line-height:1.5;margin:0"></pre>
-          </div>
-          <div class="res-cta">
-            <div>
-              <b>Ваш PDF-отчёт SEO + GEO готов</b><span>Внутри обе шкалы (0–100) и план исправлений. Отчёт хранится сутки.</span>
-            </div>
-            <div style="display:flex;gap:8px;flex-wrap:wrap">
-              <a class="btn btn-orange" id="geoPdf" target="_blank" rel="noopener">Скачать PDF</a>
-              <a class="btn" href="https://t.me/Arsuxajayz" target="_blank" rel="noopener">Заказать исправления →</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="block" id="services">
-    <div class="wrap">
-      <div class="sec-kicker">Услуги и прозрачные цены</div>
-      <h2 class="sec-title">Не «просто боты», а конкретные системы для роста заявок</h2>
-      <p class="sec-lead">Работаем официально как самозанятый (чеки для ИП и ООО), оплата поэтапная 50/50, сроки 2–5 дней.</p>
-
-      <div class="cards-3">
-        <article class="p-card hot">
-          <span class="p-tag">SEO + GEO фундамент</span>
-          <h3>Пакет файлов или установка под ключ</h3>
-          <div class="p-price">8 500 / 15 000 ₽ <small>· 2–5 дней</small></div>
-          <ul class="p-list">
-            <li><strong>8 500 ₽ — готовый пакет + инструкция:</strong> <code>robots.txt</code>, <code>/llms.txt</code>, <code>Schema.org JSON-LD</code>, <code>Title/H1</code>, факт-FAQ и PDF-разбор</li>
-            <li><strong>15 000 ₽ — установка под ключ:</strong> ставим на ваш сайт, проверяем индексацию и делаем контрольный замер «До / После»</li>
-            <li>Официально по чеку самозанятого, оплата 50/50</li>
-          </ul>
-          <div class="p-foot">
-            <a class="btn" href="https://t.me/Arsuxajayz" target="_blank" rel="noopener">Обсудить SEO + GEO →</a>
-          </div>
-        </article>
-
-        <article class="p-card">
-          <span class="p-tag">AI Engineering</span>
-          <h3>Оживление CRM-базы и RAG</h3>
-          <div class="p-price">от 15 000 ₽ <small>· 3–7 дней</small></div>
-          <ul class="p-list">
-            <li>Сегментация старых клиентов: VIP (лично владельцу), Недавние, Спящие</li>
-            <li>Вежливые черновики повторных продаж на одобрение владельца</li>
-            <li>RAG-ассистент по прайсам и PDF компании без галлюцинаций</li>
-            <li>Выгрузка в Excel, Google Таблицы и уведомления в Телеграм</li>
-            <li>Маршрутизация на дешёвые/локальные модели (экономия на API)</li>
-          </ul>
-          <div class="p-foot">
-            <a class="btn btn-outline" href="./revival.html">Открыть стенд сегментации базы</a>
-          </div>
-        </article>
-
-        <article class="p-card">
-          <span class="p-tag">Быстрый вход</span>
-          <h3>VK и Telegram Mini Apps</h3>
-          <div class="p-price">5 500 – 10 500 ₽ <small>· 2–3 дня</small></div>
-          <ul class="p-list">
-            <li>Конструктор заказов прямо внутри сообщества ВК (<code>vk-bridge</code>) или ТГ</li>
-            <li>Автоподхват профиля клиента без паролей и переходов на сайт</li>
-            <li>Мгновенная заявка менеджеру + автозапись в Google Таблицу</li>
-            <li>Реальные фото ваших работ, точный расчёт и реквизиты оплаты</li>
-            <li>Поддержка и хостинг: 500 или 1 500 ₽/мес</li>
-          </ul>
-          <div class="p-foot">
-            <a class="btn btn-outline" href="https://arsuxa812.github.io/studio-miniapp/index.html" target="_blank" rel="noopener">Открыть демонстрацию ↗</a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="block" id="cases">
-    <div class="wrap">
-      <div class="sec-kicker">Интерактивные стенды</div>
-      <h2 class="sec-title">Рабочие прототипы и технические замеры</h2>
-      <p class="sec-lead">Открытые интерактивные стенды, методика аудита и документация — можно проверить в работе до старта пилота.</p>
-
-      <div class="case-strip">
-        <a class="case-item" href="./geo-dostavki-ekaterinburg.html">
-          <span class="case-num">01 · GEO-ИССЛЕДОВАНИЕ</span>
-          <b>Замер доставок ЕКБ</b>
-          <span>Реальный технический срез видимости сайтов в нейросетях (0–100)</span>
-        </a>
-        <a class="case-item" href="./revival.html">
-          <span class="case-num">02 · МОДУЛЬ РЕАКТИВАЦИИ</span>
-          <b>Аналитик клиентской базы</b>
-          <span>Надстройка поверх CRM: сегментация VIP / Недавние / Спящие + Excel</span>
-        </a>
-        <a class="case-item" href="./horeca-ai.html">
-          <span class="case-num">03 · HORECA AI SUITE</span>
-          <b>Контроль смен, звонков и RAG</b>
-          <span>Прототип 3-в-1: радар отзывов, аудит звонков и база знаний</span>
-        </a>
-        <a class="case-item" href="./Bolshoi_KP_2027.pdf" target="_blank" rel="noopener">
-          <span class="case-num">04 · PDF-ДОКУМЕНТАЦИЯ</span>
-          <b>КП для директоров и агентств</b>
-          <span>2-страничный PDF со структурой работ и условиями пилота</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <section class="block" id="faq">
-    <div class="wrap">
-      <div class="sec-kicker">Коротко по делу · Доверие и факты</div>
-      <h2 class="sec-title">Частые вопросы, опыт и реквизиты</h2>
-      <div class="faq-grid">
-        <div class="faq-box">
-          <h3>Вы гарантируете 1-е место в ChatGPT завтра?</h3>
-          <p>Нет, мы не продаём воздух. Мы делаем полный технический фундамент GEO (robots.txt, llms.txt, Schema.org, факт-FAQ и план цитируемости), чтобы нейросети вообще могли читать ваш сайт и включать его в рекомендации.</p>
-        </div>
-        <div class="faq-box">
-          <h3>Можно ли работать с вами как с подрядчиком для агентства?</h3>
-          <p>Да, мы работаем как белый технический подрядчик для маркетологов и SEO-студий: Москва, Екатеринбург и вся Россия. Вы ведёте клиента, мы закрываем всю технику, код и PDF-аудиты за 2–5 дней.</p>
-        </div>
-        <div class="faq-box">
-          <h3>Автор проекта, опыт, отзывы и официальные реквизиты</h3>
-          <p>Автор и руководитель Bolshoi Studio — Арсений Буйнаков (Екатеринбург). Работаем с 2025 года: в продакшене запущены экосистемные проекты (Bolshoi Store, тренажёр ЕГЭ/ОГЭ 2027, VK Mini Apps для мастерских). Реальные отзывы клиентов и разборы пилотов предоставляем по запросу в Телеграме @Arsuxajayz. Работаем официально как самозанятый РФ (выдаём чеки для физлиц, ИП и ООО, реквизиты и договор предоставляются до оплаты, предоплата 50/50).</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <footer>
-    <div class="wrap foot-in">
-      <span>Bolshoi Studio · Арсений Буйнаков · AI Engineering &amp; GEO · 2026–2027</span>
-      <span><a href="./geo-ekaterinburg.html">GEO Екатеринбург</a> · <a href="./geo-dostavki-ekaterinburg.html">Рейтинг доставок ЕКБ</a> · <a href="./geo-audit-saita.html">SEO+GEO аудит</a> · <a href="./ii-avtomatizaciya-biznesa.html">ИИ-автоматизация</a> · <a href="./proverka-saita-dlya-ii.html">Проверка для ИИ</a> · <a href="./vk-mini-apps.html">VK Mini Apps</a> · <a href="./horeca-ai.html">HoReCa AI</a> · <a href="./llms.txt">llms.txt</a> · <a href="https://t.me/Arsuxajayz">@Arsuxajayz</a></span>
-    </div>
-  </footer>
-
-  <script>
-    const form = document.getElementById("geoForm");
-    const input = document.getElementById("siteUrl");
-    const panel = document.getElementById("resultPanel");
-    const btn = document.getElementById("checkBtn");
-
-    const api = location.protocol === "http:"
-      ? "http://crm.bolshoistore.ru:8090/api/geo"
-      : "https://ubuntu-4gb-fsn1-1.tailfd62e5.ts.net:8443/api/geo";
-    const city = document.getElementById("geoCity");
-    const statusLine = document.getElementById("geoStatus");
-    const field = (id,value) => document.getElementById(id).textContent = value;
-    function element(tag,cls,value) {
-      const node = document.createElement(tag);
-      node.className = cls;
-      node.textContent = value;
-      return node;
-    }
-    function buildAxesNodes(entries) {
-      return entries.map(([label,value])=>{
-        const box = element("div","axis","");
-        const head = element("div","axis-head","");
-        head.append(element("span","",label),element("span","",value+"/20"));
-        const track = element("div","axis-bar","");
-        const bar = element("div","axis-fill "+(value>=15?"good":value>=8?"mid":""),"");
-        bar.style.width = value*5 + "%";
-        track.append(bar);
-        box.append(head,track);
-        return box;
-      });
-    }
-    function renderResult(r) {
-      const axes = Object.entries(r.axes);
-      if (axes.length !== 5 || !axes.every(([,v])=>Number.isInteger(v) && v>=0 && v<=20)
-          || axes.reduce((n,[,v])=>n+v,0)!==r.score || !/^[a-f0-9]{32}$/.test(r.report_id)) throw Error();
-      field("resDomain",new URL(r.url).hostname + " · " + r.city);
-      field("resVerdict",r.cached ? "Сохранённая проверка за последние сутки" : "Главная страница проверена (методика v" + (r.methodology_version || "2.0") + ")");
-      field("scoreNum",r.score);
-      document.getElementById("scoreBox").className = "score-box " + (r.score>=70?"good":r.score>=45?"mid":"");
-      document.getElementById("axesGrid").replaceChildren(...buildAxesNodes(axes));
-
-      if (typeof r.seo_score === "number" && r.seo_axes) {
-        field("seoScoreNum", r.seo_score);
-        document.getElementById("seoScoreBox").className = "score-box " + (r.seo_score>=70?"good":r.seo_score>=45?"mid":"");
-        document.getElementById("seoAxesGrid").replaceChildren(...buildAxesNodes(Object.entries(r.seo_axes)));
-      }
-
-      const allIssues = [...(r.seo_issues || []).map(x => "SEO: " + x), ...(r.issues || []).map(x => "GEO: " + x)];
-      document.getElementById("issuesList").replaceChildren(...(allIssues.length?allIssues:["Замечаний по выбранным признакам нет."]).map(t=>element("li","",t)));
-
-      const llmsBox = document.getElementById("llmsPreviewBox");
-      if (r.llms_preview) {
-        field("llmsPreviewText", r.llms_preview);
-        llmsBox.style.display = "block";
-      } else {
-        llmsBox.style.display = "none";
-      }
-      document.getElementById("geoPdf").href = api+"/pdf/"+r.report_id;
-      panel.classList.add("open");
-    }
-    form.addEventListener("submit",async e=>{
-      e.preventDefault();
-      if(btn.disabled) return;
-      panel.classList.remove("open");
-      const data = {url:input.value.trim(),city:city.value.trim()};
-      btn.disabled=input.disabled=city.disabled=true;
-      statusLine.textContent="Проверяем главную страницу и готовим отчёт. Это может занять до полутора минут.";
-      try {
-        const response = await fetch(api+"/audit",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(data),signal:AbortSignal.timeout(95000)});
-        if(!response.ok){
-          statusLine.textContent=response.status===429?"Лимит проверок исчерпан. Повторите через час.":response.status===400||response.status===422?"Укажите домен без пути и город кириллицей. Доступны только публичные сайты.":"Сайт не ответил или проверка временно недоступна. Повторите позже.";
-          return;
-        }
-        renderResult(await response.json());
-        statusLine.textContent="";
-      }catch{
-        statusLine.textContent="Не удалось получить отчёт. Проверьте соединение и повторите позже.";
-      }finally{btn.disabled=input.disabled=city.disabled=false;}
-    });
-    document.querySelectorAll(".sample-chip").forEach(ch=>ch.addEventListener("click",()=>{
-      if(!btn.disabled){input.value=ch.dataset.url;form.requestSubmit();}
-    }));
-  </script>
+    <p class="hint">Пример домена <button class="example" type="button">bolshoistore.ru</button></p>
+  </form>
+  <noscript>Для проверки включите JavaScript в браузере.</noscript>
+  <p id="status" class="notice" role="status" aria-live="polite"></p>
+  <div class="report" id="report" hidden>
+    <p class="report-label" id="source"></p>
+    <div class="scales" id="scales"></div>
+    <details><summary>Предпросмотр llms.txt</summary><pre id="preview"></pre></details>
+    <div class="section-head"><a class="action" id="pdf" download="audit.pdf">Скачать PDF ↓</a><span class="tiny">Отчёт доступен сутки с момента проверки.</span></div>
+  </div>
+</section>
+<section class="block" id="cases"><h2>Инженерные стенды<sup>03</sup></h2>
+<a class="line-link " href="geo-diff-lab.html"><span class="code-no">01</span><h3>Инспектор SEO + GEO</h3><p>Сравните код двух версий каталога. Посмотрите, какие данные извлекает краулер после каждой правки.</p><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5H19V18"/></svg></a>
+<a class="line-link " href="revival.html"><span class="code-no">02</span><h3>Реактивация клиентской базы</h3><p>Загрузите CSV, задайте пороги отбора и оцените выручку от повторных заказов.</p><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5H19V18"/></svg></a>
+<a class="line-link " href="horeca-ai.html"><span class="code-no">03</span><h3>HoReCa AI Suite</h3><p>Найдите смену с ростом жалоб, разберите звонок по таймкодам и проверьте ответ по регламенту.</p><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5H19V18"/></svg></a></section>
+<section class="block" id="services"><h2>Услуги<sup>03</sup></h2>
+<a class="line-link service" href="geo-ekaterinburg.html"><span class="code-no">01</span><h3>Аудит и внедрение SEO + GEO</h3><p>Подготовим разметку за 2–3 дня. После внедрения сравним результаты двух проверок.</p><span class="numbers">от 8 500 ₽</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5H19V18"/></svg></a>
+<a class="line-link service" href="ii-avtomatizaciya-biznesa.html"><span class="code-no">02</span><h3>Автоматизация бизнеса</h3><p>Настроим сегментацию базы, проверку звонков или поиск по документам компании.</p><span class="numbers">от 15 000 ₽</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5H19V18"/></svg></a>
+<a class="line-link service" href="vk-mini-apps.html"><span class="code-no">03</span><h3>Мини-приложения ВКонтакте</h3><p>Соберём каталог с расчётом цены и передадим заявку из сообщества менеджеру.</p><span class="numbers">от 5 500 ₽</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5H19V18"/></svg></a></section>
+<section class="block" id="faq"><h2>Частые вопросы</h2><details class="qa"><summary>Что означают высокие баллы SEO и GEO?</summary><p>Они показывают, какие технические требования выполняет главная страница. Частоту упоминаний компании в ответах ИИ нужно измерять отдельно по конкретным запросам.</p></details><details class="qa"><summary>Что понадобится для проверки?</summary><p>Публичный домен и город, в котором работает компания. Доступ к системе управления сайтом не требуется.</p></details><details class="qa"><summary>Как устроена работа с агентствами?</summary><p>Агентство ведёт проект и общается с заказчиком. Мы согласуем объём работ, подготовим изменения и передадим отчёт для проверки.</p></details><details class="qa"><summary>Как оформляется заказ?</summary><p>Автор проекта Арсений Буйнаков работает с 2025 года. До начала работ согласуем смету и сроки. Предоплата составляет 50%, остаток оплачивается после сдачи. После оплаты выдаём чек самозанятого.</p></details></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="identity"><a class="brand" href="./"><img src="mark.svg" width="34" height="34" alt="Знак Bolshoi Studio" aria-hidden="true">Bolshoi Studio</a><span>Арсений Буйнаков · Екатеринбург</span><a class="textlink" href="https://t.me/Arsuxajayz">Телеграм @Arsuxajayz</a></div>
+  <nav aria-label="Услуги"><strong>Услуги</strong>
+    <a href="geo-ekaterinburg.html">SEO и GEO в Екатеринбурге</a>
+    <a href="ii-avtomatizaciya-biznesa.html">Автоматизация бизнеса</a>
+    <a href="vk-mini-apps.html">VK Mini Apps</a><a href="kp.html">Предложение для агентств</a>
+  </nav>
+  <nav aria-label="Материалы"><strong>Материалы</strong>
+    <a href="proverka-saita-dlya-ii.html">Проверка сайта для ИИ</a>
+    <a href="geo-dostavki-ekaterinburg.html">Замер сайтов доставок</a>
+    <a href="./#faq">Частые вопросы</a><a href="llms.txt">llms.txt</a>
+  </nav>
+</div></footer>
 </body>
 </html>

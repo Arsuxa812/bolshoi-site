@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 324" fill="none" stroke="#194eee" stroke-linejoin="round">
+<defs>
+ <pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r=".8" fill="#bdc9e6" stroke="none"/></pattern>
+ <pattern id="stripe" patternUnits="userSpaceOnUse" width="4" height="4"><path d="M0 4 4 0M-1 1 1 -1M3 5 5 3" stroke-width=".65"/></pattern>
+ <path id="base" d="M81 105 283 16 426 80 224 169Z"/>
+ <path id="rim" d="M81 105v6l143 64 202-89v-6l-202 89Z"/>
+ <path id="cross" d="M-5 0H5M0-5V5"/>
+ <g id="dot"><circle r="4" fill="white"/><circle r="1.7" fill="#194eee"/></g>
+</defs>
+<path fill="url(#grid)" stroke="none" d="M0 0H510V324H0Z"/>
+<g stroke="#8293b7"><use href="#cross" x="21" y="21"/><use href="#cross" x="483" y="21"/><use href="#cross" x="21" y="301"/><use href="#cross" x="483" y="301"/></g>
+<g stroke-dasharray="3 4"><path d="M81 105V239M426 80V214M283 16V150"/><path d="m41 221 250-110 172 76-250 110Z" stroke="#b1c2ed"/></g>
+<g transform="translate(0 125)">
+<use href="#rim" fill="white"/><use href="#rim" fill="url(#stripe)"/>
+<use href="#base" fill="#f3f7ff"/>
+<g transform="matrix(1 -.44 1 .445 81 105)">
+<path d="M24 24H95V44H156V96H194M40 95H84V75H123V119H174M19 54H60V72H94" />
+<g fill="white"><rect x="14" y="16" width="28" height="16"/><rect x="67" y="86" width="23" height="19"/><rect x="112" y="69" width="25" height="16"/><rect x="164" y="109" width="22" height="16"/></g>
+<g fill="#194eee"><circle cx="40" cy="95" r="5"/><circle cx="156" cy="96" r="5"/><circle cx="60" cy="54" r="5"/></g>
+</g></g>
+<g transform="translate(0 63)">
+<use href="#rim" fill="#1035be" stroke="#1035be"/><use href="#base" fill="#194eee"/>
+<g transform="matrix(1 -.44 1 .445 81 105)" stroke="#d6e5ff">
+<path d="M11 12H190V130H11Z" stroke-dasharray="3 3"/>
+<path stroke-width="3" d="M24 36H89M24 46H62M24 56H137M24 66H79M24 76H125M24 86H97M24 96H75M24 106H102M24 116H54M117 116H168" />
+<path stroke-width="1.4" d="M119 102H168V77M144 92H180M135 82H180M157 72H180"/>
+</g></g>
+<use href="#rim" fill="#dbe6ff"/><use href="#base" fill="white" stroke-width="1.6"/>
+<g transform="matrix(1 -.44 1 .445 81 105)">
+<path d="M0 20H202"/>
+<g fill="#194eee"><circle cx="11" cy="10" r="2"/><circle cx="19" cy="10" r="2"/><circle cx="27" cy="10" r="2"/><path d="M16 40H96V49H16ZM16 82H55V94H16Z"/></g>
+<path d="M16 60H101M16 66H77M16 72H87" stroke-width="2"/>
+<path fill="#f1f5ff" d="M113 36H186V94H113Z"/><path fill="url(#stripe)" d="m113 94 26-35 15 14 13-21 19 42Z"/><circle cx="131" cy="49" r="5"/>
+<path d="M16 109H186M16 118H59M16 124H45M80 118H121M80 124H109M142 118H183M142 124H169" stroke-width="1.6"/>
+</g>
+<path stroke-dasharray="3 4" d="M224 169V300"/>
+<path d="M179 83 126 36H52M335 159 380 132H501M135 237 97 268H14"/>
+<use href="#dot" x="179" y="83"/><use href="#dot" x="335" y="159"/><use href="#dot" x="135" y="237"/>
+<g stroke="none" font-family="Consolas,monospace" font-size="13" fill="#13378d"><text x="52" y="30">HTML</text><text x="397" y="125">Schema.org</text><text x="14" y="261">robots.txt</text></g>
+</svg>

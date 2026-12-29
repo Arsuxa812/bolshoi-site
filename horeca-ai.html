@@ -1,56 +1,134 @@
-<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
-<title>Bolshoi Studio · Контроль доставки</title>
-<style>
-*{box-sizing:border-box}body{margin:auto;max-width:1180px;padding:0 4% 48px;color:#271c18;background:#fffaf6;font:16px/1.48 'Segoe UI',sans-serif}
-header,nav,.line{display:flex;align-items:center;justify-content:space-between;gap:12px}
-header{padding:24px 0;border-bottom:1px solid #eddfd7}strong{letter-spacing:-1px;font-size:21px}i{display:inline-block;width:23px;height:20px;margin-right:10px;background:linear-gradient(90deg,#d62c18 42%,transparent 42% 54%,#ff812e 54%);transform:skew(-16deg)}
-small,label{color:#765e54;font-size:14px}h1{font-size:clamp(32px,5vw,58px);letter-spacing:-.05em;line-height:1.04;margin:32px 0 22px}h2{font-size:23px;letter-spacing:-.7px;margin:0 0 14px}
-nav{justify-content:flex-start;flex-wrap:wrap;margin-bottom:22px}
-button,input{font:inherit;color:inherit;background:white;border:1px solid #e8d9cf;padding:11px 17px;border-radius:12px;cursor:pointer;text-align:left}
-button:hover{border-color:#d53620}button[aria-pressed=true]{background:#c8311d;color:white;border-color:#c8311d}
-section{display:grid;grid-template-columns:1fr 1.18fr;gap:16px;align-items:start}
-article{background:white;border:1px solid #eedfd6;border-radius:20px;padding:clamp(16px,2.4vw,30px);min-width:0}
-.pick{width:100%;margin:5px 0}.pick[aria-pressed=true]{background:#fff1e5;color:#92240d;border-color:#ff9759}
-em{display:block;height:7px;background:#ffe8d9;border-radius:5px;margin:10px 0 4px}em b{display:block;height:100%;background:linear-gradient(90deg,#db321c,#ff9328);border-radius:5px}
-big{display:block;font-size:42px;font-weight:700;letter-spacing:-2px;color:#ca321d}
-aside,pre{background:#fff4ea;border-left:4px solid #ff8229;padding:16px;margin:14px 0;white-space:pre-wrap;font:inherit;overflow-wrap:anywhere}
-p{margin:10px 0 16px}details{border-top:1px solid #efdfd4;margin-top:18px;padding-top:14px}summary{cursor:pointer;font-weight:600}input{width:100%;accent-color:#d6311d;padding:8px 0}
-@media(max-width:720px){section{grid-template-columns:1fr}nav{gap:5px}button{padding:10px;font-size:14px}header small{max-width:115px}h1{margin-top:22px}}
-</style>
-<header><strong><i></i>Bolshoi Studio</strong><small>Екатеринбург · Учебные данные</small></header>
-<h1>Контроль доставки</h1>
-<nav></nav><section><article id="list"></article><article id="panel" aria-live="polite"></article></section>
-<script>
-const [radar,calls,docs]=[{"reviews": [{"branch": "Центр", "text": "Ждали полтора часа, оператор нагрубил.", "categories": ["задержка", "оператор"], "reply": "Здравствуйте! Простите за ожидание в полтора часа. Вы позвонили за помощью и столкнулись с грубостью. Так быть не должно. Напишите время звонка в личные сообщения, проверим разговор и маршрут курьера.", "loss_rub": 600}, {"branch": "Уралмаш", "text": "К сету не положили соус.", "categories": ["комплектация"], "reply": "Здравствуйте! Простите, что оставили вас без соуса. Пришлите в личные сообщения номер заказа, чтобы мы проверили сборку и предложили решение.", "loss_rub": 600}, {"branch": "Центр", "text": "Роллы сухие, рис пересолен.", "categories": ["вкус"], "reply": "Здравствуйте! Жаль, что пересоленный рис испортил роллы. Подскажите время заказа в личных сообщениях, чтобы повар проверил именно эту партию.", "loss_rub": 600}, {"branch": "Академический", "text": "Приложение вылетает при оплате.", "categories": ["баги приложения"], "reply": "Здравствуйте! Простите, что приложение подвело при оплате. Если видите списание, не платите повторно. Напишите нам в личные сообщения время попытки и модель телефона, проверим статус.", "loss_rub": 600}, {"branch": "Уралмаш", "text": "Вкусно, привезли без задержек!", "categories": [], "reply": "Здравствуйте! Спасибо за тёплый отзыв! Будем рады видеть вас снова.", "loss_rub": 0}], "ranking": [{"branch": "Центр", "negative_count": 2, "loss_rub": 1200}, {"branch": "Академический", "negative_count": 1, "loss_rub": 600}, {"branch": "Уралмаш", "negative_count": 1, "loss_rub": 600}], "loss_rub": 2400, "assumptions": {"avg_check_rub": 1500, "churn_probability": 0.4, "basis": "Один возможный потерянный повторный заказ на негативный отзыв"}, "telegram_text": "Утро | Отзывов 5, под риском около 2400 ₽\nЦентр: жалоб 2, риск 1200 ₽\nАкадемический: жалоб 1, риск 600 ₽\nУралмаш: жалоб 1, риск 600 ₽"}, {"calls": [{"dialogue": ["Гость: Уже дважды обещали доставить за пятнадцать минут. Где заказ?", "Оператор: Ещё 15 минут. У нас пятница, ждите и всё.", "Гость: Тогда отменяйте, мы уходим."], "checklist": {"greeting": false, "empathy": false, "verification": false, "reliable_eta": false, "next_step": false}, "score": 0, "lost": true, "flag": "СЛИВ КЛИЕНТА", "better_phrase": "Простите за задержку. Назовите номер заказа, я уточню у курьера время и перезвоню вам в течение пяти минут."}, {"dialogue": ["Оператор: Добрый вечер! Назовите номер заказа.", "Гость: Триста семь. Уже сорок минут сверх обещанного.", "Оператор: Извините, вижу заказ в доставке. Пока больше ничего не знаю."], "checklist": {"greeting": true, "empathy": true, "verification": true, "reliable_eta": false, "next_step": false}, "score": 6, "lost": false, "flag": "", "better_phrase": "Срок пока неизвестен. Перезвоню через пять минут, даже если курьер ещё не ответит."}, {"dialogue": ["Гость: До начала встречи осталось двадцать минут. Успеете?", "Оператор: Здравствуйте! Простите за задержку. Назовите номер заказа.", "Гость: Пятьсот второй.", "Оператор: Курьер подтвердил доставку к 13:10. В 13:05 перезвоню и сверю, успевает ли он."], "checklist": {"greeting": true, "empathy": true, "verification": true, "reliable_eta": true, "next_step": true}, "score": 10, "lost": false, "flag": "", "better_phrase": "Курьер подтвердил время. Я свяжусь с вами заранее, если прогноз изменится."}]}, {"answers": [{"question": "Сколько риса в порции Филадельфии?", "answer": "На порцию ролла «Филадельфия» идёт 120 г готового риса. Выход порции 240 г, 8 кусочков.", "sources": ["ТТК 01 · Филадельфия"]}, {"question": "Что проверить перед выдачей пакета курьеру?", "answer": "Перед выдачей сверьте позиции и соусы с чеком, отметьте сборщика и заклейте пакет контрольной лентой.", "sources": ["Стандарт 02 · Сборка"]}, {"question": "Что сказать гостю, если доставка опаздывает?", "answer": "Если заказ опаздывает, уточните прогноз у курьера. Позвоните гостю, сообщите подтверждённый срок или согласуйте время следующего звонка.", "sources": ["Регламент 03 · Задержка"]}, {"question": "Что делать франчайзи, если повар не вышел на смену?", "answer": "Если повар не вышел, сообщите управляющему, вызовите сотрудника из резерва и пересмотрите доступную нагрузку кухни.", "sources": ["Стандарт 04 · Смена"]}]}];
-const list=document.querySelector('#list'),panel=document.querySelector('#panel');
-const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
-function choose(parent,items,render){
- const controls=items.map((html,i)=>{
- const b=document.createElement('button');b.innerHTML=html;if(parent===list)b.className='pick';
- b.onclick=()=>{controls.forEach(c=>c.setAttribute('aria-pressed',String(c===b)));render(i)};
- parent.append(b);return b});controls[0].click()
-}
-function reviews(){
- const a=radar.assumptions,r=radar.ranking;
- list.innerHTML='<small>Риск по сети · один повторный заказ на жалобу</small><big>'+radar.loss_rub+' ₽</big><p>Средний чек '+a.avg_check_rub+' ₽ · вероятность ухода '+Math.round(a.churn_probability*100)+'%</p><h2>Жалобы по точкам</h2>';
- choose(list,r.map(x=>'<span class="line"><b>'+esc(x.branch)+'</b>'+x.negative_count+' · '+x.loss_rub+' ₽</span><em><b style="width:'+100*x.negative_count/r[0].negative_count+'%"></b></em>'),i=>{
- panel.innerHTML='<h2>'+esc(r[i].branch)+'</h2>'+radar.reviews.filter(x=>x.branch===r[i].branch).map(x=>'<small>'+esc(x.categories.join(' / ')||'Прочее')+'</small><p>«'+esc(x.text)+'»</p><b>Черновик ответа</b><aside>'+esc(x.reply)+'</aside>').join('')
- });
- list.insertAdjacentHTML('beforeend','<details><summary>Утренняя сводка для Телеграма</summary><pre>'+esc(radar.telegram_text)+'</pre></details>')
-}
-function audit(){
- const labels={greeting:'Приветствие',empathy:'Сочувствие',verification:'Проверка заказа',reliable_eta:'Обоснованный срок',next_step:'Следующий шаг'};
- list.innerHTML='<h2>Разговоры за смену</h2>';
- choose(list,calls.calls.map((x,i)=>'<span class="line"><b>Звонок 0'+(i+1)+'</b>'+x.score+' / 10</span>'+esc(x.dialogue[0])),i=>{
- const x=calls.calls[i];panel.innerHTML='<h2>'+x.score+' / 10 · '+esc(x.flag||'Разбор')+'</h2>'+x.dialogue.map(t=>'<p>'+esc(t)+'</p>').join('')+'<b>Как лучше сказать</b><aside>'+esc(x.better_phrase)+'</aside>'+Object.entries(x.checklist).map(([k,v])=>'<div class="line">'+labels[k]+'<b>'+(v?'Да':'Нет')+'</b></div>').join('')
- })
-}
-function kitchen(){
- list.innerHTML='<h2>Вопросы смены</h2>';
- choose(list,docs.answers.map(x=>esc(x.question)),i=>{
- const x=docs.answers[i];panel.innerHTML='<small>Учебная база · '+esc(x.sources.join(', '))+'</small><h2>'+esc(x.question)+'</h2><aside>'+esc(x.answer)+'</aside>Перед применением сверьтесь с утверждёнными документами вашей точки.'
- })
-}
-choose(document.querySelector('nav'),['01 · Отзывы','02 · Звонки','03 · Кухня'],i=>[reviews,audit,kitchen][i]())
-</script></html>
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HoReCa AI Suite | Bolshoi Studio</title>
+  <meta name="description" content="Контроль смен, звонков и регламентов. Сопоставьте жалобы со сменами, разберите звонки и найдите инструкцию по вопросу.">
+  <link rel="canonical" href="https://bolshoistore.ru/horeca-ai.html">
+  <meta property="og:url" content="https://bolshoistore.ru/horeca-ai.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="HoReCa AI Suite">
+  <meta property="og:description" content="Контроль смен, звонков и регламентов. Сопоставьте жалобы со сменами, разберите звонки и найдите инструкцию по вопросу.">
+  <meta property="og:image" content="https://bolshoistore.ru/og-cover.png">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="studio.css">
+  <link rel="stylesheet" href="horeca-ai.css">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://bolshoistore.ru/#org",
+      "name": "Bolshoi Studio",
+      "url": "https://bolshoistore.ru/",
+      "founder": {
+        "@type": "Person",
+        "name": "Арсений Буйнаков"
+      },
+      "areaServed": "Россия",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "url": "https://t.me/Arsuxajayz",
+        "availableLanguage": "ru"
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://bolshoistore.ru/horeca-ai.html#page",
+      "name": "HoReCa AI Suite",
+      "description": "Контроль смен, звонков и регламентов. Сопоставьте жалобы со сменами, разберите звонки и найдите инструкцию по вопросу.",
+      "url": "https://bolshoistore.ru/horeca-ai.html",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#org"
+      },
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "JavaScript"
+    }
+  ]
+}</script>
+  <script src="studio.js" defer></script>
+  <script src="horeca-ai.js" defer></script>
+</head>
+<body>
+<header class="mast"><div class="wrap top">
+  <a class="brand" href="./"><img src="mark.svg" width="34" height="34" alt="Знак Bolshoi Studio" aria-hidden="true">Bolshoi Studio</a>
+  <nav class="menu" id="nav" aria-label="Основное меню">
+    <a href="./#checker">Проверка сайта</a><a href="./#cases">Стенды</a><a href="./#services">Услуги</a><a href="geo-audit-saita.html">Методика</a>
+  </nav>
+  <a class="contact" href="https://t.me/Arsuxajayz">Связаться <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5H19V18"/></svg></a>
+  <button class="toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Меню"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6H22M2 12H22M2 18H22"/></svg></button>
+</div></header>
+<main class="wrap lab">
+  <a class="eyebrow" href="./#cases">Инженерный стенд / 03</a>
+  <h1>HoReCa AI Suite</h1>
+  <p class="lead">Контроль смен, звонков и регламентов. Данные демонстрационной сети за 28 декабря 2026 года.</p>
+  <div class="ops">
+    <div role="tablist" aria-label="Разделы операционного отчёта">
+      <button role="tab" id="radar-tab" aria-controls="radar" aria-selected="true">Радар смен</button>
+      <button role="tab" id="calls-tab" aria-controls="calls" aria-selected="false" tabindex="-1">Аудит звонков</button>
+      <button role="tab" id="rules-tab" aria-controls="rules" aria-selected="false" tabindex="-1">Регламенты</button>
+    </div>
+    <section id="radar" role="tabpanel" aria-labelledby="radar-tab">
+      <div class="ops-tools">
+        <h2>Качество по сменам</h2>
+        <label>Филиал<select id="branch"><option value="">Все точки</option></select></label>
+        <label>Смена<select id="slot">
+          <option value="">Все смены</option><option>День</option><option>Вечер</option>
+        </select></label>
+      </div>
+      <div class="ops-totals" id="radar-totals" aria-live="polite"></div>
+      <div class="ops-split">
+        <div>
+          <div class="ops-cols ops-label"><span>Филиал / смена</span><span>Заказы</span><span>Жалобы</span><span>Доля</span></div>
+          <div id="shifts"></div>
+        </div>
+        <div class="ops-detail" id="shift-info" aria-live="polite"></div>
+      </div>
+      <p class="ops-note"><span id="network-rate"></span>Каждую жалобу связали со сменой по номеру заказа и времени выдачи. Доля показывает, на какой процент заказов пожаловались. Совпадение со сменой само по себе не доказывает вину сотрудника.</p>
+    </section>
+    <section id="calls" role="tabpanel" aria-labelledby="calls-tab" hidden>
+      <div class="ops-tools"><h2>Аудит звонков колл-центра</h2></div>
+      <div class="ops-totals" id="call-totals"></div>
+      <div id="call-list" aria-label="Выбор звонка" role="group"></div>
+      <div class="ops-split">
+        <div>
+          <h3 class="ops-caption" id="check-title"></h3>
+          <div id="checklist"></div>
+        </div>
+        <div class="ops-detail" id="excerpt" aria-live="polite"></div>
+      </div>
+      <p class="ops-note">Каждый выполненный пункт даёт один балл. Потери равны сумме отменённых заказов из журнала. По одному разговору нельзя установить причину отмены.</p>
+    </section>
+    <section id="rules" role="tabpanel" aria-labelledby="rules-tab" hidden>
+      <div class="ops-tools"><h2>Поиск по регламентам</h2></div>
+      <label for="query">Вопрос управляющего</label>
+      <input id="query" type="search" maxlength="240" autocomplete="off" placeholder="Например, что делать при задержке доставки?">
+      <div id="examples" role="group" aria-label="Примеры вопросов"></div>
+      <div id="answer" class="ops-detail" role="status"></div>
+      <p class="ops-note">Локальная демонстрация поиска для RAG. Вопрос сопоставляется с терминами из четырёх документов. Ответ приводится дословно, без генерации текста и передачи запроса на сервер.</p>
+      <details id="manual">
+        <summary>База регламентов сети</summary>
+        <div id="documents"></div>
+      </details>
+    </section>
+    <noscript>Для фильтров, разбора звонков и поиска включите JavaScript в браузере.</noscript>
+  </div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="identity"><a class="brand" href="./"><img src="mark.svg" width="34" height="34" alt="Знак Bolshoi Studio" aria-hidden="true">Bolshoi Studio</a><span>Арсений Буйнаков · Екатеринбург</span><a class="textlink" href="https://t.me/Arsuxajayz">Телеграм @Arsuxajayz</a></div>
+  <nav aria-label="Услуги"><strong>Услуги</strong>
+    <a href="geo-ekaterinburg.html">SEO и GEO в Екатеринбурге</a>
+    <a href="ii-avtomatizaciya-biznesa.html">Автоматизация бизнеса</a>
+    <a href="vk-mini-apps.html">VK Mini Apps</a><a href="kp.html">Предложение для агентств</a>
+  </nav>
+  <nav aria-label="Материалы"><strong>Материалы</strong>
+    <a href="proverka-saita-dlya-ii.html">Проверка сайта для ИИ</a>
+    <a href="geo-dostavki-ekaterinburg.html">Замер сайтов доставок</a>
+    <a href="./#faq">Частые вопросы</a><a href="llms.txt">llms.txt</a>
+  </nav>
+</div></footer>
+</body>
+</html>

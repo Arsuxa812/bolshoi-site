@@ -1,113 +1,103 @@
 <!doctype html>
 <html lang="ru">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Большой · Коммерческое предложение для московских агентств · 2027</title>
-<style>
-@page{size:A4;margin:0}
-*{box-sizing:border-box}
-body{margin:0;color:#171917;background:#343533;font:16px/1.44 'Segoe UI',sans-serif;print-color-adjust:exact;-webkit-print-color-adjust:exact}
-article{margin:28px auto;width:min(100%,210mm);min-height:296.8mm;background:#f7f5ed;padding:46px 52px 34px;display:flex;flex-direction:column}
-header,footer,.line{display:flex;justify-content:space-between;align-items:center;gap:14px}
-header,footer,.label{font-weight:700;font-size:12px;letter-spacing:1.55px;text-transform:uppercase}
-header{padding-bottom:18px;border-bottom:1px solid}
-strong{font-size:19px;letter-spacing:1px}
-strong:before{content:'';display:inline-block;background:linear-gradient(90deg,#ffbe12 36%,transparent 36% 45%,#ffbe12 45% 70%,transparent 70% 79%,#ffbe12 79%);width:26px;height:19px;transform:skew(-19deg);margin-right:11px;vertical-align:-2px}
-h1,h2,h3,p{margin:0}
-h1,h2{font-family:Arial,sans-serif;letter-spacing:-.055em;font-size:60px;line-height:1.01}
-h1{margin:36px 0 16px}
-.intro{max-width:595px;font-size:19px;line-height:1.38}
-figure{margin:26px 0 28px;background:#1a1c19;color:#fff;position:relative;overflow:hidden;padding:28px 30px}
-svg{position:absolute;height:100%;right:0;top:0}
-figure p{position:relative;font-size:24px;line-height:1.22;max-width:355px;letter-spacing:-.5px}
-.label{display:block;margin-bottom:12px}
-figure .label, .dark .label{color:#ffcb33}
-section{display:grid;grid-template-columns:40px 215px 1fr;gap:14px;padding:17px 0;border-top:1px solid #bbbcb3}
-section b{font:italic 24px Georgia,serif;color:#796139}
-h3{font-size:20px;line-height:1.2;letter-spacing:-.4px}
-section p{color:#383c37}
-footer{margin-top:auto;border-top:1px solid;padding-top:16px}
-.dark{background:#191c19;color:#f8f6ed}
-.dark header,.dark footer{border-color:#686a61}
-h2{font-size:54px;margin:14px 0 16px}
-.dark header{margin-bottom:36px}
-table{width:100%;border-collapse:collapse;text-align:left;margin:28px 0 32px}
-td,th{border-bottom:1px solid #50544b;padding:13px 10px 13px 0;vertical-align:top}
-th{font-size:13px;color:#ffcb33}
-td:first-child{width:23%;font-weight:650}
-td:last-child{width:33%;color:#dfdfd2}
-aside{padding:26px 30px;background:#ffca30;color:#151813;margin-bottom:18px}
-aside h3{font-size:27px;margin-bottom:9px}
-aside p{max-width:570px}
-a{color:inherit;text-underline-offset:4px}
-aside a{background:#191c19;color:white;text-decoration:none;padding:11px 18px;font-weight:650;display:inline-block;margin-top:18px}
-nav{display:flex;justify-content:center;gap:26px;padding-top:16px;color:white}
-@media screen and (max-width:740px){
- article{padding:24px 20px;min-height:auto;margin:14px auto}
- header,footer,.label{font-size:10px;letter-spacing:1px}
- strong{font-size:14px} h1,h2{font-size:clamp(34px,8vw,52px)}
- section{grid-template-columns:34px 1fr}section p{grid-column:2}
- figure{padding:22px}figure p{font-size:21px}svg{opacity:.17}
- footer{margin-top:24px}
- table,tbody,tr,td{display:block}thead{display:none}td,td:first-child,td:last-child{width:auto;border:none;padding:4px 0}tr{padding:10px 0;border-top:1px solid #50544b}td:first-child{color:#ffcb33}td:last-child:before{content:"Метрика · "}
- aside{padding:18px}nav{font-size:14px}
-}
-@media print{article{margin:0;break-after:page}article:last-child{break-after:auto}nav{display:none}}
-</style>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Коммерческое предложение для агентств | Bolshoi Studio</title>
+  <meta name="description" content="Учёт обращений, возврат клиентов и мини-приложения. Пилот в одном филиале студии красоты с проверкой визитов и выручки.">
+  <link rel="canonical" href="https://bolshoistore.ru/kp.html">
+  <meta property="og:url" content="https://bolshoistore.ru/kp.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Коммерческое предложение для агентств">
+  <meta property="og:description" content="Учёт обращений, возврат клиентов и мини-приложения. Пилот в одном филиале студии красоты с проверкой визитов и выручки.">
+  <meta property="og:image" content="https://bolshoistore.ru/og-cover.png">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="studio.css">
+
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://bolshoistore.ru/#org",
+      "name": "Bolshoi Studio",
+      "url": "https://bolshoistore.ru/",
+      "founder": {
+        "@type": "Person",
+        "name": "Арсений Буйнаков"
+      },
+      "areaServed": "Россия",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "url": "https://t.me/Arsuxajayz",
+        "availableLanguage": "ru"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bolshoistore.ru/kp.html#page",
+      "name": "Коммерческое предложение для агентств",
+      "description": "Учёт обращений, возврат клиентов и мини-приложения. Пилот в одном филиале студии красоты с проверкой визитов и выручки.",
+      "url": "https://bolshoistore.ru/kp.html",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#org"
+      }
+    }
+  ]
+}</script>
+  <script src="studio.js" defer></script>
+
+</head>
 <body>
-<nav><a download href="./Bolshoi_KP_2027.pdf">Скачать предложение</a><a href="./revival_cases.html">Посмотреть диалоги</a></nav>
+<header class="mast"><div class="wrap top">
+  <a class="brand" href="./"><img src="mark.svg" width="34" height="34" alt="Знак Bolshoi Studio" aria-hidden="true">Bolshoi Studio</a>
+  <nav class="menu" id="nav" aria-label="Основное меню">
+    <a href="./#checker">Проверка сайта</a><a href="./#cases">Стенды</a><a href="./#services">Услуги</a><a href="geo-audit-saita.html">Методика</a>
+  </nav>
+  <a class="contact" href="https://t.me/Arsuxajayz">Связаться <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5H19V18"/></svg></a>
+  <button class="toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Меню"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6H22M2 12H22M2 18H22"/></svg></button>
+</div></header>
+<main class="wrap offer">
+<div class="inline-links"><a href="./Bolshoi_KP_2027.pdf" download>Скачать предложение в PDF ↓</a></div>
 <article>
-<header><strong>Большой</strong><span>Москва / Для агентств</span></header>
-<h1>От первого вопроса<br>до повторной записи</h1>
-<p class="intro">Вы приводите клиентов. Мы связываем рекламу, переписку и запись так, чтобы маркетолог видел результат каждого канала.</p>
-<figure>
-<svg aria-hidden="true" viewBox="0 0 320 180" fill="none" stroke="#ffca30" stroke-width="2">
-<path d="M-18 190 C110 160 69 16 330 -8"/>
-<path d="M-9 190 C118 160 75 23 330 0"/>
-<path d="M0 190 C126 160 81 30 330 8"/>
-<path d="M9 190 C134 160 87 37 330 16"/>
-<path d="M18 190 C142 160 93 44 330 24"/>
-<path d="M27 190 C150 160 99 51 330 32"/>
-<path d="M36 190 C158 160 105 58 330 40"/>
-<path d="M45 190 C166 160 111 65 330 48"/>
-<path d="M54 190 C174 160 117 72 330 56"/>
-<path d="M63 190 C182 160 123 79 330 64"/>
-<path d="M72 190 C190 160 129 86 330 72"/>
-<path d="M81 190 C198 160 135 93 330 80"/>
-<path d="M90 190 C206 160 141 100 330 88"/>
-<path d="M99 190 C214 160 147 107 330 96"/>
-<path d="M108 190 C222 160 153 114 330 104"/>
-<path d="M117 190 C230 160 159 121 330 112"/>
-<path d="M126 190 C238 160 165 128 330 120"/>
-<path d="M135 190 C246 160 171 135 330 128"/>
-</svg><span class="label">Пример · Студия красоты</span>
-<p>Клиент спросил цену в ВК.<br>Кто ему ответил? Выбрал ли он время? Вернулся ли снова?</p></figure>
-<span class="label">Четыре услуги · Можно подключать отдельно</span>
-<section><b>01</b><h3>Система<br>заявок</h3><p>Собираем обращения с сайта и из соцсетей в одной таблице. У каждой заявки есть источник, ответственный и срок ответа.</p></section>
-<section><b>02</b><h3>Возврат клиентов<br>из старой базы</h3><p>Разделяем базу по давности визита. Готовим личные сообщения и передаём ответы мастеру. С важными клиентами общается владелец.</p></section>
-<section><b>03</b><h3>Мини-приложения<br>в ВК и Телеграме</h3><p>Клиент открывает каталог прямо в переписке, выбирает услугу и оставляет контакт. Администратор получает уведомление.</p></section>
-<section><b>04</b><h3>Продвижение<br>в ответах ИИ</h3><p>Проверяем, как часто нейросети называют бренд по десяти запросам. Готовим разметку сайта, ответы на вопросы и план на 14 дней.</p></section>
-<footer><span>Коммерческое предложение / 2027</span><span>01 / 02</span></footer>
+  <div class="byline"><b>Большой / Для агентств</b><span>Москва · 2027</span></div>
+  <h1>От первой заявки до повторного визита</h1>
+  <p class="intro-copy">Свяжем рекламный источник, переписку и запись. На примере студии красоты покажем, как отслеживать путь клиента до оплаты.</p>
+  <div class="spec"><span class="code-no">01</span><h3>Система заявок</h3><p>Собираем обращения с сайта и из соцсетей в одной таблице. У каждой заявки есть источник, ответственный и срок ответа.</p></div>
+<div class="spec"><span class="code-no">02</span><h3>Возврат клиентов</h3><p>Делим базу по давности визита. Передаём администратору черновики для согласования. С ключевыми клиентами общается владелец.</p></div>
+<div class="spec"><span class="code-no">03</span><h3>Мини-приложения</h3><p>Клиент открывает каталог в сообществе, выбирает услугу и оставляет контакт. Администратор получает уведомление.</p></div>
+<div class="spec"><span class="code-no">04</span><h3>Продвижение в ответах ИИ</h3><p>Проверяем, доступны ли роботам цены, адреса и условия записи. Готовим разметку и сверяем данные после внедрения.</p></div>
+  <div class="stamp"><span>Коммерческое предложение</span><span>01 / 02</span></div>
 </article>
-<article class="dark">
-<header><strong>Большой</strong><span>Москва / Для агентств</span></header>
-<span class="label">Пилот для одного филиала</span>
-<h2>Сколько клиентов<br>вернулись в кресло?</h2>
-<p class="intro">Начнём с тех, кто давно не записывался. Вместе с администратором пройдём путь от первого сообщения до визита и сверим результат с журналом записей.</p>
-<table>
-<thead><tr><th>Этап</th><th>Что делаем</th><th>Что считаем</th></tr></thead>
-<tbody>
-<tr><td>Отбор</td><td>Исключаем повторы, отказы от рассылки и тех, кто уже записан.</td><td>Число подходящих контактов</td></tr>
-<tr><td>Диалог</td><td>Уточняем, нужна ли услуга. Предлагаем два удобных окна.</td><td>Доля ответивших среди получателей</td></tr>
-<tr><td>Запись</td><td>Мастер подтверждает время и ставит отметку в журнале.</td><td>Доля записавшихся среди ответивших</td></tr>
-<tr><td>Визит</td><td>Отмечаем состоявшиеся визиты и сверяем суммы по чекам.</td><td>Число визитов и выручка по ним</td></tr>
-</tbody>
-</table>
-<aside>
-<h3>Разберём ваш проект?</h3>
-<p>Пришлите ссылку на сайт, название услуги и примерное число обращений за месяц. В ответ предложим сценарий пилота, смету и сроки. Контакты клиентов для оценки не нужны.</p>
-<a href="https://t.me/Arsuxajayz">Написать Арсению в Телеграм ↗</a>
-</aside>
-<footer><a href="https://bolshoistore.site/revival.html">Посмотреть пример базы ↗</a><span>02 / 02</span></footer>
+<article>
+  <div class="byline"><b>Большой / Пилот</b><span>Один филиал</span></div>
+  <h2>Сколько клиентов вернулись в салон?</h2>
+  <p class="intro-copy">Выберем клиентов, которые давно не записывались. Сверим результаты работы администратора с журналом визитов и чеками.</p>
+  <table><thead><tr><th>Этап</th><th>Что делаем</th><th>Что считаем</th></tr></thead><tbody>
+  <tr><td>Отбор</td><td>Исключаем повторы, отказы от рассылки и действующие записи.</td><td>Число подходящих контактов</td></tr>
+  <tr><td>Диалог</td><td>Уточняем, нужна ли услуга. Предлагаем два удобных окна.</td><td>Доля ответивших среди получателей</td></tr>
+  <tr><td>Запись</td><td>Мастер подтверждает время и ставит отметку в журнале.</td><td>Доля записавшихся среди ответивших</td></tr>
+  <tr><td>Визит</td><td>Отмечаем состоявшиеся визиты и сверяем суммы по чекам.</td><td>Число визитов и выручка по ним</td></tr>
+  </tbody></table>
+  <aside><h3>Как начать пилот</h3><p>Пришлите ссылку на сайт, название услуги и число обращений за месяц. Подготовим сценарий, смету и сроки. Контакты клиентов для оценки не нужны.</p>
+  <a class="action" href="https://t.me/Arsuxajayz">Написать Арсению в Телеграм</a></aside>
+  <div class="stamp"><a href="https://bolshoistore.ru/revival.html">Открыть модуль реактивации ↗</a><span>02 / 02</span></div>
 </article>
-</body></html>
+
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="identity"><a class="brand" href="./"><img src="mark.svg" width="34" height="34" alt="Знак Bolshoi Studio" aria-hidden="true">Bolshoi Studio</a><span>Арсений Буйнаков · Екатеринбург</span><a class="textlink" href="https://t.me/Arsuxajayz">Телеграм @Arsuxajayz</a></div>
+  <nav aria-label="Услуги"><strong>Услуги</strong>
+    <a href="geo-ekaterinburg.html">SEO и GEO в Екатеринбурге</a>
+    <a href="ii-avtomatizaciya-biznesa.html">Автоматизация бизнеса</a>
+    <a href="vk-mini-apps.html">VK Mini Apps</a><a href="kp.html">Предложение для агентств</a>
+  </nav>
+  <nav aria-label="Материалы"><strong>Материалы</strong>
+    <a href="proverka-saita-dlya-ii.html">Проверка сайта для ИИ</a>
+    <a href="geo-dostavki-ekaterinburg.html">Замер сайтов доставок</a>
+    <a href="./#faq">Частые вопросы</a><a href="llms.txt">llms.txt</a>
+  </nav>
+</div></footer>
+</body>
+</html>

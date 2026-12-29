@@ -1,14 +1,21 @@
-# Bolshoi Studio — GEO-продвижение сайтов в нейросетях и AI Engineering (Екатеринбург / РФ)
+# Bolshoi Studio
 
-Официальный сайт и бесплатный онлайн-чекер видимости сайтов для нейросетей (ChatGPT, Яндекс Алиса, Perplexity, Claude): **[https://bolshoistore.ru/](https://bolshoistore.ru/)**
+Статические страницы для https://bolshoistore.ru/. Общие стили и меню находятся в studio.css и studio.js. Сборка и внешние шрифты не нужны.
 
-## Основные разделы и бесплатные инструменты
-- **[Бесплатная проверка сайта для нейросетей онлайн](https://bolshoistore.ru/proverka-saita-dlya-ii.html)** — аудит `robots.txt`, `llms.txt`, `Schema.org JSON-LD`, коммерческих фактов и сигналов доверия (0–100 баллов + PDF-отчёт за 15 секунд).
-- **[GEO-продвижение сайта в Екатеринбурге и по РФ](https://bolshoistore.ru/geo-ekaterinburg.html)** — технический GEO-фундамент за 2–5 дней от 8 500 ₽ + реальный замер 9 доставок еды Екатеринбурга.
-- **[Разработка VK Mini Apps и Telegram Mini Apps](https://bolshoistore.ru/vk-mini-apps.html)** — мини-приложения заказа и каталоги внутри сообществ ВКонтакте (`vk-bridge`) от 5 500 ₽.
-- **[Оживление старой CRM-базы и AI Engineering](https://bolshoistore.ru/revival.html)** — сегментация клиентов (VIP / Недавние / Спящие) и RAG-ассистенты.
-- **[Бесплатная мини-проверка реферата по ГОСТу онлайн](http://referat.bolshoistore.ru/)** — проверка структуры и объёма работы прямо в браузере (Большой Стор).
+## Локальный запуск
 
-## Контакты
-- Руководитель: Арсений Буйнаков (Екатеринбург, с 2025 года)
-- Telegram: [@Arsuxajayz](https://t.me/Arsuxajayz)
+Из папки bolshoi-site выполните `python -B preview.py`. Откройте http://127.0.0.1:8731/. Для запуска нужны соседний проект bolshoi-geo-engine, его зависимости из requirements-api.txt и Chromium для Playwright. Для чистого окружения выполните `python -m pip install -r ../bolshoi-geo-engine/requirements-api.txt pytest pypdf` и `python -m playwright install chromium`.
+
+Локальный сервер обслуживает сайт и API на одном порту. Когда в форме указан bolshoistore.ru, движок читает локальные index.html, robots.txt, llms.txt и sitemap.xml. Задержка сети и состояние опубликованной версии в этот замер не входят. Для других публичных доменов движок выполняет сетевой обход. Отчёты хранятся во временной базе до суток или до остановки сервера.
+
+На домене bolshoistore.ru форма обращается через действующий в конфигурации HTTPS-шлюз из audit.js. Для совместимости нужны POST /api/geo/audit версии 2.0, GET /api/geo/pdf/{report_id} и разрешение CORS для домена. При открытии HTML с диска доступны стенды, для проверки сайта требуется сервер.
+
+## Инструменты
+
+- geo-diff-lab.html разбирает изменяемые фрагменты каталога и поясняет допущения по оценкам.
+- revival.html сегментирует CSV в памяти вкладки. Это модуль реактивации клиентской базы, надстройка поверх вашей CRM. Шаблон доступен в разделе «Формат CSV».
+- horeca-ai.html связывает отзывы со сменами, показывает разбор звонков и ищет выдержки в четырёх демонстрационных регламентах. Внешняя языковая модель не используется.
+
+## Проверки
+
+`python -B -m pytest -q -p no:cacheprovider` запускает регрессию. `python -B test_presentation.py` заново печатает Bolshoi_KP_2027.pdf из kp.html. При изменении адресов обновляйте sitemap.xml, llms.txt, canonical и ссылки в коммерческом предложении.

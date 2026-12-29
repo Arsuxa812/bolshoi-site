@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Инспектор SEO + GEO для каталога | Bolshoi Studio</title>
+  <meta name="description" content="Сравнение HTML, robots.txt и Schema.org двух версий каталога. Пять переключателей правок и пересчёт десяти критериев.">
+  <link rel="canonical" href="https://bolshoistore.ru/geo-diff-lab.html">
+  <meta property="og:url" content="https://bolshoistore.ru/geo-diff-lab.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Инспектор SEO + GEO для каталога">
+  <meta property="og:description" content="Сравнение HTML, robots.txt и Schema.org двух версий каталога. Пять переключателей правок и пересчёт десяти критериев.">
+  <meta property="og:image" content="https://bolshoistore.ru/og-cover.png">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="studio.css">
+  <link rel="stylesheet" href="geo-diff-lab.css">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://bolshoistore.ru/#org",
+      "name": "Bolshoi Studio",
+      "url": "https://bolshoistore.ru/",
+      "founder": {
+        "@type": "Person",
+        "name": "Арсений Буйнаков"
+      },
+      "areaServed": "Россия",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "url": "https://t.me/Arsuxajayz",
+        "availableLanguage": "ru"
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://bolshoistore.ru/geo-diff-lab.html#page",
+      "name": "Инспектор SEO + GEO для каталога",
+      "description": "Сравнение HTML, robots.txt и Schema.org двух версий каталога. Пять переключателей правок и пересчёт десяти критериев.",
+      "url": "https://bolshoistore.ru/geo-diff-lab.html",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#org"
+      },
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "JavaScript"
+    }
+  ]
+}</script>
+  <script src="studio.js" defer></script>
+  <script src="geo-diff-lab.js" defer></script>
+</head>
+<body>
+<header class="mast"><div class="wrap top">
+  <a class="brand" href="./"><img src="mark.svg" width="34" height="34" alt="Знак Bolshoi Studio" aria-hidden="true">Bolshoi Studio</a>
+  <nav class="menu" id="nav" aria-label="Основное меню">
+    <a href="./#checker">Проверка сайта</a><a href="./#cases">Стенды</a><a href="./#services">Услуги</a><a href="geo-audit-saita.html">Методика</a>
+  </nav>
+  <a class="contact" href="https://t.me/Arsuxajayz">Связаться <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5H19V18"/></svg></a>
+  <button class="toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Меню"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6H22M2 12H22M2 18H22"/></svg></button>
+</div></header>
+<main class="wrap lab">
+  <a class="eyebrow" href="./#cases">Инженерный стенд / 01</a>
+  <h1>Какие факты видит ИИ на странице каталога?</h1>
+  <p class="lead">Сравните две версии каталога корпоративных подарков. Включайте правки по одной и следите, что краулер может извлечь из кода.</p>
+  <section class="diff" aria-label="Инспектор SEO и GEO">
+    <div class="diff-toolbar">
+      <div class="diff-presets" role="group" aria-label="Выбрать версию каталога">
+        <button type="button" data-preset="before" aria-pressed="true">Проблемная страница</button>
+        <button type="button" data-preset="after" aria-pressed="false">После SEO+GEO доработки</button>
+      </div>
+      <div class="diff-stats" aria-live="polite" aria-atomic="true">
+        <span>SEO <strong id="diff-seo"></strong> / 100</span>
+        <span>GEO <strong id="diff-geo"></strong> / 100</span>
+      </div>
+    </div>
+    <div class="diff-options" role="group" aria-label="Изменения страницы">
+      <label><input type="checkbox" name="headings"> Уточнить H2 и описание</label>
+      <label><input type="checkbox" name="price"> Указать диапазон цен</label>
+      <label><input type="checkbox" name="faq"> Добавить FAQPage</label>
+      <label><input type="checkbox" name="robots"> Открыть доступ в robots.txt</label>
+      <label><input type="checkbox" name="guide"> Добавить llms.txt</label>
+    </div>
+    <div class="diff-columns">
+      <section class="diff-source" aria-label="Исходный код">
+        <div class="diff-files" role="group" aria-label="Файлы каталога">
+          <button type="button" data-file="html" aria-pressed="true">HTML</button>
+          <button type="button" data-file="robots" aria-pressed="false">robots.txt</button>
+          <button type="button" data-file="schema" aria-pressed="false">JSON-LD</button>
+          <button type="button" data-file="guide" aria-pressed="false">llms.txt</button>
+        </div>
+        <pre tabindex="0" aria-label="Строки выбранного файла"><code id="diff-code"></code></pre>
+        <p id="diff-note"></p>
+      </section>
+      <section class="diff-report" aria-label="Результат разбора">
+        <h2>Разбор страницы <span id="diff-count"></span></h2>
+        <p id="diff-access"></p>
+        <dl id="diff-facts"></dl>
+        <div id="diff-axes"></div>
+      </section>
+    </div>
+    <details class="diff-method">
+      <summary>Как рассчитываются баллы и что они показывают?</summary>
+      <p>Это обезличенный пример, который работает в браузере. Стенд разбирает текст HTML и JSON-LD, проверяет правила доступа для шести агентов и структуру llms.txt. Если доступ закрыт, факты в правой колонке извлечены из локальной копии.</p>
+      <p>Каждая шкала складывается из пяти оценок до 20 баллов по методике SEO + GEO 2.0. Для SEO в обеих версиях заданы HTTPS, загрузка за 1,2 секунды, карта сайта, canonical, viewport, Open Graph, аналитика и 150 слов основного текста без изображений. В инспекторе показаны только значимые фрагменты.</p>
+      <p>Для GEO учитываются доля допущенных агентов, четыре элемента llms.txt, полнота разметки и пять коммерческих фактов. Из пяти сигналов доверия есть два, опыт и примеры работ. Баллы отражают техническую доступность информации. По ним нельзя предсказать, попадёт ли страница в ответ ИИ.</p>
+    </details>
+  </section>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="identity"><a class="brand" href="./"><img src="mark.svg" width="34" height="34" alt="Знак Bolshoi Studio" aria-hidden="true">Bolshoi Studio</a><span>Арсений Буйнаков · Екатеринбург</span><a class="textlink" href="https://t.me/Arsuxajayz">Телеграм @Arsuxajayz</a></div>
+  <nav aria-label="Услуги"><strong>Услуги</strong>
+    <a href="geo-ekaterinburg.html">SEO и GEO в Екатеринбурге</a>
+    <a href="ii-avtomatizaciya-biznesa.html">Автоматизация бизнеса</a>
+    <a href="vk-mini-apps.html">VK Mini Apps</a><a href="kp.html">Предложение для агентств</a>
+  </nav>
+  <nav aria-label="Материалы"><strong>Материалы</strong>
+    <a href="proverka-saita-dlya-ii.html">Проверка сайта для ИИ</a>
+    <a href="geo-dostavki-ekaterinburg.html">Замер сайтов доставок</a>
+    <a href="./#faq">Частые вопросы</a><a href="llms.txt">llms.txt</a>
+  </nav>
+</div></footer>
+</body>
+</html>
