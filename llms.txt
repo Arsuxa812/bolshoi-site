@@ -6,6 +6,8 @@
 - [Главная и экспресс GEO-проверка](https://bolshoistore.ru/): проверка сайта на видимость в нейросетях, цены от 5 500 до 25 000 ₽, сроки 2–5 дней
 - [GEO-продвижение сайта в Екатеринбурге](https://bolshoistore.ru/geo-ekaterinburg.html): настройка robots.txt, llms.txt, Schema.org и замер доставок Екатеринбурга (от 8 500 ₽)
 - [Рейтинг видимости доставок еды Екатеринбурга для ИИ (2026–2027)](https://bolshoistore.ru/geo-dostavki-ekaterinburg.html): технический GEO-замер реальных доставок ЕКБ, разбор ошибок и бенчмарки
+- [SEO и GEO аудит сайта: чек-лист и тарифы 2026–2027](https://bolshoistore.ru/geo-audit-saita.html): 10 критериев (SEO + GEO 0–100), аудит 4 500 ₽, пакет файлов 8 500 ₽, под ключ 15 000 ₽
+- [ИИ-автоматизация бизнеса и оживление CRM-базы](https://bolshoistore.ru/ii-avtomatizaciya-biznesa.html): сегментация VIP/спящих клиентов, AI-радар смен и отзывов, RAG-база от 15 000 ₽
 - [Бесплатная проверка сайта для нейросетей онлайн](https://bolshoistore.ru/proverka-saita-dlya-ii.html): 5 критериев аудита (0–100 баллов) и PDF-отчёт за 15 секунд
 - [Заказать VK Mini App для бизнеса](https://bolshoistore.ru/vk-mini-apps.html): мини-приложение в сообщество ВК (vk-bridge, заявки в Google Таблицу и ТГ, от 5 500 ₽)
 - [Коммерческое предложение v2.0](https://bolshoistore.ru/kp.html): пакеты GEO-продвижения, AI Engineering и партнёрство с маркетологами Москвы и РФ
