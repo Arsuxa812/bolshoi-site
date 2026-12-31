@@ -1,61 +1,186 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Разработка VK Mini Apps для бизнеса | Bolshoi Studio</title>
-  <meta name="description" content="Каталог, расчёт стоимости и приём заказов в сообществе ВКонтакте. От 15 000 ₽, запуск базового сценария за 2–3 дня.">
-  <link rel="canonical" href="https://bolshoistore.ru/vk-mini-apps.html">
-  <meta property="og:url" content="https://bolshoistore.ru/vk-mini-apps.html">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Разработка VK Mini Apps для бизнеса">
-  <meta property="og:description" content="Каталог, расчёт стоимости и приём заказов в сообществе ВКонтакте. От 15 000 ₽, запуск базового сценария за 2–3 дня.">
-  <meta property="og:image" content="https://bolshoistore.ru/og-cover.png">
-  <link rel="icon" href="mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="studio.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Разработка VK Mini Apps и калькуляторов под ключ | Bolshoi Studio</title>
+<meta name="description" content="Мини-приложение для бизнеса во ВКонтакте с каталогом, расчётом цены и приёмом заявок. Попробуйте конструктор вышивки и ковров TaKi_CRAFT.">
+<link rel="canonical" href="https://bolshoistore.ru/vk-mini-apps.html">
+<meta property="og:url" content="https://bolshoistore.ru/vk-mini-apps.html">
+<meta property="og:title" content="Разработка VK Mini Apps и калькуляторов под ключ | Bolshoi Studio">
+<meta property="og:description" content="Мини-приложение для бизнеса во ВКонтакте с каталогом, расчётом цены и приёмом заявок. Попробуйте конструктор вышивки и ковров TaKi_CRAFT.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Bolshoi Studio">
+<meta property="og:image" content="https://bolshoistore.ru/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="alternate" type="application/json" title="Каталог услуг" href="services.json">
 
-  <script type="application/ld+json">{
+<script>
+if (['bolshoistore.ru','www.bolshoistore.ru'].includes(location.hostname)) {
+  window.ym = window.ym || function(){ (window.ym.a = window.ym.a || []).push(arguments); };
+  window.ym.l = Date.now();
+  const tag = document.createElement('script');
+  tag.async = true;
+  tag.src = 'https://mc.yandex.ru/metrika/tag.js';
+  document.head.appendChild(tag);
+  ym(116275456, 'init', {clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true});
+}
+</script>
+<link rel="stylesheet" href="studio.css">
+<link rel="stylesheet" href="landings.css">
+<script src="studio.js" defer></script>
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
-      "@id": "https://bolshoistore.ru/#org",
+      "@type": [
+        "Organization",
+        "LocalBusiness"
+      ],
+      "@id": "https://bolshoistore.ru/#organization",
       "name": "Bolshoi Studio",
       "url": "https://bolshoistore.ru/",
+      "sameAs": [
+        "https://bolshoistore.ru/",
+        "https://t.me/Arsuxajayz"
+      ],
+      "logo": "https://bolshoistore.ru/mark.svg",
+      "telephone": "+7-996-176-55-95",
+      "email": "arsbuinakov@gmail.com",
       "founder": {
         "@type": "Person",
         "name": "Арсений Буйнаков"
       },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Екатеринбург",
+        "addressCountry": "RU"
+      },
       "areaServed": "Россия",
       "contactPoint": {
         "@type": "ContactPoint",
-        "contactType": "sales",
         "url": "https://t.me/Arsuxajayz",
+        "telephone": "+7-996-176-55-95",
+        "email": "arsbuinakov@gmail.com",
+        "contactType": "Обсуждение проекта",
         "availableLanguage": "ru"
+      },
+      "makesOffer": [
+        {
+          "@id": "https://bolshoistore.ru/#offer-mini"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bolshoistore.ru/vk-mini-apps.html#page",
+      "url": "https://bolshoistore.ru/vk-mini-apps.html",
+      "name": "Разработка VK Mini Apps и калькуляторов под ключ | Bolshoi Studio",
+      "description": "Мини-приложение для бизнеса во ВКонтакте с каталогом, расчётом цены и приёмом заявок. Попробуйте конструктор вышивки и ковров TaKi_CRAFT.",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "dateModified": "2026-12-31",
+      "inLanguage": "ru",
+      "hasPart": {
+        "@id": "https://bolshoistore.ru/vk-mini-apps.html#faq"
+      },
+      "about": [
+        {
+          "@id": "https://bolshoistore.ru/#service-mini"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://bolshoistore.ru/vk-mini-apps.html#faq",
+      "isPartOf": {
+        "@id": "https://bolshoistore.ru/vk-mini-apps.html#page"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Что нужно прислать для оценки мини-приложения?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Пришлите ссылку на сообщество, фотографии изделий и действующий прайс с примерами доступных размеров. Приложите примеры обычного заказа и заказа с доплатами без личных данных покупателей. По ним мы разберём правила расчёта, уточним, какие параметры выбирает клиент и куда передавать заявку, затем согласуем стоимость и срок разработки."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Как рассчитывать цену, если каждый заказ индивидуальный?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Калькулятор может считать только ту часть заказа, для которой у вас есть точные расценки. Например, для ковра можно показать стоимость выбранного размера и попросить покупателя приложить рисунок. Если сложность узора влияет на цену, мастер согласует окончательную сумму с клиентом в сообщениях сообщества до начала работы."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Куда попадают заявки из ВКонтакте?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Заявки можно сохранять в журнале или таблице и отправлять уведомления менеджеру в Телеграм или ВКонтакте. Для каждого проекта согласуем состав карточки, права доступа и способ связи с покупателем после оформления заказа. До запуска проверим на пробном заказе, что менеджер получил все параметры и может открыть вложение."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Нужен ли отдельный сайт для запуска приложения в ВК?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Собственный сайт для запуска мини-приложения не нужен. Покупатель открывает каталог из меню сообщества ВКонтакте, а само приложение работает на сервере. Мы заранее обсудим стоимость размещения на отдельном сервере и расходы на поддержку, поможем подключить приложение к сообществу и проверим оформление заказа на телефоне и компьютере."
+          }
+        }
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "#answer-1",
+          "#answer-2",
+          "#answer-3",
+          "#answer-4"
+        ]
       }
     },
     {
       "@type": "Service",
-      "@id": "https://bolshoistore.ru/vk-mini-apps.html#page",
-      "name": "Разработка VK Mini Apps для бизнеса",
-      "description": "Каталог, расчёт стоимости и приём заказов в сообществе ВКонтакте. От 15 000 ₽, запуск базового сценария за 2–3 дня.",
+      "@id": "https://bolshoistore.ru/#service-mini",
+      "name": "Мини-приложения ВКонтакте и в Телеграме",
+      "description": "Каталог, калькулятор и передача заявки менеджеру. Размещение и поддержку согласуем отдельно.",
       "url": "https://bolshoistore.ru/vk-mini-apps.html",
-      "provider": {
-        "@id": "https://bolshoistore.ru/#org"
-      },
       "areaServed": "Россия",
-      "serviceType": "Разработка VK Mini Apps для бизнеса"
+      "provider": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "offers": {
+        "@id": "https://bolshoistore.ru/#offer-mini"
+      }
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://bolshoistore.ru/#offer-mini",
+      "seller": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "itemOffered": {
+        "@id": "https://bolshoistore.ru/#service-mini"
+      },
+      "url": "https://bolshoistore.ru/vk-mini-apps.html",
+      "name": "Мини-приложения ВКонтакте и в Телеграме",
+      "description": "Стоимость от 15 000 ₽. Срок 2–5 дней.",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "RUB",
+        "minPrice": 15000
+      },
+      "priceCurrency": "RUB"
     }
   ]
 }</script>
-  <script src="studio.js" defer></script>
-
-<!-- Yandex.Metrika counter -->
-<script type="text/javascript">(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");ym(116275456,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true});</script>
-<noscript><div><img src="https://mc.yandex.ru/watch/116275456" style="position:absolute;left:-9999px;" alt="" /></div></noscript>
-<!-- /Yandex.Metrika counter -->
 </head>
 <body>
+<noscript><img src="https://mc.yandex.ru/watch/116275456" alt="" width="1" height="1" style="position:absolute;left:-9999px"></noscript>
 <header class="mast"><div class="wrap top">
   <a class="brand" href="./"><img src="mark.svg" width="34" height="34" alt="Знак Bolshoi Studio" aria-hidden="true">Bolshoi Studio</a>
   <nav class="menu" id="nav" aria-label="Основное меню">
@@ -65,22 +190,104 @@
   <button class="toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Меню"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6H22M2 12H22M2 18H22"/></svg></button>
 </div></header>
 <main class="wrap">
-<div class="intro"><span class="eyebrow">ВКонтакте / VK Mini Apps</span><h1>Приём заказов в сообществе ВКонтакте</h1><p class="lead">Покупатель выбирает товар, указывает параметры и видит итоговую стоимость. Менеджер получает состав заказа и контакт для подтверждения.</p></div><div class="inline-links"><a href="https://t.me/Arsuxajayz">Обсудить проект ↗</a></div><section class="block"><h2>Путь заявки</h2><div class="spec"><span class="code-no">01</span><h3>Каталог</h3><p>Собираем варианты товара, фотографии и ограничения по сочетанию опций. Для мастерской это могут быть материал, размер и отделка.</p></div>
-<div class="spec"><span class="code-no">02</span><h3>Расчёт</h3><p>Фиксируем правила наценок. Проверяем несколько контрольных заказов по действующему прайсу.</p></div>
-<div class="spec"><span class="code-no">03</span><h3>Передача менеджеру</h3><p>Записываем заявку в таблицу и настраиваем уведомление в Телеграме или ВКонтакте. При ошибке сохраняем введённые данные для повторной попытки.</p></div></section><section class="block"><h2>Условия запуска</h2><div class="spec"><span class="code-no">01</span><h3>От 15 000 ₽ · 2–3 дня</h3><p>Базовая версия включает каталог, расчёт и приём заявки. Поддержка и размещение от 500 ₽ в месяц. Сложные интеграции оцениваем отдельно.</p></div>
-<div class="spec"><span class="code-no">02</span><h3>Что подготовить</h3><p>Понадобятся ссылка на сообщество, фотографии, прайс и примеры заказов для проверки расчёта.</p></div></section><div class="inline-links"><a href="https://t.me/Arsuxajayz">Обсудить каталог ↗</a></div>
+
+<div class="intro service-intro">
+  <div>
+    <span class="eyebrow">Заказы из сообщества</span>
+    <h1>Разработка VK Mini Apps и калькуляторов для бизнеса в ВК под ключ</h1>
+    <p class="lead">Клиент выбирает изделие, загружает эскиз и видит цену прямо во ВКонтакте. Мастер получает заявку с размерами, файлом и выбранными опциями.</p>
+    <p class="service-cost"><span data-price="mini">от 15 000 ₽</span> <span data-term="mini">2–5 дней</span></p>
+    <a class="action" href="https://t.me/Arsuxajayz">Обсудить приложение <span aria-hidden="true">↗</span></a>
+  </div>
+
+    <svg class="service-drawing" viewBox="0 0 460 338" fill="none" stroke="#dc2626"
+         stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <defs>
+        <pattern id="paper" width="14" height="14" patternUnits="userSpaceOnUse">
+          <circle cx="7" cy="7" r=".9" fill="#fed7aa" stroke="none"/>
+        </pattern>
+      </defs>
+      <rect width="460" height="338" fill="url(#paper)" stroke="none"/>
+      <path stroke="#c28b7a" d="M16 21h10m-5-5v10M436 21h10m-5-5v10M16 315h10m-5-5v10M436 315h10m-5-5v10"/>
+
+    <path d="M178 56l-59 21-45 72 56 29 18-33v124h164V145l18 33 56-29-45-72-59-21q-52 60-104 0Z" fill="#ffedd5" stroke="none" transform="translate(6 7)"/>
+    <path d="M178 56l-59 21-45 72 56 29 18-33v124h164V145l18 33 56-29-45-72-59-21q-52 60-104 0Z" fill="white" stroke-width="1.8"/>
+    <path d="M163 62q67 90 134 0l-15-6q-52 60-104 0Z" fill="#fee2e2"/>
+    <path d="M119 77l29 68m193-68-29 68M148 259h164M79 141l56 29m190 0 56-29" stroke-dasharray="3 3"/>
+    <path d="M148 287v14m0-7h164m0-7v14M154 291l-6 3 6 3m152-6 6 3-6 3" stroke="#f97316"/>
+    <path d="M180 119h100v100H180Z" stroke-dasharray="3 4"/>
+    <g transform="translate(230 169)">
+      <path fill="#dc2626" d="M0-38 10-19 27-27 19-10 38 0 19 10 27 27 10 19 0 38-10 19-27 27-19 10-38 0-19-10-27-27-10-19Z"/>
+      <path d="M0-29 7-14 18-18 14-7 29 0 14 7 18 18 7 14 0 29-7 14-18 18-14 7-29 0-14-7-18-18-7-14Z" stroke="white" stroke-dasharray="2 3"/>
+      <path d="M0-12 12 0 0 12-12 0Z" fill="#ffedd5"/>
+      <circle r="4" fill="#f97316"/>
+    </g>
+    <path d="M180 119 133 38H42M280 219l32 17h110"/>
+    <g fill="#dc2626"><circle cx="180" cy="119" r="3.5"/><circle cx="280" cy="219" r="3.5"/></g>
+    <g font-family="Consolas,monospace" font-size="15" fill="#991b1b" stroke="none">
+      <text x="42" y="31">Эскиз</text><text x="342" y="229">Примерка</text><text x="203" y="317">Размер</text>
+    </g>
+
+    </svg>
+
+</div>
+<section class="block service-story" id="taki">
+  <div>
+    <span class="eyebrow">Действующий проект</span>
+    <h2>TaKi_CRAFT. Конструктор вышивки и ковров</h2>
+    <p>Для мастерской мы собрали мини-приложение внутри ВКонтакте и разместили его на отдельном виртуальном сервере в России.</p>
+    <a class="textlink" data-case href="https://vk.ru/app55008539">Открыть TaKi_CRAFT в ВК <span aria-hidden="true">↗</span></a>
+  </div>
+  <dl>
+    <dt>Примерка в реальном времени</dt>
+    <dd>Покупатель смотрит фотографии готовых работ, загружает свой эскиз и примеряет рисунок на изделие.</dd>
+    <dt>Расчёт по размеру</dt>
+    <dd>Для ковра можно выбрать размер и узнать цену по прайсу. Сложный рисунок покупатель обсуждает с мастером в сообщениях.</dd>
+    <dt>Учёт заявок</dt>
+    <dd>В журнале мастер видит время обращения и эскиз. Из карточки заявки можно перейти к переписке с покупателем.</dd>
+  </dl>
+</section>
+<section class="block">
+  <h2>Как проверяем калькулятор перед запуском</h2>
+  <div class="spec"><span class="code-no">01</span><h3>Сверяем цены</h3><p>Берём примеры заказов из вашего прайса. Считаем базовый вариант, заказ с доплатами и нестандартное изделие, которое должен оценить мастер.</p></div>
+  <div class="spec"><span class="code-no">02</span><h3>Проверяем выбор с телефона</h3><p>Меняем размер, возвращаемся к эскизу и заменяем файл. Проверяем, что состав заказа и итоговая сумма соответствуют последнему выбору.</p></div>
+  <div class="spec"><span class="code-no">03</span><h3>Находим заявку у менеджера</h3><p>Проходим путь из меню сообщества до отправки. Сверяем параметры в карточке, открываем вложение и проверяем, как ответить покупателю.</p></div>
+</section>
+
+<section class="block pricing screen-only" id="services">
+<div class="section-head"><h2>Состав работ и цены</h2><p class="tiny">Обновлено <time datetime="2026-12-31">31.12.2026</time></p></div>
+<table class="rates"><thead><tr><th>Услуга</th><th>Стоимость и срок</th><th>Что входит</th><th>Как проверяем</th></tr></thead><tbody>
+<tr data-service="mini">
+  <th scope="row"><a href="vk-mini-apps.html">Мини-приложения ВКонтакте и в Телеграме</a></th>
+  <td><span data-price="mini">от 15 000 ₽</span><span data-term="mini">2–5 дней</span></td>
+  <td>Каталог, калькулятор и передача заявки менеджеру. Размещение и поддержку согласуем отдельно.</td><td>Совпадение суммы с прайсом и получение контрольного заказа.</td>
+</tr>
+</tbody></table>
+
+</section>
+<section class="block" id="faq"><h2>Частые вопросы</h2>
+<div class="qa"><h3>Что нужно прислать для оценки мини-приложения?</h3><p class="faq-answer" id="answer-1">Пришлите ссылку на сообщество, фотографии изделий и действующий прайс с примерами доступных размеров. Приложите примеры обычного заказа и заказа с доплатами без личных данных покупателей. По ним мы разберём правила расчёта, уточним, какие параметры выбирает клиент и куда передавать заявку, затем согласуем стоимость и срок разработки.</p></div>
+<div class="qa"><h3>Как рассчитывать цену, если каждый заказ индивидуальный?</h3><p class="faq-answer" id="answer-2">Калькулятор может считать только ту часть заказа, для которой у вас есть точные расценки. Например, для ковра можно показать стоимость выбранного размера и попросить покупателя приложить рисунок. Если сложность узора влияет на цену, мастер согласует окончательную сумму с клиентом в сообщениях сообщества до начала работы.</p></div>
+<div class="qa"><h3>Куда попадают заявки из ВКонтакте?</h3><p class="faq-answer" id="answer-3">Заявки можно сохранять в журнале или таблице и отправлять уведомления менеджеру в Телеграм или ВКонтакте. Для каждого проекта согласуем состав карточки, права доступа и способ связи с покупателем после оформления заказа. До запуска проверим на пробном заказе, что менеджер получил все параметры и может открыть вложение.</p></div>
+<div class="qa"><h3>Нужен ли отдельный сайт для запуска приложения в ВК?</h3><p class="faq-answer" id="answer-4">Собственный сайт для запуска мини-приложения не нужен. Покупатель открывает каталог из меню сообщества ВКонтакте, а само приложение работает на сервере. Мы заранее обсудим стоимость размещения на отдельном сервере и расходы на поддержку, поможем подключить приложение к сообществу и проверим оформление заказа на телефоне и компьютере.</p></div>
+</section><section class="block next-step">
+  <div><h2>Обсудим вашу задачу</h2><p>Пришлите ссылку на сайт или сообщество и опишите, что должен сделать клиент.</p></div>
+  <a class="action" href="https://t.me/Arsuxajayz">Написать Арсению ↗</a>
+</section>
 </main>
 <footer class="foot"><div class="wrap">
-  <div class="identity"><a class="brand" href="./"><img src="mark.svg" width="34" height="34" alt="Знак Bolshoi Studio" aria-hidden="true">Bolshoi Studio</a><span>Арсений Буйнаков · Екатеринбург</span><a class="textlink" href="https://t.me/Arsuxajayz">Телеграм @Arsuxajayz</a></div>
+  <div class="identity"><a class="brand" href="./"><img src="mark.svg" width="34" height="34" alt="Знак Bolshoi Studio" aria-hidden="true">Bolshoi Studio</a><span>Арсений Буйнаков · Екатеринбург</span><span>Пн–Сб 10:00–20:00 МСК</span><a class="textlink" href="https://t.me/Arsuxajayz">Телеграм @Arsuxajayz</a><a class="textlink" href="tel:+79961765595">+7 996 176-55-95</a><a class="textlink" href="mailto:arsbuinakov@gmail.com">arsbuinakov@gmail.com</a></div>
   <nav aria-label="Услуги"><strong>Услуги</strong>
     <a href="geo-ekaterinburg.html">SEO и GEO в Екатеринбурге</a>
     <a href="ii-avtomatizaciya-biznesa.html">Автоматизация бизнеса</a>
-    <a href="vk-mini-apps.html">VK Mini Apps</a><a href="kp.html">Предложение для агентств</a>
+    <a href="vk-mini-apps.html">Мини-приложения ВКонтакте</a>
+    <a href="sxo-audit.html">Аудит конверсии сайта</a>
+    <a href="kp.html">Предложение для агентств</a>
   </nav>
   <nav aria-label="Материалы"><strong>Материалы</strong>
     <a href="proverka-saita-dlya-ii.html">Проверка сайта для ИИ</a>
     <a href="geo-dostavki-ekaterinburg.html">Замер сайтов доставок</a>
-    <a href="./#faq">Частые вопросы</a><a href="llms.txt">llms.txt</a>
+    <a href="./#faq">Частые вопросы</a><a href="services.json">Каталог услуг в JSON</a><a href="llms.txt">Сведения для ИИ</a>
   </nav>
 </div></footer>
 </body>

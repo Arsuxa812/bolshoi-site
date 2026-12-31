@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SXO-аудит сайта для Яндекса и Директа | Bolshoi Studio</title>
+<meta name="description" content="Проверим мобильную страницу, калькулятор, форму и цели Яндекс.Метрики. Покажем, где теряются заявки из поиска и Директа и как измерить эффект правок.">
+<link rel="canonical" href="https://bolshoistore.ru/sxo-audit.html">
+<meta property="og:url" content="https://bolshoistore.ru/sxo-audit.html">
+<meta property="og:title" content="SXO-аудит сайта для Яндекса и Директа | Bolshoi Studio">
+<meta property="og:description" content="Проверим мобильную страницу, калькулятор, форму и цели Яндекс.Метрики. Покажем, где теряются заявки из поиска и Директа и как измерить эффект правок.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Bolshoi Studio">
+<meta property="og:image" content="https://bolshoistore.ru/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="alternate" type="application/json" title="Каталог услуг" href="services.json">
+
+<script>
+if (['bolshoistore.ru','www.bolshoistore.ru'].includes(location.hostname)) {
+  window.ym = window.ym || function(){ (window.ym.a = window.ym.a || []).push(arguments); };
+  window.ym.l = Date.now();
+  const tag = document.createElement('script');
+  tag.async = true;
+  tag.src = 'https://mc.yandex.ru/metrika/tag.js';
+  document.head.appendChild(tag);
+  ym(116275456, 'init', {clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true});
+}
+</script>
+<link rel="stylesheet" href="studio.css">
+<link rel="stylesheet" href="landings.css">
+<script src="studio.js" defer></script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "LocalBusiness"
+      ],
+      "@id": "https://bolshoistore.ru/#organization",
+      "name": "Bolshoi Studio",
+      "url": "https://bolshoistore.ru/",
+      "sameAs": [
+        "https://bolshoistore.ru/",
+        "https://t.me/Arsuxajayz"
+      ],
+      "logo": "https://bolshoistore.ru/mark.svg",
+      "telephone": "+7-996-176-55-95",
+      "email": "arsbuinakov@gmail.com",
+      "founder": {
+        "@type": "Person",
+        "name": "Арсений Буйнаков"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Екатеринбург",
+        "addressCountry": "RU"
+      },
+      "areaServed": "Россия",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "url": "https://t.me/Arsuxajayz",
+        "telephone": "+7-996-176-55-95",
+        "email": "arsbuinakov@gmail.com",
+        "contactType": "Обсуждение проекта",
+        "availableLanguage": "ru"
+      },
+      "makesOffer": [
+        {
+          "@id": "https://bolshoistore.ru/#offer-sxo"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#offer-turnkey"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bolshoistore.ru/sxo-audit.html#page",
+      "url": "https://bolshoistore.ru/sxo-audit.html",
+      "name": "SXO-аудит сайта для Яндекса и Директа | Bolshoi Studio",
+      "description": "Проверим мобильную страницу, калькулятор, форму и цели Яндекс.Метрики. Покажем, где теряются заявки из поиска и Директа и как измерить эффект правок.",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "dateModified": "2026-12-31",
+      "inLanguage": "ru",
+      "hasPart": {
+        "@id": "https://bolshoistore.ru/sxo-audit.html#faq"
+      },
+      "about": [
+        {
+          "@id": "https://bolshoistore.ru/#service-sxo"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#service-turnkey"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://bolshoistore.ru/sxo-audit.html#faq",
+      "isPartOf": {
+        "@id": "https://bolshoistore.ru/sxo-audit.html#page"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Чем SXO-аудит отличается от технической проверки сайта?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SXO-аудит показывает, что мешает человеку обратиться в компанию после перехода на сайт из поиска или рекламы. Мы сопоставляем запрос с предложением, проходим путь покупателя на телефоне и проверяем получение заявки. Техническая проверка дополняет этот разбор и помогает выяснить, доступны ли страницы поисковым системам и нейросетям."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли начать без доступа к Яндекс.Метрике?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, для первого разбора достаточно ссылки на страницу и примера объявления или поискового запроса. Мы проверим, как открывается сайт на телефоне, понятны ли условия и работает ли форма запроса стоимости услуги. Чтобы оценить потери в заявках, понадобятся обезличенные отчёты или доступ к статистике для чтения."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Как понять, что изменения на сайте помогли?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Сравните долю визитов с подтверждённой заявкой до и после правок по каждому источнику трафика. Для Директа дополнительно разделите рекламные расходы за выбранный период на число таких заявок из платного трафика. При сравнении учитывайте сезонность, изменения объявлений и долю мобильных посетителей, иначе эффект новой страницы легко переоценить."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли заказать аудит для клиента агентства?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, директолог может передать нам посадочную страницу, примеры объявлений и цель кампании. Мы согласуем с ним формат отчёта для заказчика, подготовим список правок и объясним, как проверить результат. Переговоры с клиентом и управление рекламным бюджетом остаются у агентства, а внедрение на сайте можно заказать отдельно."
+          }
+        }
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "#answer-1",
+          "#answer-2",
+          "#answer-3",
+          "#answer-4"
+        ]
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bolshoistore.ru/#service-sxo",
+      "name": "SXO-аудит сайта",
+      "description": "Проверка пути от объявления или поиска до заявки. Приоритеты правок для вашей команды.",
+      "url": "https://bolshoistore.ru/sxo-audit.html",
+      "areaServed": "Россия",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "offers": {
+        "@id": "https://bolshoistore.ru/#offer-sxo"
+      }
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://bolshoistore.ru/#offer-sxo",
+      "seller": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "itemOffered": {
+        "@id": "https://bolshoistore.ru/#service-sxo"
+      },
+      "url": "https://bolshoistore.ru/sxo-audit.html",
+      "name": "SXO-аудит сайта",
+      "description": "Стоимость по согласованию. Срок по согласованию."
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bolshoistore.ru/#service-turnkey",
+      "name": "SEO, GEO и SXO под ключ",
+      "description": "Внедрение на сайт, правки форм, настройка целей и отправка страниц на переобход.",
+      "url": "https://bolshoistore.ru/sxo-audit.html",
+      "areaServed": "Россия",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "offers": {
+        "@id": "https://bolshoistore.ru/#offer-turnkey"
+      }
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://bolshoistore.ru/#offer-turnkey",
+      "seller": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "itemOffered": {
+        "@id": "https://bolshoistore.ru/#service-turnkey"
+      },
+      "url": "https://bolshoistore.ru/sxo-audit.html",
+      "name": "SEO, GEO и SXO под ключ",
+      "description": "Стоимость 30 000 ₽. Срок 3–5 дней.",
+      "priceCurrency": "RUB",
+      "price": 30000
+    }
+  ]
+}</script>
+</head>
+<body>
+<noscript><img src="https://mc.yandex.ru/watch/116275456" alt="" width="1" height="1" style="position:absolute;left:-9999px"></noscript>
+<header class="mast"><div class="wrap top">
+  <a class="brand" href="./"><img src="mark.svg" width="34" height="34" alt="Знак Bolshoi Studio" aria-hidden="true">Bolshoi Studio</a>
+  <nav class="menu" id="nav" aria-label="Основное меню">
+    <a href="./#checker">Проверка сайта</a><a href="./#cases">Стенды</a><a href="./#services">Услуги</a><a href="geo-audit-saita.html">Методика</a>
+  </nav>
+  <a class="contact" href="https://t.me/Arsuxajayz">Связаться <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5H19V18"/></svg></a>
+  <button class="toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Меню"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6H22M2 12H22M2 18H22"/></svg></button>
+</div></header>
+<main class="wrap">
+
+<div class="intro service-intro">
+  <div>
+    <span class="eyebrow">Поиск и реклама</span>
+    <h1>SXO-аудит и рост конверсии сайта под Яндекс и Директ</h1>
+    <p class="lead">Найдём, где посетители теряются между кликом по объявлению и заявкой. Вы получите список правок по приоритету и план проверки в Яндекс.Метрике.</p>
+    <p class="service-cost">Стоимость и срок аудита согласуем по сайту</p>
+    <a class="action" href="https://t.me/Arsuxajayz">Обсудить аудит сайта <span aria-hidden="true">↗</span></a>
+  </div>
+
+    <svg class="service-drawing" viewBox="0 0 460 338" fill="none" stroke="#dc2626"
+         stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <defs>
+        <pattern id="paper" width="14" height="14" patternUnits="userSpaceOnUse">
+          <circle cx="7" cy="7" r=".9" fill="#fed7aa" stroke="none"/>
+        </pattern>
+      </defs>
+      <rect width="460" height="338" fill="url(#paper)" stroke="none"/>
+      <path stroke="#c28b7a" d="M16 21h10m-5-5v10M436 21h10m-5-5v10M16 315h10m-5-5v10M436 315h10m-5-5v10"/>
+
+    <rect x="160" y="29" width="160" height="288" rx="22" fill="#ffedd5" stroke="none"/>
+    <rect x="150" y="21" width="160" height="288" rx="22" fill="white" stroke-width="1.8"/>
+    <path d="M212 34h36M212 295h36" stroke-width="3"/>
+    <rect x="162" y="48" width="136" height="234" rx="4" fill="#fff7ed"/>
+    <g stroke-width="3"><path d="M175 65h40M273 63h12M273 69h12"/></g>
+    <path d="M175 82h110v65H175Z" fill="white"/>
+    <path d="M175 147l33-37 18 20 24-33 35 50Z" fill="#ffedd5"/>
+    <circle cx="193" cy="98" r="7" fill="#f97316" stroke="none"/>
+    <path d="M175 164h77m-77 11h49" stroke-width="6"/>
+    <path d="M175 193h87m-87 7h66M175 215h110v18H175Z" fill="white"/>
+    <rect x="175" y="243" width="110" height="25" rx="4" fill="#dc2626"/>
+    <path d="M215 256h30m-5-5 5 5-5 5" stroke="white" stroke-width="2"/>
+    <path d="M252 164l79-76h100M175 224l-53-47H31M285 256l43 15h103"/>
+    <g fill="white" stroke-width="2"><circle cx="252" cy="164" r="4"/><circle cx="175" cy="224" r="4"/><circle cx="285" cy="256" r="4"/></g>
+    <g font-family="Consolas,monospace" font-size="15" fill="#991b1b" stroke="none">
+      <text x="336" y="81">Предложение</text><text x="31" y="170">Форма</text><text x="343" y="264">Отправка</text>
+    </g>
+
+    </svg>
+
+</div>
+<section class="block">
+  <h2 id="sxo-checks">Что проверяем после клика</h2>
+  <table class="journey" aria-labelledby="sxo-checks">
+    <thead><tr><th scope="col">Этап</th><th scope="col">Что проверяем</th><th scope="col">Как оцениваем результат</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Переход из Яндекса</th><td>Совпадают ли предложение, цена и регион на странице с запросом или объявлением.</td><td>Сравниваем отказы по страницам входа отдельно для поиска и Директа.</td></tr>
+      <tr><th scope="row">Первый экран</th><td>Видно ли на телефоне, что продают и куда нажать. Проверяем скорость загрузки и смещение кнопки.</td><td>Замеряем время появления основного содержимого и долю визитов с нажатием на кнопку.</td></tr>
+      <tr><th scope="row">Выбор и расчёт</th><td>Можно ли найти нужный вариант, увидеть доплаты и вернуться к выбору без потери данных.</td><td>Считаем, какая доля посетителей, начавших расчёт, дошла до итоговой суммы.</td></tr>
+      <tr><th scope="row">Отправка заявки</th><td>Проходим форму с телефона, исправляем ошибку в поле и сверяем отправку с заявкой у менеджера.</td><td>Сравниваем число успешных отправок с числом начатых форм. Переходы в мессенджер считаем отдельно.</td></tr>
+    </tbody>
+  </table>
+</section>
+<section class="block service-story">
+  <div>
+    <span class="eyebrow">Для директологов и агентств</span>
+    <h2>Как разделим работу над рекламой и сайтом</h2>
+    <p>Вы управляете кампаниями и общаетесь с заказчиком. Мы разбираем посадочную страницу и готовим материалы, которые можно передать клиенту от имени агентства.</p>
+    <a class="textlink" href="kp.html">Условия для агентств <span aria-hidden="true">↗</span></a>
+  </div>
+  <dl>
+    <dt>До правок</dt>
+    <dd>Согласуем, что считать обращением. Отделим клики по кнопке от полученных заявок и зафиксируем исходную конверсию по устройствам.</dd>
+    <dt>При внедрении</dt>
+    <dd>По каждой проблеме покажем экран, опишем изменение и способ проверки. Правки на сайте оценим отдельно от аудита.</dd>
+    <dt>После запуска</dt>
+    <dd>Сопоставим периоды с похожим спросом и составом трафика. Если менялись ставки или объявления, учтём это в выводах о стоимости заявки.</dd>
+  </dl>
+</section>
+
+<section class="block pricing screen-only" id="services">
+<div class="section-head"><h2>Состав работ и цены</h2><p class="tiny">Обновлено <time datetime="2026-12-31">31.12.2026</time></p></div>
+<table class="rates"><thead><tr><th>Услуга</th><th>Стоимость и срок</th><th>Что входит</th><th>Как проверяем</th></tr></thead><tbody>
+<tr data-service="sxo">
+  <th scope="row"><a href="sxo-audit.html">SXO-аудит сайта</a></th>
+  <td><span data-price="sxo" data-term="sxo">по согласованию</span></td>
+  <td>Проверка пути от объявления или поиска до заявки. Приоритеты правок для вашей команды.</td><td>Доля обращений и стоимость заявки по каналам.</td>
+</tr>
+<tr data-service="turnkey">
+  <th scope="row"><a href="sxo-audit.html">SEO, GEO и SXO под ключ</a></th>
+  <td><span data-price="turnkey">30 000 ₽</span><span data-term="turnkey">3–5 дней</span></td>
+  <td>Внедрение на сайт, правки форм, настройка целей и отправка страниц на переобход.</td><td>Повторный аудит, индексация и обращения по источникам.</td>
+</tr>
+</tbody></table>
+
+</section>
+<section class="block" id="faq"><h2>Частые вопросы</h2>
+<div class="qa"><h3>Чем SXO-аудит отличается от технической проверки сайта?</h3><p class="faq-answer" id="answer-1">SXO-аудит показывает, что мешает человеку обратиться в компанию после перехода на сайт из поиска или рекламы. Мы сопоставляем запрос с предложением, проходим путь покупателя на телефоне и проверяем получение заявки. Техническая проверка дополняет этот разбор и помогает выяснить, доступны ли страницы поисковым системам и нейросетям.</p></div>
+<div class="qa"><h3>Можно ли начать без доступа к Яндекс.Метрике?</h3><p class="faq-answer" id="answer-2">Да, для первого разбора достаточно ссылки на страницу и примера объявления или поискового запроса. Мы проверим, как открывается сайт на телефоне, понятны ли условия и работает ли форма запроса стоимости услуги. Чтобы оценить потери в заявках, понадобятся обезличенные отчёты или доступ к статистике для чтения.</p></div>
+<div class="qa"><h3>Как понять, что изменения на сайте помогли?</h3><p class="faq-answer" id="answer-3">Сравните долю визитов с подтверждённой заявкой до и после правок по каждому источнику трафика. Для Директа дополнительно разделите рекламные расходы за выбранный период на число таких заявок из платного трафика. При сравнении учитывайте сезонность, изменения объявлений и долю мобильных посетителей, иначе эффект новой страницы легко переоценить.</p></div>
+<div class="qa"><h3>Можно ли заказать аудит для клиента агентства?</h3><p class="faq-answer" id="answer-4">Да, директолог может передать нам посадочную страницу, примеры объявлений и цель кампании. Мы согласуем с ним формат отчёта для заказчика, подготовим список правок и объясним, как проверить результат. Переговоры с клиентом и управление рекламным бюджетом остаются у агентства, а внедрение на сайте можно заказать отдельно.</p></div>
+</section><section class="block next-step">
+  <div><h2>Обсудим вашу задачу</h2><p>Пришлите ссылку на сайт или сообщество и опишите, что должен сделать клиент.</p></div>
+  <a class="action" href="https://t.me/Arsuxajayz">Написать Арсению ↗</a>
+</section>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="identity"><a class="brand" href="./"><img src="mark.svg" width="34" height="34" alt="Знак Bolshoi Studio" aria-hidden="true">Bolshoi Studio</a><span>Арсений Буйнаков · Екатеринбург</span><span>Пн–Сб 10:00–20:00 МСК</span><a class="textlink" href="https://t.me/Arsuxajayz">Телеграм @Arsuxajayz</a><a class="textlink" href="tel:+79961765595">+7 996 176-55-95</a><a class="textlink" href="mailto:arsbuinakov@gmail.com">arsbuinakov@gmail.com</a></div>
+  <nav aria-label="Услуги"><strong>Услуги</strong>
+    <a href="geo-ekaterinburg.html">SEO и GEO в Екатеринбурге</a>
+    <a href="ii-avtomatizaciya-biznesa.html">Автоматизация бизнеса</a>
+    <a href="vk-mini-apps.html">Мини-приложения ВКонтакте</a>
+    <a href="sxo-audit.html">Аудит конверсии сайта</a>
+    <a href="kp.html">Предложение для агентств</a>
+  </nav>
+  <nav aria-label="Материалы"><strong>Материалы</strong>
+    <a href="proverka-saita-dlya-ii.html">Проверка сайта для ИИ</a>
+    <a href="geo-dostavki-ekaterinburg.html">Замер сайтов доставок</a>
+    <a href="./#faq">Частые вопросы</a><a href="services.json">Каталог услуг в JSON</a><a href="llms.txt">Сведения для ИИ</a>
+  </nav>
+</div></footer>
+</body>
+</html>

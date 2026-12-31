@@ -1,12 +1,23 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-<link rel="icon" href="mark.svg">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Пример калькулятора пошива изделий из кожи | Bolshoi Studio</title>
+<meta name="description" content="Учебный пример подбора изделия, материала и тиснения. Расчёт с условными ценами и черновик заявки остаются в браузере.">
+<link rel="canonical" href="https://bolshoistore.ru/leather.html">
+<meta property="og:url" content="https://bolshoistore.ru/leather.html">
+<meta property="og:title" content="Пример калькулятора пошива изделий из кожи | Bolshoi Studio">
+<meta property="og:description" content="Учебный пример подбора изделия, материала и тиснения. Расчёт с условными ценами и черновик заявки остаются в браузере.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Bolshoi Studio">
+<meta property="og:image" content="https://bolshoistore.ru/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="alternate" type="application/json" title="Каталог услуг" href="services.json">
 <meta name="robots" content="noindex">
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Индивидуальный пошив из премиальной кожи · Подбор заказа</title>
-  <style>
+<style>
     :root {
       --bg: #0c0b0a;
       --surf: #151311;
@@ -123,26 +134,86 @@
       margin: 12px 0;
       font-family: inherit;
     }
-  </style>
-<!-- Yandex.Metrika counter -->
-<script type="text/javascript">(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");ym(116275456,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true});</script>
-<noscript><div><img src="https://mc.yandex.ru/watch/116275456" style="position:absolute;left:-9999px;" alt="" /></div></noscript>
-<!-- /Yandex.Metrika counter -->
+  footer a{color:inherit}</style>
+<script>
+if (['bolshoistore.ru','www.bolshoistore.ru'].includes(location.hostname)) {
+  window.ym = window.ym || function(){ (window.ym.a = window.ym.a || []).push(arguments); };
+  window.ym.l = Date.now();
+  const tag = document.createElement('script');
+  tag.async = true;
+  tag.src = 'https://mc.yandex.ru/metrika/tag.js';
+  document.head.appendChild(tag);
+  ym(116275456, 'init', {clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:false});
+}
+</script>
+<script src="studio.js" defer></script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "LocalBusiness"
+      ],
+      "@id": "https://bolshoistore.ru/#organization",
+      "name": "Bolshoi Studio",
+      "url": "https://bolshoistore.ru/",
+      "sameAs": [
+        "https://bolshoistore.ru/",
+        "https://t.me/Arsuxajayz"
+      ],
+      "logo": "https://bolshoistore.ru/mark.svg",
+      "telephone": "+7-996-176-55-95",
+      "email": "arsbuinakov@gmail.com",
+      "founder": {
+        "@type": "Person",
+        "name": "Арсений Буйнаков"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Екатеринбург",
+        "addressCountry": "RU"
+      },
+      "areaServed": "Россия",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "url": "https://t.me/Arsuxajayz",
+        "telephone": "+7-996-176-55-95",
+        "email": "arsbuinakov@gmail.com",
+        "contactType": "Обсуждение проекта",
+        "availableLanguage": "ru"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bolshoistore.ru/leather.html#page",
+      "url": "https://bolshoistore.ru/leather.html",
+      "name": "Пример калькулятора пошива изделий из кожи | Bolshoi Studio",
+      "description": "Учебный пример подбора изделия, материала и тиснения. Расчёт с условными ценами и черновик заявки остаются в браузере.",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "dateModified": "2026-12-31",
+      "inLanguage": "ru"
+    }
+  ]
+}</script>
 </head>
 <body>
-  <div class="top">
-    <span class="tag">Ручной пошив · Москва</span>
-    <span class="pill">Без посредников</span>
+<noscript><img src="https://mc.yandex.ru/watch/116275456" alt="" width="1" height="1" style="position:absolute;left:-9999px"></noscript>
+<div class="top">
+    <span class="tag">Пример расчёта</span>
+    <span class="pill">Демонстрация</span>
   </div>
   <h1>Соберите изделие на заказ</h1>
   <p class="sub">Выберите модель, кожу и детали. Демонстрационный расчёт остаётся в этом браузере.</p>
 
   <div class="sec-title">1. Изделие</div>
   <div class="grid" id="itemsGrid">
-    <button class="opt active" data-name="Деловой портфель" data-price="85000"><div class="opt-name">Деловой портфель</div><div class="opt-meta">от 85 000 ₽</div></button>
-    <button class="opt" data-name="Дорожная сумка" data-price="95000"><div class="opt-name">Дорожная сумка</div><div class="opt-meta">от 95 000 ₽</div></button>
-    <button class="opt" data-name="Футляр для часов" data-price="72000"><div class="opt-name">Футляр для часов</div><div class="opt-meta">от 72 000 ₽</div></button>
-    <button class="opt" data-name="Клатч / папка" data-price="68000"><div class="opt-name">Клатч / папка</div><div class="opt-meta">от 68 000 ₽</div></button>
+    <button class="opt active" data-name="Деловой портфель" data-price="85000"><span style="display:block" class="opt-name">Деловой портфель</span><span style="display:block" class="opt-meta">от 85 000 ₽</span></button>
+    <button class="opt" data-name="Дорожная сумка" data-price="95000"><span style="display:block" class="opt-name">Дорожная сумка</span><span style="display:block" class="opt-meta">от 95 000 ₽</span></button>
+    <button class="opt" data-name="Футляр для часов" data-price="72000"><span style="display:block" class="opt-name">Футляр для часов</span><span style="display:block" class="opt-meta">от 72 000 ₽</span></button>
+    <button class="opt" data-name="Клатч / папка" data-price="68000"><span style="display:block" class="opt-name">Клатч / папка</span><span style="display:block" class="opt-meta">от 68 000 ₽</span></button>
   </div>
 
   <div class="sec-title">2. Кожа</div>
@@ -173,13 +244,14 @@
     <button class="cta" style="width:100%" id="copyBtn">Скопировать заявку</button>
   </div>
 
+  <footer><a href="vk-mini-apps.html">Мини-приложения ВКонтакте</a> · <a href="sxo-audit.html">Аудит конверсии</a></footer>
   <div class="dock">
     <div class="dock-in">
       <div>
         <div class="price-lbl">Ориентир</div>
         <div class="price-val" id="priceVal">от 85 000 ₽</div>
       </div>
-      <button class="cta" id="submitBtn">Собрать заявку</button>
+      <button class="cta" data-cta id="submitBtn">Собрать заявку</button>
     </div>
   </div>
 
@@ -194,7 +266,7 @@
       const total = item.price + leather.add;
       document.getElementById("priceVal").textContent = fmt(total);
       document.getElementById("summaryBox").textContent =
-        `Ваш выбор: ${item.name} · ${leather.val} · цвет «${color}». После отправки мастер пришлёт живое видео кожи и согласует макет тиснения.`;
+        `Ваш выбор: ${item.name} · ${leather.val} · цвет «${color}». Цены условные. Заявка останется в браузере.`;
     }
 
     document.querySelectorAll("#itemsGrid .opt").forEach(b => {

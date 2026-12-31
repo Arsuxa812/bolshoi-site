@@ -38,7 +38,7 @@ if __name__ == "__main__":
         def public_file(name: str = "index.html"):
             path = ROOT / name
             public = {".html", ".css", ".js", ".svg", ".png", ".txt", ".xml", ".pdf"}
-            if (path.resolve().parent != ROOT or path.suffix not in public
+            if (path.resolve().parent != ROOT or (path.suffix not in public and path.name != "services.json")
                     or not path.is_file() or path.name != name or ":" in name):
                 raise HTTPException(404)
             return FileResponse(path)

@@ -1,10 +1,23 @@
 <!doctype html>
 <html lang="ru">
+<head>
 <meta charset="utf-8">
-<meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-<title>Большой · Три диалога с клиентами</title>
+<title>Три сценария возврата клиентов в салон | Bolshoi Studio</title>
+<meta name="description" content="Интерактивная тренировка для администратора салона. Выберите реплики и проверьте, как меняется ход диалога с клиентом.">
+<link rel="canonical" href="https://bolshoistore.ru/revival_cases.html">
+<meta property="og:url" content="https://bolshoistore.ru/revival_cases.html">
+<meta property="og:title" content="Три сценария возврата клиентов в салон | Bolshoi Studio">
+<meta property="og:description" content="Интерактивная тренировка для администратора салона. Выберите реплики и проверьте, как меняется ход диалога с клиентом.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Bolshoi Studio">
+<meta property="og:image" content="https://bolshoistore.ru/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="alternate" type="application/json" title="Каталог услуг" href="services.json">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
 <style>
 *{box-sizing:border-box}
 body{margin:0 auto;padding:24px;max-width:970px;background:#090b10;color:#f5f6fa;font:16px/1.48 'Segoe UI',sans-serif}
@@ -34,7 +47,61 @@ h2{font-size:20px}
 footer{padding-top:18px;font-size:14px;color:#b4bacc}
 @media(max-width:720px){body{padding:15px}main{grid-template-columns:1fr}section,aside{padding:16px}nav{gap:7px}nav button{font-size:14px;padding:10px}#chat{max-height:295px}.bubble{max-width:96%}#status{margin-top:6px}}
 </style>
+<script src="studio.js" defer></script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "LocalBusiness"
+      ],
+      "@id": "https://bolshoistore.ru/#organization",
+      "name": "Bolshoi Studio",
+      "url": "https://bolshoistore.ru/",
+      "sameAs": [
+        "https://bolshoistore.ru/",
+        "https://t.me/Arsuxajayz"
+      ],
+      "logo": "https://bolshoistore.ru/mark.svg",
+      "telephone": "+7-996-176-55-95",
+      "email": "arsbuinakov@gmail.com",
+      "founder": {
+        "@type": "Person",
+        "name": "Арсений Буйнаков"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Екатеринбург",
+        "addressCountry": "RU"
+      },
+      "areaServed": "Россия",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "url": "https://t.me/Arsuxajayz",
+        "telephone": "+7-996-176-55-95",
+        "email": "arsbuinakov@gmail.com",
+        "contactType": "Обсуждение проекта",
+        "availableLanguage": "ru"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bolshoistore.ru/revival_cases.html#page",
+      "url": "https://bolshoistore.ru/revival_cases.html",
+      "name": "Три сценария возврата клиентов в салон | Bolshoi Studio",
+      "description": "Интерактивная тренировка для администратора салона. Выберите реплики и проверьте, как меняется ход диалога с клиентом.",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "dateModified": "2026-12-31",
+      "inLanguage": "ru"
+    }
+  ]
+}</script>
+</head>
 <body>
+
 <header><a href="./revival.html">← К базе клиентов</a><a href="./kp.html">Услуги студии ↗</a></header>
 <h1>Как вернуть клиента в салон</h1>
 <p>Выберите историю и решите, как продолжить разговор. Все реплики вымышлены, отправка отключена.</p>
@@ -54,7 +121,7 @@ footer{padding-top:18px;font-size:14px;color:#b4bacc}
 <p id="details"></p>
 </aside>
 </main>
-<footer>В любой момент можно начать заново или выбрать другую историю.</footer>
+<footer>В любой момент можно начать заново или выбрать другую историю.<p><a href="vk-mini-apps.html">Мини-приложения ВКонтакте</a> · <a href="sxo-audit.html">Аудит конверсии</a></p></footer>
 <script>
 "use strict";
 const stories = [
@@ -156,4 +223,5 @@ tabs.forEach((button,index)=>button.onclick=()=>select(index));
 get("reset").onclick=()=>select(active);
 select(0);
 </script>
-</body></html>
+</body>
+</html>

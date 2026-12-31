@@ -25,6 +25,7 @@
   function clear() {
     report.hidden = true;
     pdf.removeAttribute('href');
+    pdf.removeAttribute('download');
     byId('scales').replaceChildren();
     byId('preview').textContent = '';
     message('');
@@ -67,6 +68,7 @@
     byId('source').textContent = [url, cityName, data.cached ? 'Результат из кэша' : 'SEO + GEO 2.0'].join(' · ');
     byId('preview').textContent = data.llms_preview || 'Для черновика не хватило данных на странице.';
     report.querySelector('details').open = false;
+    pdf.download = 'audit.pdf';
     pdf.href = api + '/pdf/' + data.report_id;
     report.hidden = false;
     message('Проверка завершена. Оценки отражают технические признаки страницы.');
@@ -111,6 +113,7 @@
     };
     busy(true);
     message('Читаем главную страницу и служебные файлы. Подготовка PDF может занять до полутора минут.');
+    form.dispatchEvent(new Event('audit:start', {bubbles:true}));
     try {
       const response = await fetch(api + '/audit', {
         method: 'POST', headers: {'Content-Type':'application/json'},
@@ -127,8 +130,10 @@
         };
         return message(errors[response.status] || 'Сервис проверки не ответил корректно. Попробуйте позже.', true);
       }
-      try { render(await response.json(), url, cityName); }
-      catch (error) {
+      try {
+        render(await response.json(), url, cityName);
+        form.dispatchEvent(new Event('audit:done', {bubbles:true}));
+      } catch (error) {
         if (controller.signal.aborted) throw error;
         message('Сервис вернул неполный отчёт SEO + GEO 2.0. Повторите проверку позже.', true);
       }

@@ -134,3 +134,9 @@ body:has(#rv-panel[open]) { overflow: hidden; }
   #rv-history li :nth-child(2) { grid-column: 1 / -1; grid-row: 2; }
   #rv-history li :last-child { text-align: right; }
 }
+
+.rv-controls output{min-height:1.5em}
+.rv-total strong{min-height:1.2em}
+#rv-formula{min-height:1.5em}
+#rv-segments span{display:inline-block;min-width:2ch;text-align:right}
+.rv-table:has(#rv-rows:empty){height:400px}

@@ -1,62 +1,134 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>HoReCa AI Suite | Bolshoi Studio</title>
-  <meta name="description" content="Контроль смен, звонков и регламентов. Сопоставьте жалобы со сменами, разберите звонки и найдите инструкцию по вопросу.">
-  <link rel="canonical" href="https://bolshoistore.ru/horeca-ai.html">
-  <meta property="og:url" content="https://bolshoistore.ru/horeca-ai.html">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="HoReCa AI Suite">
-  <meta property="og:description" content="Контроль смен, звонков и регламентов. Сопоставьте жалобы со сменами, разберите звонки и найдите инструкцию по вопросу.">
-  <meta property="og:image" content="https://bolshoistore.ru/og-cover.png">
-  <link rel="icon" href="mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="studio.css">
-  <link rel="stylesheet" href="horeca-ai.css">
-  <script type="application/ld+json">{
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Анализ смен, жалоб и звонков в ресторане | Bolshoi Studio</title>
+<meta name="description" content="Контроль смен, звонков и регламентов. Сопоставьте жалобы со сменами, разберите звонки и найдите инструкцию по вопросу.">
+<link rel="canonical" href="https://bolshoistore.ru/horeca-ai.html">
+<meta property="og:url" content="https://bolshoistore.ru/horeca-ai.html">
+<meta property="og:title" content="Анализ смен, жалоб и звонков в ресторане | Bolshoi Studio">
+<meta property="og:description" content="Контроль смен, звонков и регламентов. Сопоставьте жалобы со сменами, разберите звонки и найдите инструкцию по вопросу.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Bolshoi Studio">
+<meta property="og:image" content="https://bolshoistore.ru/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="alternate" type="application/json" title="Каталог услуг" href="services.json">
+
+<script>
+if (['bolshoistore.ru','www.bolshoistore.ru'].includes(location.hostname)) {
+  window.ym = window.ym || function(){ (window.ym.a = window.ym.a || []).push(arguments); };
+  window.ym.l = Date.now();
+  const tag = document.createElement('script');
+  tag.async = true;
+  tag.src = 'https://mc.yandex.ru/metrika/tag.js';
+  document.head.appendChild(tag);
+  ym(116275456, 'init', {clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:false});
+}
+</script>
+<link rel="stylesheet" href="studio.css">
+<link rel="stylesheet" href="horeca-ai.css">
+<script src="studio.js" defer></script>
+<script src="horeca-ai.js" defer></script>
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
-      "@id": "https://bolshoistore.ru/#org",
+      "@type": [
+        "Organization",
+        "LocalBusiness"
+      ],
+      "@id": "https://bolshoistore.ru/#organization",
       "name": "Bolshoi Studio",
       "url": "https://bolshoistore.ru/",
+      "sameAs": [
+        "https://bolshoistore.ru/",
+        "https://t.me/Arsuxajayz"
+      ],
+      "logo": "https://bolshoistore.ru/mark.svg",
+      "telephone": "+7-996-176-55-95",
+      "email": "arsbuinakov@gmail.com",
       "founder": {
         "@type": "Person",
         "name": "Арсений Буйнаков"
       },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Екатеринбург",
+        "addressCountry": "RU"
+      },
       "areaServed": "Россия",
       "contactPoint": {
         "@type": "ContactPoint",
-        "contactType": "sales",
         "url": "https://t.me/Arsuxajayz",
+        "telephone": "+7-996-176-55-95",
+        "email": "arsbuinakov@gmail.com",
+        "contactType": "Обсуждение проекта",
         "availableLanguage": "ru"
+      },
+      "makesOffer": [
+        {
+          "@id": "https://bolshoistore.ru/#offer-ai"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bolshoistore.ru/horeca-ai.html#page",
+      "url": "https://bolshoistore.ru/horeca-ai.html",
+      "name": "Анализ смен, жалоб и звонков в ресторане | Bolshoi Studio",
+      "description": "Контроль смен, звонков и регламентов. Сопоставьте жалобы со сменами, разберите звонки и найдите инструкцию по вопросу.",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "dateModified": "2026-12-31",
+      "inLanguage": "ru",
+      "about": [
+        {
+          "@id": "https://bolshoistore.ru/#service-ai"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bolshoistore.ru/#service-ai",
+      "name": "Автоматизация процесса с ИИ",
+      "description": "Пилот для одного процесса, например поиска по регламентам или контроля смен.",
+      "url": "https://bolshoistore.ru/ii-avtomatizaciya-biznesa.html",
+      "areaServed": "Россия",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "offers": {
+        "@id": "https://bolshoistore.ru/#offer-ai"
       }
     },
     {
-      "@type": "WebApplication",
-      "@id": "https://bolshoistore.ru/horeca-ai.html#page",
-      "name": "HoReCa AI Suite",
-      "description": "Контроль смен, звонков и регламентов. Сопоставьте жалобы со сменами, разберите звонки и найдите инструкцию по вопросу.",
-      "url": "https://bolshoistore.ru/horeca-ai.html",
-      "provider": {
-        "@id": "https://bolshoistore.ru/#org"
+      "@type": "Offer",
+      "@id": "https://bolshoistore.ru/#offer-ai",
+      "seller": {
+        "@id": "https://bolshoistore.ru/#organization"
       },
-      "applicationCategory": "BusinessApplication",
-      "operatingSystem": "Any",
-      "browserRequirements": "JavaScript"
+      "itemOffered": {
+        "@id": "https://bolshoistore.ru/#service-ai"
+      },
+      "url": "https://bolshoistore.ru/ii-avtomatizaciya-biznesa.html",
+      "name": "Автоматизация процесса с ИИ",
+      "description": "Стоимость от 30 000 ₽. Срок 4–7 дней.",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "RUB",
+        "minPrice": 30000
+      },
+      "priceCurrency": "RUB"
     }
   ]
 }</script>
-  <script src="studio.js" defer></script>
-  <script src="horeca-ai.js" defer></script>
-<!-- Yandex.Metrika counter -->
-<script type="text/javascript">(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");ym(116275456,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true});</script>
-<noscript><div><img src="https://mc.yandex.ru/watch/116275456" style="position:absolute;left:-9999px;" alt="" /></div></noscript>
-<!-- /Yandex.Metrika counter -->
 </head>
 <body>
+<noscript><img src="https://mc.yandex.ru/watch/116275456" alt="" width="1" height="1" style="position:absolute;left:-9999px"></noscript>
 <header class="mast"><div class="wrap top">
   <a class="brand" href="./"><img src="mark.svg" width="34" height="34" alt="Знак Bolshoi Studio" aria-hidden="true">Bolshoi Studio</a>
   <nav class="menu" id="nav" aria-label="Основное меню">
@@ -66,9 +138,11 @@
   <button class="toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Меню"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6H22M2 12H22M2 18H22"/></svg></button>
 </div></header>
 <main class="wrap lab">
-  <a class="eyebrow" href="./#cases">Инженерный стенд / 03</a>
-  <h1>HoReCa AI Suite</h1>
+<a class="eyebrow" href="./#cases">Инженерный стенд / 03</a>
+  <h1>Контроль смен в ресторане</h1>
   <p class="lead">Контроль смен, звонков и регламентов. Данные демонстрационной сети за 28 декабря 2026 года.</p>
+  <a class="action lab-action" href="#demo">Открыть стенд</a>
+  <div id="demo"></div>
   <div class="ops">
     <div role="tablist" aria-label="Разделы операционного отчёта">
       <button role="tab" id="radar-tab" aria-controls="radar" aria-selected="true">Радар смен</button>
@@ -112,7 +186,7 @@
       <input id="query" type="search" maxlength="240" autocomplete="off" placeholder="Например, что делать при задержке доставки?">
       <div id="examples" role="group" aria-label="Примеры вопросов"></div>
       <div id="answer" class="ops-detail" role="status"></div>
-      <p class="ops-note">Локальная демонстрация поиска для RAG. Вопрос сопоставляется с терминами из четырёх документов. Ответ приводится дословно, без генерации текста и передачи запроса на сервер.</p>
+      <p class="ops-note">Пример поиска по регламентам. Вопрос сопоставляется с терминами из четырёх документов. Ответ приводится дословно, без генерации текста и передачи запроса на сервер.</p>
       <details id="manual">
         <summary>База регламентов сети</summary>
         <div id="documents"></div>
@@ -120,18 +194,34 @@
     </section>
     <noscript>Для фильтров, разбора звонков и поиска включите JavaScript в браузере.</noscript>
   </div>
+<section class="block pricing screen-only" id="services">
+<div class="section-head"><h2>Состав работ и цены</h2><p class="tiny">Обновлено <time datetime="2026-12-31">31.12.2026</time></p></div>
+<table class="rates"><thead><tr><th>Услуга</th><th>Стоимость и срок</th><th>Что входит</th><th>Как проверяем</th></tr></thead><tbody>
+<tr data-service="ai">
+  <th scope="row"><a href="ii-avtomatizaciya-biznesa.html">Автоматизация процесса с ИИ</a></th>
+  <td><span data-price="ai">от 30 000 ₽</span><span data-term="ai">4–7 дней</span></td>
+  <td>Пилот для одного процесса, например поиска по регламентам или контроля смен.</td><td>Доля верных ответов на согласованных примерах.</td>
+</tr>
+</tbody></table>
+
+</section><section class="block next-step">
+  <div><h2>Обсудим вашу задачу</h2><p>Пришлите ссылку на сайт или сообщество и опишите, что должен сделать клиент.</p></div>
+  <a class="action" href="https://t.me/Arsuxajayz">Написать Арсению ↗</a>
+</section>
 </main>
 <footer class="foot"><div class="wrap">
-  <div class="identity"><a class="brand" href="./"><img src="mark.svg" width="34" height="34" alt="Знак Bolshoi Studio" aria-hidden="true">Bolshoi Studio</a><span>Арсений Буйнаков · Екатеринбург</span><a class="textlink" href="https://t.me/Arsuxajayz">Телеграм @Arsuxajayz</a></div>
+  <div class="identity"><a class="brand" href="./"><img src="mark.svg" width="34" height="34" alt="Знак Bolshoi Studio" aria-hidden="true">Bolshoi Studio</a><span>Арсений Буйнаков · Екатеринбург</span><span>Пн–Сб 10:00–20:00 МСК</span><a class="textlink" href="https://t.me/Arsuxajayz">Телеграм @Arsuxajayz</a><a class="textlink" href="tel:+79961765595">+7 996 176-55-95</a><a class="textlink" href="mailto:arsbuinakov@gmail.com">arsbuinakov@gmail.com</a></div>
   <nav aria-label="Услуги"><strong>Услуги</strong>
     <a href="geo-ekaterinburg.html">SEO и GEO в Екатеринбурге</a>
     <a href="ii-avtomatizaciya-biznesa.html">Автоматизация бизнеса</a>
-    <a href="vk-mini-apps.html">VK Mini Apps</a><a href="kp.html">Предложение для агентств</a>
+    <a href="vk-mini-apps.html">Мини-приложения ВКонтакте</a>
+    <a href="sxo-audit.html">Аудит конверсии сайта</a>
+    <a href="kp.html">Предложение для агентств</a>
   </nav>
   <nav aria-label="Материалы"><strong>Материалы</strong>
     <a href="proverka-saita-dlya-ii.html">Проверка сайта для ИИ</a>
     <a href="geo-dostavki-ekaterinburg.html">Замер сайтов доставок</a>
-    <a href="./#faq">Частые вопросы</a><a href="llms.txt">llms.txt</a>
+    <a href="./#faq">Частые вопросы</a><a href="services.json">Каталог услуг в JSON</a><a href="llms.txt">Сведения для ИИ</a>
   </nav>
 </div></footer>
 </body>

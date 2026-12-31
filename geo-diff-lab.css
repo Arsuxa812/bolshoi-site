@@ -129,3 +129,10 @@
   #diff-axes { grid-template-columns: minmax(0, 1fr) }
   #diff-axes section + section { border-left: none; border-top: 1px solid var(--line) }
 }
+
+.diff-stats strong{display:inline-block;min-width:3ch;text-align:right}
+#diff-axes:empty{visibility:hidden}
+.diff-columns{min-height:490px}
+@media(max-width:900px){.diff-source pre{min-height:260px}}
+
+.diff-stats strong:empty::before{content:"\00a0"}

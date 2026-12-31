@@ -1,59 +1,233 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Методика аудита SEO + GEO 2.0 | Bolshoi Studio</title>
-  <meta name="description" content="Как рассчитываются 10 технических показателей по HTML главной страницы, правилам обхода, карте сайта и данным о компании.">
-  <link rel="canonical" href="https://bolshoistore.ru/geo-audit-saita.html">
-  <meta property="og:url" content="https://bolshoistore.ru/geo-audit-saita.html">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Методика аудита SEO + GEO 2.0">
-  <meta property="og:description" content="Как рассчитываются 10 технических показателей по HTML главной страницы, правилам обхода, карте сайта и данным о компании.">
-  <meta property="og:image" content="https://bolshoistore.ru/og-cover.png">
-  <link rel="icon" href="mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="studio.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Методика аудита SEO + GEO 2.0 | Bolshoi Studio</title>
+<meta name="description" content="Как рассчитываются 10 технических показателей по HTML главной страницы, правилам обхода, карте сайта и данным о компании.">
+<link rel="canonical" href="https://bolshoistore.ru/geo-audit-saita.html">
+<meta property="og:url" content="https://bolshoistore.ru/geo-audit-saita.html">
+<meta property="og:title" content="Методика аудита SEO + GEO 2.0 | Bolshoi Studio">
+<meta property="og:description" content="Как рассчитываются 10 технических показателей по HTML главной страницы, правилам обхода, карте сайта и данным о компании.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Bolshoi Studio">
+<meta property="og:image" content="https://bolshoistore.ru/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="alternate" type="application/json" title="Каталог услуг" href="services.json">
 
-  <script type="application/ld+json">{
+<script>
+if (['bolshoistore.ru','www.bolshoistore.ru'].includes(location.hostname)) {
+  window.ym = window.ym || function(){ (window.ym.a = window.ym.a || []).push(arguments); };
+  window.ym.l = Date.now();
+  const tag = document.createElement('script');
+  tag.async = true;
+  tag.src = 'https://mc.yandex.ru/metrika/tag.js';
+  document.head.appendChild(tag);
+  ym(116275456, 'init', {clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true});
+}
+</script>
+<link rel="stylesheet" href="studio.css">
+<script src="studio.js" defer></script>
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
-      "@id": "https://bolshoistore.ru/#org",
+      "@type": [
+        "Organization",
+        "LocalBusiness"
+      ],
+      "@id": "https://bolshoistore.ru/#organization",
       "name": "Bolshoi Studio",
       "url": "https://bolshoistore.ru/",
+      "sameAs": [
+        "https://bolshoistore.ru/",
+        "https://t.me/Arsuxajayz"
+      ],
+      "logo": "https://bolshoistore.ru/mark.svg",
+      "telephone": "+7-996-176-55-95",
+      "email": "arsbuinakov@gmail.com",
       "founder": {
         "@type": "Person",
         "name": "Арсений Буйнаков"
       },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Екатеринбург",
+        "addressCountry": "RU"
+      },
       "areaServed": "Россия",
       "contactPoint": {
         "@type": "ContactPoint",
-        "contactType": "sales",
         "url": "https://t.me/Arsuxajayz",
+        "telephone": "+7-996-176-55-95",
+        "email": "arsbuinakov@gmail.com",
+        "contactType": "Обсуждение проекта",
         "availableLanguage": "ru"
-      }
+      },
+      "makesOffer": [
+        {
+          "@id": "https://bolshoistore.ru/#offer-check"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#offer-audit"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#offer-files"
+        }
+      ]
     },
     {
       "@type": "WebPage",
       "@id": "https://bolshoistore.ru/geo-audit-saita.html#page",
-      "name": "Методика аудита SEO + GEO 2.0",
-      "description": "Как рассчитываются 10 технических показателей по HTML главной страницы, правилам обхода, карте сайта и данным о компании.",
       "url": "https://bolshoistore.ru/geo-audit-saita.html",
+      "name": "Методика аудита SEO + GEO 2.0 | Bolshoi Studio",
+      "description": "Как рассчитываются 10 технических показателей по HTML главной страницы, правилам обхода, карте сайта и данным о компании.",
       "provider": {
-        "@id": "https://bolshoistore.ru/#org"
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "dateModified": "2026-12-31",
+      "inLanguage": "ru",
+      "hasPart": {
+        "@id": "https://bolshoistore.ru/geo-audit-saita.html#faq"
+      },
+      "about": [
+        {
+          "@id": "https://bolshoistore.ru/#service-check"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#service-audit"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#service-files"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://bolshoistore.ru/geo-audit-saita.html#faq",
+      "isPartOf": {
+        "@id": "https://bolshoistore.ru/geo-audit-saita.html#page"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Почему высокая оценка не гарантирует место в поиске?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Оценка отражает доступность технических элементов на главной странице. Поисковые системы также учитывают, насколько конкретная страница отвечает на запрос и какие ещё предложения есть в регионе. Для оценки результата смотрите показы и переходы по нужным запросам, а затем проверяйте число подтверждённых обращений."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чем платный аудит отличается от бесплатного отчёта?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Бесплатный отчёт показывает технические признаки главной страницы. Во время платного аудита мы дополнительно разбираем важные для продажи страницы, проверяем найденные ошибки и указываем, где именно требуется изменение. Вы получаете план работ с примерами и приоритетами, который можно передать специалисту по сайту."
+          }
+        }
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "#answer-1",
+          "#answer-2"
+        ]
       }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bolshoistore.ru/#service-check",
+      "name": "Бесплатная проверка SEO и GEO",
+      "description": "Две оценки главной страницы, список замечаний, черновик llms.txt и отчёт в PDF.",
+      "url": "https://bolshoistore.ru/proverka-saita-dlya-ii.html#checker",
+      "areaServed": "Россия",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "offers": {
+        "@id": "https://bolshoistore.ru/#offer-check"
+      }
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://bolshoistore.ru/#offer-check",
+      "seller": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "itemOffered": {
+        "@id": "https://bolshoistore.ru/#service-check"
+      },
+      "url": "https://bolshoistore.ru/proverka-saita-dlya-ii.html#checker",
+      "name": "Бесплатная проверка SEO и GEO",
+      "description": "Стоимость 0 ₽. Срок онлайн.",
+      "priceCurrency": "RUB",
+      "price": 0
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bolshoistore.ru/#service-audit",
+      "name": "Технический аудит SEO и GEO",
+      "description": "Разбор ошибок сайта, примеры проблемных страниц и план исправлений в PDF.",
+      "url": "https://bolshoistore.ru/geo-audit-saita.html",
+      "areaServed": "Россия",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "offers": {
+        "@id": "https://bolshoistore.ru/#offer-audit"
+      }
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://bolshoistore.ru/#offer-audit",
+      "seller": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "itemOffered": {
+        "@id": "https://bolshoistore.ru/#service-audit"
+      },
+      "url": "https://bolshoistore.ru/geo-audit-saita.html",
+      "name": "Технический аудит SEO и GEO",
+      "description": "Стоимость 10 000 ₽. Срок 1–2 дня.",
+      "priceCurrency": "RUB",
+      "price": 10000
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bolshoistore.ru/#service-files",
+      "name": "Пакет файлов SEO, GEO и AEO",
+      "description": "Правила обхода, карта сайта, llms.txt, разметка услуг, ответы на вопросы и инструкция.",
+      "url": "https://bolshoistore.ru/geo-ekaterinburg.html",
+      "areaServed": "Россия",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "offers": {
+        "@id": "https://bolshoistore.ru/#offer-files"
+      }
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://bolshoistore.ru/#offer-files",
+      "seller": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "itemOffered": {
+        "@id": "https://bolshoistore.ru/#service-files"
+      },
+      "url": "https://bolshoistore.ru/geo-ekaterinburg.html",
+      "name": "Пакет файлов SEO, GEO и AEO",
+      "description": "Стоимость 15 000 ₽. Срок 2–3 дня.",
+      "priceCurrency": "RUB",
+      "price": 15000
     }
   ]
 }</script>
-  <script src="studio.js" defer></script>
-
-<!-- Yandex.Metrika counter -->
-<script type="text/javascript">(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");ym(116275456,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true});</script>
-<noscript><div><img src="https://mc.yandex.ru/watch/116275456" style="position:absolute;left:-9999px;" alt="" /></div></noscript>
-<!-- /Yandex.Metrika counter -->
 </head>
 <body>
+<noscript><img src="https://mc.yandex.ru/watch/116275456" alt="" width="1" height="1" style="position:absolute;left:-9999px"></noscript>
 <header class="mast"><div class="wrap top">
   <a class="brand" href="./"><img src="mark.svg" width="34" height="34" alt="Знак Bolshoi Studio" aria-hidden="true">Bolshoi Studio</a>
   <nav class="menu" id="nav" aria-label="Основное меню">
@@ -63,27 +237,57 @@
   <button class="toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Меню"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6H22M2 12H22M2 18H22"/></svg></button>
 </div></header>
 <main class="wrap">
-<div class="intro"><span class="eyebrow">Открытая методика</span><h1>Из чего складываются оценки SEO и GEO</h1><p class="lead">Движок читает исходный HTML главной страницы, robots.txt, sitemap.xml и llms.txt. Каждая шкала складывается из пяти оценок от 0 до 20 баллов.</p></div><div class="inline-links"><a href="proverka-saita-dlya-ii.html#checker">Проверить сайт ↗</a><a href="geo-diff-lab.html">Сравнить две версии каталога ↗</a></div><section class="block"><h2>SEO · до 100 баллов</h2><div class="spec"><span class="code-no">01</span><h3>Мета-теги и H1</h3><p>Проверяем заголовок вкладки, описание страницы и основной заголовок.</p></div>
+<div class="intro"><span class="eyebrow">Открытая методика</span><h1>Из чего складываются оценки SEO и GEO</h1><p class="lead">Движок читает исходный HTML главной страницы, robots.txt, sitemap.xml и llms.txt. Каждая шкала складывается из пяти оценок от 0 до 20 баллов.</p></div><div class="inline-links"><a class="action" href="proverka-saita-dlya-ii.html#checker">Проверить сайт ↗</a><a href="geo-diff-lab.html">Сравнить две версии каталога ↗</a></div><section class="block"><h2>SEO · до 100 баллов</h2><div class="spec"><span class="code-no">01</span><h3>Мета-теги и H1</h3><p>Проверяем заголовок вкладки, описание страницы и основной заголовок.</p></div>
 <div class="spec"><span class="code-no">02</span><h3>Индексация и canonical</h3><p>Сверяем основной адрес страницы, запреты на индексацию, правила обхода и карту сайта.</p></div>
 <div class="spec"><span class="code-no">03</span><h3>Скорость и HTTPS</h3><p>Измеряем время ответа сервера и проверяем наличие HTTPS. Загрузка изображений и отрисовка страницы в этот замер не входят.</p></div>
 <div class="spec"><span class="code-no">04</span><h3>Мобильная версия и превью</h3><p>Ищем настройки области просмотра, описания изображений и поля Open Graph. Вёрстку на телефоне проверяем отдельно.</p></div>
-<div class="spec"><span class="code-no">05</span><h3>Контент и аналитика</h3><p>Оцениваем объём текста, подзаголовки H2 и наличие аналитики в исходном коде.</p></div></section><section class="block"><h2>GEO · до 100 баллов</h2><div class="spec"><span class="code-no">01</span><h3>Доступ краулеров</h3><p>Проверяем правила robots.txt для шести агентов. Разрешение на обход ещё не означает, что робот посетил страницу.</p></div>
+<div class="spec"><span class="code-no">05</span><h3>Контент и аналитика</h3><p>Оцениваем объём текста, подзаголовки H2 и наличие аналитики в исходном коде.</p></div></section><section class="block"><h2>GEO · до 100 баллов</h2><div class="spec"><span class="code-no">01</span><h3>Доступ поисковых систем</h3><p>Проверяем правила robots.txt для шести агентов. Разрешение на обход ещё не означает, что робот посетил страницу.</p></div>
 <div class="spec"><span class="code-no">02</span><h3>Навигатор для моделей</h3><p>Ищем файл llms.txt, заголовок, описание и ссылки. Это дополнительная подсказка о структуре сайта.</p></div>
 <div class="spec"><span class="code-no">03</span><h3>Разметка данных</h3><p>Разбираем JSON-LD, проверяем типы сущностей и наличие ключевых полей.</p></div>
 <div class="spec"><span class="code-no">04</span><h3>Коммерческие факты</h3><p>Ищем цены, город, сроки, контакты и вопросы с ответами. Каждый признак даёт до 4 баллов.</p></div>
 <div class="spec"><span class="code-no">05</span><h3>Проверяемость и доверие</h3><p>Ищем указания на автора, опыт, примеры, отзывы и реквизиты. Достоверность сведений требует ручной проверки.</p></div></section><div class="inline-links"><a href="geo-dostavki-ekaterinburg.html">Технический замер доставок ↗</a><a href="https://t.me/Arsuxajayz">Обсудить проект ↗</a></div>
+<section class="block pricing screen-only" id="services">
+<div class="section-head"><h2>Состав работ и цены</h2><p class="tiny">Обновлено <time datetime="2026-12-31">31.12.2026</time></p></div>
+<table class="rates"><thead><tr><th>Услуга</th><th>Стоимость и срок</th><th>Что входит</th><th>Как проверяем</th></tr></thead><tbody>
+<tr data-service="check">
+  <th scope="row"><a href="proverka-saita-dlya-ii.html#checker">Бесплатная проверка SEO и GEO</a></th>
+  <td><span data-price="check">0 ₽</span><span data-term="check">онлайн</span></td>
+  <td>Две оценки главной страницы, список замечаний, черновик llms.txt и отчёт в PDF.</td><td>Баллы по десяти техническим критериям.</td>
+</tr>
+<tr data-service="audit">
+  <th scope="row"><a href="geo-audit-saita.html">Технический аудит SEO и GEO</a></th>
+  <td><span data-price="audit">10 000 ₽</span><span data-term="audit">1–2 дня</span></td>
+  <td>Разбор ошибок сайта, примеры проблемных страниц и план исправлений в PDF.</td><td>Перечень ошибок с адресами и приоритетами.</td>
+</tr>
+<tr data-service="files">
+  <th scope="row"><a href="geo-ekaterinburg.html">Пакет файлов SEO, GEO и AEO</a></th>
+  <td><span data-price="files">15 000 ₽</span><span data-term="files">2–3 дня</span></td>
+  <td>Правила обхода, карта сайта, llms.txt, разметка услуг, ответы на вопросы и инструкция.</td><td>Проверка файлов и совпадения разметки с текстом.</td>
+</tr>
+</tbody></table>
+
+</section>
+<section class="block" id="faq"><h2>Частые вопросы</h2>
+<div class="qa"><h3>Почему высокая оценка не гарантирует место в поиске?</h3><p class="faq-answer" id="answer-1">Оценка отражает доступность технических элементов на главной странице. Поисковые системы также учитывают, насколько конкретная страница отвечает на запрос и какие ещё предложения есть в регионе. Для оценки результата смотрите показы и переходы по нужным запросам, а затем проверяйте число подтверждённых обращений.</p></div>
+<div class="qa"><h3>Чем платный аудит отличается от бесплатного отчёта?</h3><p class="faq-answer" id="answer-2">Бесплатный отчёт показывает технические признаки главной страницы. Во время платного аудита мы дополнительно разбираем важные для продажи страницы, проверяем найденные ошибки и указываем, где именно требуется изменение. Вы получаете план работ с примерами и приоритетами, который можно передать специалисту по сайту.</p></div>
+</section><section class="block next-step">
+  <div><h2>Обсудим вашу задачу</h2><p>Пришлите ссылку на сайт или сообщество и опишите, что должен сделать клиент.</p></div>
+  <a class="action" href="https://t.me/Arsuxajayz">Написать Арсению ↗</a>
+</section>
 </main>
 <footer class="foot"><div class="wrap">
-  <div class="identity"><a class="brand" href="./"><img src="mark.svg" width="34" height="34" alt="Знак Bolshoi Studio" aria-hidden="true">Bolshoi Studio</a><span>Арсений Буйнаков · Екатеринбург</span><a class="textlink" href="https://t.me/Arsuxajayz">Телеграм @Arsuxajayz</a></div>
+  <div class="identity"><a class="brand" href="./"><img src="mark.svg" width="34" height="34" alt="Знак Bolshoi Studio" aria-hidden="true">Bolshoi Studio</a><span>Арсений Буйнаков · Екатеринбург</span><span>Пн–Сб 10:00–20:00 МСК</span><a class="textlink" href="https://t.me/Arsuxajayz">Телеграм @Arsuxajayz</a><a class="textlink" href="tel:+79961765595">+7 996 176-55-95</a><a class="textlink" href="mailto:arsbuinakov@gmail.com">arsbuinakov@gmail.com</a></div>
   <nav aria-label="Услуги"><strong>Услуги</strong>
     <a href="geo-ekaterinburg.html">SEO и GEO в Екатеринбурге</a>
     <a href="ii-avtomatizaciya-biznesa.html">Автоматизация бизнеса</a>
-    <a href="vk-mini-apps.html">VK Mini Apps</a><a href="kp.html">Предложение для агентств</a>
+    <a href="vk-mini-apps.html">Мини-приложения ВКонтакте</a>
+    <a href="sxo-audit.html">Аудит конверсии сайта</a>
+    <a href="kp.html">Предложение для агентств</a>
   </nav>
   <nav aria-label="Материалы"><strong>Материалы</strong>
     <a href="proverka-saita-dlya-ii.html">Проверка сайта для ИИ</a>
     <a href="geo-dostavki-ekaterinburg.html">Замер сайтов доставок</a>
-    <a href="./#faq">Частые вопросы</a><a href="llms.txt">llms.txt</a>
+    <a href="./#faq">Частые вопросы</a><a href="services.json">Каталог услуг в JSON</a><a href="llms.txt">Сведения для ИИ</a>
   </nav>
 </div></footer>
 </body>

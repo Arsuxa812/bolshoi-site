@@ -93,3 +93,9 @@
   .ops #examples {gap:4px}
   .ops #examples button {min-height:40px; padding:6px 8px; font-size:13px}
 }
+
+/* Reserve the initial report before the local data is drawn. */
+#branch{width:148px}
+#radar-totals{min-height:98px}
+#shifts:empty{min-height:372px}
+@media(max-width:650px){#radar-totals{min-height:82px}#shifts:empty{min-height:344px}}

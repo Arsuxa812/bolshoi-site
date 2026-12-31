@@ -1,97 +1,933 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Аудит сайта для поиска и нейросетей · SEO + GEO 2.0 | Bolshoi Studio</title>
-  <meta name="description" content="Бесплатная проверка главной страницы по 10 критериям. Две оценки, список технических проблем, черновик llms.txt и отчёт в PDF.">
-  <link rel="canonical" href="https://bolshoistore.ru/">
-  <meta property="og:url" content="https://bolshoistore.ru/">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Аудит сайта для поиска и нейросетей · SEO + GEO 2.0">
-  <meta property="og:description" content="Бесплатная проверка главной страницы по 10 критериям. Две оценки, список технических проблем, черновик llms.txt и отчёт в PDF.">
-  <meta property="og:image" content="https://bolshoistore.ru/og-cover.png">
-  <link rel="icon" href="mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="studio.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Продвижение сайта в поиске и нейросетях | Bolshoi Studio</title>
+<meta name="description" content="Проверьте сайт для Яндекса, Google, Алисы и ChatGPT. Получите бесплатный отчёт SEO и GEO. Работаем в Екатеринбурге и по всей России.">
+<link rel="canonical" href="https://bolshoistore.ru/">
+<meta property="og:url" content="https://bolshoistore.ru/">
+<meta property="og:title" content="Продвижение сайта в поиске и нейросетях | Bolshoi Studio">
+<meta property="og:description" content="Проверьте сайт для Яндекса, Google, Алисы и ChatGPT. Получите бесплатный отчёт SEO и GEO. Работаем в Екатеринбурге и по всей России.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Bolshoi Studio">
+<meta property="og:image" content="https://bolshoistore.ru/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="alternate" type="application/json" title="Каталог услуг" href="services.json">
 
-  <script type="application/ld+json">{
+<script>
+if (['bolshoistore.ru','www.bolshoistore.ru'].includes(location.hostname)) {
+  window.ym = window.ym || function(){ (window.ym.a = window.ym.a || []).push(arguments); };
+  window.ym.l = Date.now();
+  const tag = document.createElement('script');
+  tag.async = true;
+  tag.src = 'https://mc.yandex.ru/metrika/tag.js';
+  document.head.appendChild(tag);
+  ym(116275456, 'init', {clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:false});
+}
+</script>
+<link rel="stylesheet" href="studio.css">
+<script src="studio.js" defer></script>
+<script src="audit.js" defer></script>
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
-      "@id": "https://bolshoistore.ru/#org",
+      "@type": [
+        "Organization",
+        "LocalBusiness"
+      ],
+      "@id": "https://bolshoistore.ru/#organization",
       "name": "Bolshoi Studio",
       "url": "https://bolshoistore.ru/",
+      "sameAs": [
+        "https://bolshoistore.ru/",
+        "https://t.me/Arsuxajayz"
+      ],
+      "logo": "https://bolshoistore.ru/mark.svg",
+      "telephone": "+7-996-176-55-95",
+      "email": "arsbuinakov@gmail.com",
       "founder": {
         "@type": "Person",
         "name": "Арсений Буйнаков"
       },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Екатеринбург",
+        "addressCountry": "RU"
+      },
       "areaServed": "Россия",
       "contactPoint": {
         "@type": "ContactPoint",
-        "contactType": "sales",
         "url": "https://t.me/Arsuxajayz",
+        "telephone": "+7-996-176-55-95",
+        "email": "arsbuinakov@gmail.com",
+        "contactType": "Обсуждение проекта",
         "availableLanguage": "ru"
-      }
+      },
+      "makesOffer": [
+        {
+          "@id": "https://bolshoistore.ru/#offer-check"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#offer-audit"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#offer-files"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#offer-turnkey"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#offer-sxo"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#offer-mini"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#offer-revival"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#offer-ai"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#offer-website"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#offer-calculator"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#offer-messages"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#offer-research"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#offer-avito"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#offer-smm"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#offer-maps"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#offer-security"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#offer-reports"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#offer-monitor"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#offer-video"
+        }
+      ]
     },
     {
       "@type": "WebPage",
       "@id": "https://bolshoistore.ru/#page",
-      "name": "Аудит сайта для поиска и нейросетей · SEO + GEO 2.0",
-      "description": "Бесплатная проверка главной страницы по 10 критериям. Две оценки, список технических проблем, черновик llms.txt и отчёт в PDF.",
       "url": "https://bolshoistore.ru/",
+      "name": "Продвижение сайта в поиске и нейросетях | Bolshoi Studio",
+      "description": "Проверьте сайт для Яндекса, Google, Алисы и ChatGPT. Получите бесплатный отчёт SEO и GEO. Работаем в Екатеринбурге и по всей России.",
       "provider": {
-        "@id": "https://bolshoistore.ru/#org"
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "dateModified": "2026-12-31",
+      "inLanguage": "ru",
+      "hasPart": {
+        "@id": "https://bolshoistore.ru/#faq"
+      },
+      "about": [
+        {
+          "@id": "https://bolshoistore.ru/#service-check"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#service-audit"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#service-files"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#service-turnkey"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#service-sxo"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#service-mini"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#service-revival"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#service-ai"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#service-website"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#service-calculator"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#service-messages"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#service-research"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#service-avito"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#service-smm"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#service-maps"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#service-security"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#service-reports"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#service-monitor"
+        },
+        {
+          "@id": "https://bolshoistore.ru/#service-video"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://bolshoistore.ru/#howto",
+      "name": "Как проходит аудит и внедрение SEO, GEO и SXO",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Экспресс-проверка",
+          "text": "Укажите домен сайта и получите технический отчёт по 6 слоям."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Согласование плана",
+          "text": "Фиксируем список правок, срок и стоимость до старта работ."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Внедрение",
+          "text": "Готовим файлы, разметку, правки страниц и цели Яндекс.Метрики."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Повторный замер",
+          "text": "Проверяем индексацию, коды ответов и рост обращений в Метрике."
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://bolshoistore.ru/#product-turnkey",
+      "name": "Пакет внедрения SEO, GEO и SXO под ключ",
+      "description": "Полное техническое внедрение поиска, AI-видимости и конверсии на сайт клиента за 3–5 дней.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Bolshoi Studio"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://bolshoistore.ru/sxo-audit.html",
+        "priceCurrency": "RUB",
+        "price": "30000",
+        "availability": "https://schema.org/InStock",
+        "hasMerchantReturnPolicy": {
+          "@type": "MerchantReturnPolicy",
+          "applicableCountry": "RU",
+          "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+          "merchantReturnDays": 14,
+          "returnMethod": "https://schema.org/ReturnByMail",
+          "refundType": "https://schema.org/FullRefund"
+        }
       }
     },
     {
       "@type": "FAQPage",
       "@id": "https://bolshoistore.ru/#faq",
+      "isPartOf": {
+        "@id": "https://bolshoistore.ru/#page"
+      },
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Что означают высокие баллы SEO и GEO?",
+          "name": "Что покажет бесплатная проверка сайта?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Они показывают, какие технические требования выполняет главная страница. Частоту упоминаний компании в ответах ИИ нужно измерять отдельно по конкретным запросам."
+            "text": "Вы получите две оценки главной страницы и список технических замечаний. Первая оценка показывает, могут ли поисковые системы найти и разобрать страницу. Вторая помогает понять, какие сведения о компании доступны нейросетям. В отчёте можно посмотреть каждый критерий и выбрать, что исправить в первую очередь."
           }
         },
         {
           "@type": "Question",
-          "name": "Что понадобится для проверки?",
+          "name": "Как проверить, упоминают ли компанию Алиса и ChatGPT?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Публичный домен и город, в котором работает компания. Доступ к системе управления сайтом не требуется."
+            "text": "Составьте список вопросов покупателей и задайте их каждому сервису с указанием города. Запишите дату, текст запроса, упомянутые компании и ссылки на источники. Повторите проверку после обновления сайта на тех же вопросах. Упоминания бренда, ссылки на сайт и обращения из нейросетей считайте отдельно."
           }
         },
         {
           "@type": "Question",
-          "name": "Как устроена работа с агентствами?",
+          "name": "Что выбрать, если посетители приходят, но не оставляют заявки?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Агентство ведёт проект и общается с заказчиком. Мы согласуем объём работ, подготовим изменения и передадим отчёт для проверки."
+            "text": "Начните с аудита пути покупателя. Пришлите ссылку на страницу и пример запроса или объявления, по которому к вам приходят. Мы пройдём путь с телефона, проверим условия заказа и отправку формы, затем сопоставим действия посетителей с тем, какие обращения действительно получил менеджер."
           }
         },
         {
           "@type": "Question",
-          "name": "Как оформляется заказ?",
+          "name": "Как оформить заказ в студии?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Автор проекта Арсений Буйнаков работает с 2025 года. До начала работ согласуем смету и сроки. Предоплата составляет 50%, остаток оплачивается после сдачи. После оплаты выдаём чек самозанятого."
+            "text": "Напишите Арсению Буйнакову в Телеграм, приложите ссылку на сайт или сообщество и опишите, как сейчас принимаете заказы. До начала работы согласуем состав проекта, срок, стоимость и способ проверки результата. Предоплата составляет 50%, остаток оплачивается после сдачи. После оплаты вы получите чек самозанятого."
           }
         }
-      ]
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "#answer-1",
+          "#answer-2",
+          "#answer-3",
+          "#answer-4"
+        ]
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bolshoistore.ru/#service-check",
+      "name": "Бесплатная проверка SEO и GEO",
+      "description": "Две оценки главной страницы, список замечаний, черновик llms.txt и отчёт в PDF.",
+      "url": "https://bolshoistore.ru/proverka-saita-dlya-ii.html#checker",
+      "areaServed": "Россия",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "offers": {
+        "@id": "https://bolshoistore.ru/#offer-check"
+      }
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://bolshoistore.ru/#offer-check",
+      "seller": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "itemOffered": {
+        "@id": "https://bolshoistore.ru/#service-check"
+      },
+      "url": "https://bolshoistore.ru/proverka-saita-dlya-ii.html#checker",
+      "name": "Бесплатная проверка SEO и GEO",
+      "description": "Стоимость 0 ₽. Срок онлайн.",
+      "priceCurrency": "RUB",
+      "price": 0
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bolshoistore.ru/#service-audit",
+      "name": "Технический аудит SEO и GEO",
+      "description": "Разбор ошибок сайта, примеры проблемных страниц и план исправлений в PDF.",
+      "url": "https://bolshoistore.ru/geo-audit-saita.html",
+      "areaServed": "Россия",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "offers": {
+        "@id": "https://bolshoistore.ru/#offer-audit"
+      }
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://bolshoistore.ru/#offer-audit",
+      "seller": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "itemOffered": {
+        "@id": "https://bolshoistore.ru/#service-audit"
+      },
+      "url": "https://bolshoistore.ru/geo-audit-saita.html",
+      "name": "Технический аудит SEO и GEO",
+      "description": "Стоимость 10 000 ₽. Срок 1–2 дня.",
+      "priceCurrency": "RUB",
+      "price": 10000
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bolshoistore.ru/#service-files",
+      "name": "Пакет файлов SEO, GEO и AEO",
+      "description": "Правила обхода, карта сайта, llms.txt, разметка услуг, ответы на вопросы и инструкция.",
+      "url": "https://bolshoistore.ru/geo-ekaterinburg.html",
+      "areaServed": "Россия",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "offers": {
+        "@id": "https://bolshoistore.ru/#offer-files"
+      }
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://bolshoistore.ru/#offer-files",
+      "seller": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "itemOffered": {
+        "@id": "https://bolshoistore.ru/#service-files"
+      },
+      "url": "https://bolshoistore.ru/geo-ekaterinburg.html",
+      "name": "Пакет файлов SEO, GEO и AEO",
+      "description": "Стоимость 15 000 ₽. Срок 2–3 дня.",
+      "priceCurrency": "RUB",
+      "price": 15000
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bolshoistore.ru/#service-turnkey",
+      "name": "SEO, GEO и SXO под ключ",
+      "description": "Внедрение на сайт, правки форм, настройка целей и отправка страниц на переобход.",
+      "url": "https://bolshoistore.ru/sxo-audit.html",
+      "areaServed": "Россия",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "offers": {
+        "@id": "https://bolshoistore.ru/#offer-turnkey"
+      }
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://bolshoistore.ru/#offer-turnkey",
+      "seller": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "itemOffered": {
+        "@id": "https://bolshoistore.ru/#service-turnkey"
+      },
+      "url": "https://bolshoistore.ru/sxo-audit.html",
+      "name": "SEO, GEO и SXO под ключ",
+      "description": "Стоимость 30 000 ₽. Срок 3–5 дней.",
+      "priceCurrency": "RUB",
+      "price": 30000
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bolshoistore.ru/#service-sxo",
+      "name": "SXO-аудит сайта",
+      "description": "Проверка пути от объявления или поиска до заявки. Приоритеты правок для вашей команды.",
+      "url": "https://bolshoistore.ru/sxo-audit.html",
+      "areaServed": "Россия",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "offers": {
+        "@id": "https://bolshoistore.ru/#offer-sxo"
+      }
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://bolshoistore.ru/#offer-sxo",
+      "seller": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "itemOffered": {
+        "@id": "https://bolshoistore.ru/#service-sxo"
+      },
+      "url": "https://bolshoistore.ru/sxo-audit.html",
+      "name": "SXO-аудит сайта",
+      "description": "Стоимость по согласованию. Срок по согласованию."
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bolshoistore.ru/#service-mini",
+      "name": "Мини-приложения ВКонтакте и в Телеграме",
+      "description": "Каталог, калькулятор и передача заявки менеджеру. Размещение и поддержку согласуем отдельно.",
+      "url": "https://bolshoistore.ru/vk-mini-apps.html",
+      "areaServed": "Россия",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "offers": {
+        "@id": "https://bolshoistore.ru/#offer-mini"
+      }
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://bolshoistore.ru/#offer-mini",
+      "seller": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "itemOffered": {
+        "@id": "https://bolshoistore.ru/#service-mini"
+      },
+      "url": "https://bolshoistore.ru/vk-mini-apps.html",
+      "name": "Мини-приложения ВКонтакте и в Телеграме",
+      "description": "Стоимость от 15 000 ₽. Срок 2–5 дней.",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "RUB",
+        "minPrice": 15000
+      },
+      "priceCurrency": "RUB"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bolshoistore.ru/#service-revival",
+      "name": "Реактивация клиентской базы",
+      "description": "Разделение клиентов по истории покупок, приоритеты и сценарии повторного обращения.",
+      "url": "https://bolshoistore.ru/revival.html",
+      "areaServed": "Россия",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "offers": {
+        "@id": "https://bolshoistore.ru/#offer-revival"
+      }
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://bolshoistore.ru/#offer-revival",
+      "seller": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "itemOffered": {
+        "@id": "https://bolshoistore.ru/#service-revival"
+      },
+      "url": "https://bolshoistore.ru/revival.html",
+      "name": "Реактивация клиентской базы",
+      "description": "Стоимость от 30 000 ₽. Срок 3–5 дней.",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "RUB",
+        "minPrice": 30000
+      },
+      "priceCurrency": "RUB"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bolshoistore.ru/#service-ai",
+      "name": "Автоматизация процесса с ИИ",
+      "description": "Пилот для одного процесса, например поиска по регламентам или контроля смен.",
+      "url": "https://bolshoistore.ru/ii-avtomatizaciya-biznesa.html",
+      "areaServed": "Россия",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "offers": {
+        "@id": "https://bolshoistore.ru/#offer-ai"
+      }
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://bolshoistore.ru/#offer-ai",
+      "seller": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "itemOffered": {
+        "@id": "https://bolshoistore.ru/#service-ai"
+      },
+      "url": "https://bolshoistore.ru/ii-avtomatizaciya-biznesa.html",
+      "name": "Автоматизация процесса с ИИ",
+      "description": "Стоимость от 30 000 ₽. Срок 4–7 дней.",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "RUB",
+        "minPrice": 30000
+      },
+      "priceCurrency": "RUB"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bolshoistore.ru/#service-website",
+      "name": "Сайт под ключ",
+      "description": "Посадочная страница для поиска и Директа с формой обращения.",
+      "url": "https://bolshoistore.ru/#custom",
+      "areaServed": "Россия",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "offers": {
+        "@id": "https://bolshoistore.ru/#offer-website"
+      }
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://bolshoistore.ru/#offer-website",
+      "seller": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "itemOffered": {
+        "@id": "https://bolshoistore.ru/#service-website"
+      },
+      "url": "https://bolshoistore.ru/#custom",
+      "name": "Сайт под ключ",
+      "description": "Стоимость 25 000–60 000 ₽. Срок 2–4 дня.",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "RUB",
+        "minPrice": 25000,
+        "maxPrice": 60000
+      },
+      "priceCurrency": "RUB"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bolshoistore.ru/#service-calculator",
+      "name": "Калькулятор для бизнеса",
+      "description": "Расчёт стоимости партии, расхода материалов или работ по вашим формулам.",
+      "url": "https://bolshoistore.ru/#custom",
+      "areaServed": "Россия",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "offers": {
+        "@id": "https://bolshoistore.ru/#offer-calculator"
+      }
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://bolshoistore.ru/#offer-calculator",
+      "seller": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "itemOffered": {
+        "@id": "https://bolshoistore.ru/#service-calculator"
+      },
+      "url": "https://bolshoistore.ru/#custom",
+      "name": "Калькулятор для бизнеса",
+      "description": "Стоимость 15 000–35 000 ₽. Срок по согласованию.",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "RUB",
+        "minPrice": 15000,
+        "maxPrice": 35000
+      },
+      "priceCurrency": "RUB"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bolshoistore.ru/#service-messages",
+      "name": "Заявки из Телеграма и Макса",
+      "description": "Витрина услуг, выбор времени и запись через два мессенджера.",
+      "url": "https://bolshoistore.ru/#custom",
+      "areaServed": "Россия",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "offers": {
+        "@id": "https://bolshoistore.ru/#offer-messages"
+      }
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://bolshoistore.ru/#offer-messages",
+      "seller": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "itemOffered": {
+        "@id": "https://bolshoistore.ru/#service-messages"
+      },
+      "url": "https://bolshoistore.ru/#custom",
+      "name": "Заявки из Телеграма и Макса",
+      "description": "Стоимость 12 000–25 000 ₽. Срок по согласованию.",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "RUB",
+        "minPrice": 12000,
+        "maxPrice": 25000
+      },
+      "priceCurrency": "RUB"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bolshoistore.ru/#service-research",
+      "name": "Поиск компаний для отдела продаж",
+      "description": "Подбор компаний по региону и отрасли с анализом открытых сайтов.",
+      "url": "https://bolshoistore.ru/#custom",
+      "areaServed": "Россия",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "offers": {
+        "@id": "https://bolshoistore.ru/#offer-research"
+      }
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://bolshoistore.ru/#offer-research",
+      "seller": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "itemOffered": {
+        "@id": "https://bolshoistore.ru/#service-research"
+      },
+      "url": "https://bolshoistore.ru/#custom",
+      "name": "Поиск компаний для отдела продаж",
+      "description": "Стоимость 10 000–25 000 ₽. Срок по согласованию.",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "RUB",
+        "minPrice": 10000,
+        "maxPrice": 25000
+      },
+      "priceCurrency": "RUB"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bolshoistore.ru/#service-avito",
+      "name": "Оформление объявлений на Авито",
+      "description": "Заголовки, описания, обложки и структура предложений.",
+      "url": "https://bolshoistore.ru/#custom",
+      "areaServed": "Россия",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "offers": {
+        "@id": "https://bolshoistore.ru/#offer-avito"
+      }
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://bolshoistore.ru/#offer-avito",
+      "seller": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "itemOffered": {
+        "@id": "https://bolshoistore.ru/#service-avito"
+      },
+      "url": "https://bolshoistore.ru/#custom",
+      "name": "Оформление объявлений на Авито",
+      "description": "Стоимость 10 000–20 000 ₽. Срок по согласованию.",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "RUB",
+        "minPrice": 10000,
+        "maxPrice": 20000
+      },
+      "priceCurrency": "RUB"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bolshoistore.ru/#service-smm",
+      "name": "Упаковка и ведение ВК, Авито и Телеграма",
+      "description": "Оформление сообщества, контент-план, посты, клипы и перелив заявок в калькулятор.",
+      "url": "https://bolshoistore.ru/#custom",
+      "areaServed": "Россия",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "offers": {
+        "@id": "https://bolshoistore.ru/#offer-smm"
+      }
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://bolshoistore.ru/#offer-smm",
+      "seller": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "itemOffered": {
+        "@id": "https://bolshoistore.ru/#service-smm"
+      },
+      "url": "https://bolshoistore.ru/#custom",
+      "name": "Упаковка и ведение ВК, Авито и Телеграма",
+      "description": "Стоимость 15 000–30 000 ₽ в месяц. Срок по согласованию.",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "RUB",
+        "minPrice": 15000,
+        "maxPrice": 30000
+      },
+      "priceCurrency": "RUB"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bolshoistore.ru/#service-maps",
+      "name": "Яндекс Карты и 2ГИС",
+      "description": "Рубрики, цены, фотографии и ссылки с метками переходов.",
+      "url": "https://bolshoistore.ru/#custom",
+      "areaServed": "Россия",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "offers": {
+        "@id": "https://bolshoistore.ru/#offer-maps"
+      }
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://bolshoistore.ru/#offer-maps",
+      "seller": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "itemOffered": {
+        "@id": "https://bolshoistore.ru/#service-maps"
+      },
+      "url": "https://bolshoistore.ru/#custom",
+      "name": "Яндекс Карты и 2ГИС",
+      "description": "Стоимость 10 000–15 000 ₽. Срок по согласованию.",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "RUB",
+        "minPrice": 10000,
+        "maxPrice": 15000
+      },
+      "priceCurrency": "RUB"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bolshoistore.ru/#service-security",
+      "name": "Аудит защиты сайта",
+      "description": "Проверка настроек доступа, обработки данных и конфигурации сервера.",
+      "url": "https://bolshoistore.ru/#custom",
+      "areaServed": "Россия",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "offers": {
+        "@id": "https://bolshoistore.ru/#offer-security"
+      }
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://bolshoistore.ru/#offer-security",
+      "seller": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "itemOffered": {
+        "@id": "https://bolshoistore.ru/#service-security"
+      },
+      "url": "https://bolshoistore.ru/#custom",
+      "name": "Аудит защиты сайта",
+      "description": "Стоимость 10 000–20 000 ₽. Срок по согласованию.",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "RUB",
+        "minPrice": 10000,
+        "maxPrice": 20000
+      },
+      "priceCurrency": "RUB"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bolshoistore.ru/#service-reports",
+      "name": "Автоматизация таблиц и отчётов",
+      "description": "Сбор обращений, сводки продаж и отчёты для руководителя.",
+      "url": "https://bolshoistore.ru/#custom",
+      "areaServed": "Россия",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "offers": {
+        "@id": "https://bolshoistore.ru/#offer-reports"
+      }
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://bolshoistore.ru/#offer-reports",
+      "seller": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "itemOffered": {
+        "@id": "https://bolshoistore.ru/#service-reports"
+      },
+      "url": "https://bolshoistore.ru/#custom",
+      "name": "Автоматизация таблиц и отчётов",
+      "description": "Стоимость 10 000–25 000 ₽. Срок по согласованию.",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "RUB",
+        "minPrice": 10000,
+        "maxPrice": 25000
+      },
+      "priceCurrency": "RUB"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bolshoistore.ru/#service-monitor",
+      "name": "Мониторинг поиска и упоминаний в ИИ",
+      "description": "Два отчёта в месяц по поиску, переходам и упоминаниям компании.",
+      "url": "https://bolshoistore.ru/#custom",
+      "areaServed": "Россия",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "offers": {
+        "@id": "https://bolshoistore.ru/#offer-monitor"
+      }
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://bolshoistore.ru/#offer-monitor",
+      "seller": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "itemOffered": {
+        "@id": "https://bolshoistore.ru/#service-monitor"
+      },
+      "url": "https://bolshoistore.ru/#custom",
+      "name": "Мониторинг поиска и упоминаний в ИИ",
+      "description": "Стоимость 10 000–20 000 ₽ в месяц. Срок по согласованию.",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "RUB",
+        "minPrice": 10000,
+        "maxPrice": 20000
+      },
+      "priceCurrency": "RUB"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bolshoistore.ru/#service-video",
+      "name": "Короткие анимационные ролики",
+      "description": "Серия роликов с озвучкой для продвижения продукта или канала.",
+      "url": "https://bolshoistore.ru/#custom",
+      "areaServed": "Россия",
+      "provider": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "offers": {
+        "@id": "https://bolshoistore.ru/#offer-video"
+      }
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://bolshoistore.ru/#offer-video",
+      "seller": {
+        "@id": "https://bolshoistore.ru/#organization"
+      },
+      "itemOffered": {
+        "@id": "https://bolshoistore.ru/#service-video"
+      },
+      "url": "https://bolshoistore.ru/#custom",
+      "name": "Короткие анимационные ролики",
+      "description": "Стоимость 8 000–20 000 ₽ за пакет. Срок по согласованию.",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "RUB",
+        "minPrice": 8000,
+        "maxPrice": 20000
+      },
+      "priceCurrency": "RUB"
     }
   ]
 }</script>
-  <script src="studio.js" defer></script>
-  <script src="audit.js" defer></script>
-<!-- Yandex.Metrika counter -->
-<script type="text/javascript">(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");ym(116275456,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true});</script>
-<noscript><div><img src="https://mc.yandex.ru/watch/116275456" style="position:absolute;left:-9999px;" alt="" /></div></noscript>
-<!-- /Yandex.Metrika counter -->
 </head>
 <body>
+<noscript><img src="https://mc.yandex.ru/watch/116275456" alt="" width="1" height="1" style="position:absolute;left:-9999px"></noscript>
 <header class="mast"><div class="wrap top">
   <a class="brand" href="./"><img src="mark.svg" width="34" height="34" alt="Знак Bolshoi Studio" aria-hidden="true">Bolshoi Studio</a>
   <nav class="menu" id="nav" aria-label="Основное меню">
@@ -102,11 +938,11 @@
 </div></header>
 <main class="wrap">
 <div class="hero">
-  <div><span class="eyebrow">SEO + GEO 2.0</span>
-    <h1>Как ваш сайт видят<br>поиск и нейросети</h1>
-    <p class="lead">Проверим главную страницу по 10 критериям. В PDF вы увидите оценки SEO и GEO, технические ошибки и рекомендации.</p>
+  <div><span class="eyebrow">Екатеринбург · Работаем по России</span>
+    <h1>Как ваш сайт видят поиск и нейросети</h1>
+    <p class="lead">Бесплатно проверим главную страницу по 10 критериям. Покажем ошибки, которые мешают поиску находить сайт, а нейросетям читать цены и условия.</p>
   </div>
-  <img src="layers.svg" alt="Слои проверки сайта от правил обхода до разметки и HTML" width="510" style="height:auto" height="324">
+  <img src="layers.svg" alt="Исходный код страницы, разметка и правила обхода" width="510" height="324" fetchpriority="high">
 </div>
 <section class="audit" id="checker" aria-labelledby="audit-title">
   <div class="section-head"><h2 id="audit-title">Проверка сайта</h2><a class="textlink" href="geo-audit-saita.html">Методика оценки ↗</a></div>
@@ -124,30 +960,187 @@
     <p class="report-label" id="source"></p>
     <div class="scales" id="scales"></div>
     <details><summary>Предпросмотр llms.txt</summary><pre id="preview"></pre></details>
-    <div class="section-head"><a class="action" id="pdf" download="audit.pdf">Скачать PDF ↓</a><span class="tiny">Отчёт доступен сутки с момента проверки.</span></div>
+    <div class="section-head"><a class="action" id="pdf">Скачать PDF ↓</a><a class="textlink" data-cta href="https://t.me/Arsuxajayz">Обсудить исправления</a><span class="tiny">Отчёт доступен сутки с момента проверки.</span></div>
   </div>
 </section>
+<section class="block" id="directions">
+  <span class="eyebrow">Шесть направлений продвижения</span>
+  <h2>От запроса до обращения</h2>
+  <div class="routes">
+    <a href="geo-ekaterinburg.html"><b>SEO</b><h3>Поиск в Яндексе и Google</h3><p>Проверяем, какие страницы доступны поиску, и связываем запросы покупателей с конкретными услугами.</p></a>
+    <a href="geo-dostavki-ekaterinburg.html"><b>GEO</b><h3>Ссылки из ответов ИИ</h3><p>Публикуем условия и примеры работ. Проверяем, какие источники цитируют Алиса, ChatGPT и Perplexity.</p></a>
+    <a href="#faq"><b>AEO</b><h3>Быстрые ответы</h3><p>Отвечаем на вопросы о цене, сроках и заказе так, чтобы ответ можно было прочитать вслух без контекста.</p></a>
+    <a href="geo-diff-lab.html"><b>AIO</b><h3>Сведения о компании</h3><p>Сверяем цены, регион и контакты в тексте и разметке. На стенде можно увидеть, как правка меняет данные страницы.</p></a>
+    <a href="sxo-audit.html"><b>SXO</b><h3>Заявки из поиска и Директа</h3><p>Находим, где посетители прерывают заказ. Сравниваем заявки до и после правок по каждому источнику.</p></a>
+    <a href="services.json"><b>ACO</b><h3>Каталог для ИИ-агентов</h3><p>Собираем услуги, цены, сроки и способы заказа в одном файле. Откройте каталог студии в формате JSON.</p></a>
+  </div>
+</section>
+<section class="feature block" id="taki">
+  <div><span class="eyebrow">Кейс · TaKi_CRAFT</span>
+  <h2>Примерка вышивки прямо во ВКонтакте</h2>
+  <p>Покупатель выбирает вышивку или ковёр, загружает эскиз и видит, как рисунок будет смотреться на изделии. Мастер отслеживает заявки в журнале. Конструктор работает на отдельном виртуальном сервере в России.</p>
+  <div class="inline-links"><a class="action" data-case href="vk-mini-apps.html#taki">Как устроен конструктор</a><a data-case href="https://vk.ru/app55008539">Открыть в ВК ↗</a></div></div>
+
+    <svg class="service-drawing" viewBox="0 0 460 338" fill="none" stroke="#dc2626"
+         stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <defs>
+        <pattern id="paper" width="14" height="14" patternUnits="userSpaceOnUse">
+          <circle cx="7" cy="7" r=".9" fill="#fed7aa" stroke="none"/>
+        </pattern>
+      </defs>
+      <rect width="460" height="338" fill="url(#paper)" stroke="none"/>
+      <path stroke="#c28b7a" d="M16 21h10m-5-5v10M436 21h10m-5-5v10M16 315h10m-5-5v10M436 315h10m-5-5v10"/>
+
+    <path d="M178 56l-59 21-45 72 56 29 18-33v124h164V145l18 33 56-29-45-72-59-21q-52 60-104 0Z" fill="#ffedd5" stroke="none" transform="translate(6 7)"/>
+    <path d="M178 56l-59 21-45 72 56 29 18-33v124h164V145l18 33 56-29-45-72-59-21q-52 60-104 0Z" fill="white" stroke-width="1.8"/>
+    <path d="M163 62q67 90 134 0l-15-6q-52 60-104 0Z" fill="#fee2e2"/>
+    <path d="M119 77l29 68m193-68-29 68M148 259h164M79 141l56 29m190 0 56-29" stroke-dasharray="3 3"/>
+    <path d="M148 287v14m0-7h164m0-7v14M154 291l-6 3 6 3m152-6 6 3-6 3" stroke="#f97316"/>
+    <path d="M180 119h100v100H180Z" stroke-dasharray="3 4"/>
+    <g transform="translate(230 169)">
+      <path fill="#dc2626" d="M0-38 10-19 27-27 19-10 38 0 19 10 27 27 10 19 0 38-10 19-27 27-19 10-38 0-19-10-27-27-10-19Z"/>
+      <path d="M0-29 7-14 18-18 14-7 29 0 14 7 18 18 7 14 0 29-7 14-18 18-14 7-29 0-14-7-18-18-7-14Z" stroke="white" stroke-dasharray="2 3"/>
+      <path d="M0-12 12 0 0 12-12 0Z" fill="#ffedd5"/>
+      <circle r="4" fill="#f97316"/>
+    </g>
+    <path d="M180 119 133 38H42M280 219l32 17h110"/>
+    <g fill="#dc2626"><circle cx="180" cy="119" r="3.5"/><circle cx="280" cy="219" r="3.5"/></g>
+    <g font-family="Consolas,monospace" font-size="15" fill="#991b1b" stroke="none">
+      <text x="42" y="31">Эскиз</text><text x="342" y="229">Примерка</text><text x="203" y="317">Размер</text>
+    </g>
+
+    </svg>
+
+</section>
+<section class="block pricing screen-only" id="services">
+<div class="section-head"><h2>Состав работ и цены</h2><p class="tiny">Обновлено <time datetime="2026-12-31">31.12.2026</time></p></div>
+<table class="rates"><thead><tr><th>Услуга</th><th>Стоимость и срок</th><th>Что входит</th><th>Как проверяем</th></tr></thead><tbody>
+<tr data-service="check">
+  <th scope="row"><a href="proverka-saita-dlya-ii.html#checker">Бесплатная проверка SEO и GEO</a></th>
+  <td><span data-price="check">0 ₽</span><span data-term="check">онлайн</span></td>
+  <td>Две оценки главной страницы, список замечаний, черновик llms.txt и отчёт в PDF.</td><td>Баллы по десяти техническим критериям.</td>
+</tr>
+<tr data-service="audit">
+  <th scope="row"><a href="geo-audit-saita.html">Технический аудит SEO и GEO</a></th>
+  <td><span data-price="audit">10 000 ₽</span><span data-term="audit">1–2 дня</span></td>
+  <td>Разбор ошибок сайта, примеры проблемных страниц и план исправлений в PDF.</td><td>Перечень ошибок с адресами и приоритетами.</td>
+</tr>
+<tr data-service="files">
+  <th scope="row"><a href="geo-ekaterinburg.html">Пакет файлов SEO, GEO и AEO</a></th>
+  <td><span data-price="files">15 000 ₽</span><span data-term="files">2–3 дня</span></td>
+  <td>Правила обхода, карта сайта, llms.txt, разметка услуг, ответы на вопросы и инструкция.</td><td>Проверка файлов и совпадения разметки с текстом.</td>
+</tr>
+<tr data-service="turnkey">
+  <th scope="row"><a href="sxo-audit.html">SEO, GEO и SXO под ключ</a></th>
+  <td><span data-price="turnkey">30 000 ₽</span><span data-term="turnkey">3–5 дней</span></td>
+  <td>Внедрение на сайт, правки форм, настройка целей и отправка страниц на переобход.</td><td>Повторный аудит, индексация и обращения по источникам.</td>
+</tr>
+<tr data-service="sxo">
+  <th scope="row"><a href="sxo-audit.html">SXO-аудит сайта</a></th>
+  <td><span data-price="sxo" data-term="sxo">по согласованию</span></td>
+  <td>Проверка пути от объявления или поиска до заявки. Приоритеты правок для вашей команды.</td><td>Доля обращений и стоимость заявки по каналам.</td>
+</tr>
+<tr data-service="mini">
+  <th scope="row"><a href="vk-mini-apps.html">Мини-приложения ВКонтакте и в Телеграме</a></th>
+  <td><span data-price="mini">от 15 000 ₽</span><span data-term="mini">2–5 дней</span></td>
+  <td>Каталог, калькулятор и передача заявки менеджеру. Размещение и поддержку согласуем отдельно.</td><td>Совпадение суммы с прайсом и получение контрольного заказа.</td>
+</tr>
+<tr data-service="revival">
+  <th scope="row"><a href="revival.html">Реактивация клиентской базы</a></th>
+  <td><span data-price="revival">от 30 000 ₽</span><span data-term="revival">3–5 дней</span></td>
+  <td>Разделение клиентов по истории покупок, приоритеты и сценарии повторного обращения.</td><td>Повторные покупки и выручка по отгрузкам.</td>
+</tr>
+<tr data-service="ai">
+  <th scope="row"><a href="ii-avtomatizaciya-biznesa.html">Автоматизация процесса с ИИ</a></th>
+  <td><span data-price="ai">от 30 000 ₽</span><span data-term="ai">4–7 дней</span></td>
+  <td>Пилот для одного процесса, например поиска по регламентам или контроля смен.</td><td>Доля верных ответов на согласованных примерах.</td>
+</tr>
+</tbody></table>
+<details id="custom"><summary>Дополнительные услуги по запросу</summary><p>Цены указаны для оценки бюджета. Итоговую смету согласуем по задаче.</p><table class="rates"><thead><tr><th>Услуга</th><th>Стоимость и срок</th><th>Что входит</th><th>Как проверяем</th></tr></thead><tbody>
+<tr data-service="website">
+  <th scope="row">Сайт под ключ</th>
+  <td><span data-price="website">25 000–60 000 ₽</span><span data-term="website">2–4 дня</span></td>
+  <td>Посадочная страница для поиска и Директа с формой обращения.</td><td>Критерии приёмки согласуем перед началом работ.</td>
+</tr>
+<tr data-service="calculator">
+  <th scope="row">Калькулятор для бизнеса</th>
+  <td><span data-price="calculator">15 000–35 000 ₽</span><span data-term="calculator">по согласованию</span></td>
+  <td>Расчёт стоимости партии, расхода материалов или работ по вашим формулам.</td><td>Критерии приёмки согласуем перед началом работ.</td>
+</tr>
+<tr data-service="messages">
+  <th scope="row">Заявки из Телеграма и Макса</th>
+  <td><span data-price="messages">12 000–25 000 ₽</span><span data-term="messages">по согласованию</span></td>
+  <td>Витрина услуг, выбор времени и запись через два мессенджера.</td><td>Критерии приёмки согласуем перед началом работ.</td>
+</tr>
+<tr data-service="research">
+  <th scope="row">Поиск компаний для отдела продаж</th>
+  <td><span data-price="research">10 000–25 000 ₽</span><span data-term="research">по согласованию</span></td>
+  <td>Подбор компаний по региону и отрасли с анализом открытых сайтов.</td><td>Критерии приёмки согласуем перед началом работ.</td>
+</tr>
+<tr data-service="avito">
+  <th scope="row">Оформление объявлений на Авито</th>
+  <td><span data-price="avito">10 000–20 000 ₽</span><span data-term="avito">по согласованию</span></td>
+  <td>Заголовки, описания, обложки и структура предложений.</td><td>Критерии приёмки согласуем перед началом работ.</td>
+</tr>
+<tr data-service="smm">
+  <th scope="row">Упаковка и ведение ВК, Авито и Телеграма</th>
+  <td><span data-price="smm">15 000–30 000 ₽ в месяц</span><span data-term="smm">по согласованию</span></td>
+  <td>Оформление сообщества, контент-план, посты, клипы и перелив заявок в калькулятор.</td><td>Критерии приёмки согласуем перед началом работ.</td>
+</tr>
+<tr data-service="maps">
+  <th scope="row">Яндекс Карты и 2ГИС</th>
+  <td><span data-price="maps">10 000–15 000 ₽</span><span data-term="maps">по согласованию</span></td>
+  <td>Рубрики, цены, фотографии и ссылки с метками переходов.</td><td>Критерии приёмки согласуем перед началом работ.</td>
+</tr>
+<tr data-service="security">
+  <th scope="row">Аудит защиты сайта</th>
+  <td><span data-price="security">10 000–20 000 ₽</span><span data-term="security">по согласованию</span></td>
+  <td>Проверка настроек доступа, обработки данных и конфигурации сервера.</td><td>Критерии приёмки согласуем перед началом работ.</td>
+</tr>
+<tr data-service="reports">
+  <th scope="row">Автоматизация таблиц и отчётов</th>
+  <td><span data-price="reports">10 000–25 000 ₽</span><span data-term="reports">по согласованию</span></td>
+  <td>Сбор обращений, сводки продаж и отчёты для руководителя.</td><td>Критерии приёмки согласуем перед началом работ.</td>
+</tr>
+<tr data-service="monitor">
+  <th scope="row">Мониторинг поиска и упоминаний в ИИ</th>
+  <td><span data-price="monitor">10 000–20 000 ₽ в месяц</span><span data-term="monitor">по согласованию</span></td>
+  <td>Два отчёта в месяц по поиску, переходам и упоминаниям компании.</td><td>Критерии приёмки согласуем перед началом работ.</td>
+</tr>
+<tr data-service="video">
+  <th scope="row">Короткие анимационные ролики</th>
+  <td><span data-price="video">8 000–20 000 ₽ за пакет</span><span data-term="video">по согласованию</span></td>
+  <td>Серия роликов с озвучкой для продвижения продукта или канала.</td><td>Критерии приёмки согласуем перед началом работ.</td>
+</tr>
+</tbody></table></details>
+</section>
 <section class="block" id="cases"><h2>Инженерные стенды<sup>03</sup></h2>
-<a class="line-link " href="geo-diff-lab.html"><span class="code-no">01</span><h3>Инспектор SEO + GEO</h3><p>Сравните код двух версий каталога. Посмотрите, какие данные извлекает краулер после каждой правки.</p><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5H19V18"/></svg></a>
+<a class="line-link " href="geo-diff-lab.html"><span class="code-no">01</span><h3>Инспектор SEO + GEO</h3><p>Сравните код двух версий каталога. Посмотрите, какие данные извлекает поисковый робот после каждой правки.</p><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5H19V18"/></svg></a>
 <a class="line-link " href="revival.html"><span class="code-no">02</span><h3>Реактивация клиентской базы</h3><p>Загрузите CSV, задайте пороги отбора и оцените выручку от повторных заказов.</p><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5H19V18"/></svg></a>
-<a class="line-link " href="horeca-ai.html"><span class="code-no">03</span><h3>HoReCa AI Suite</h3><p>Найдите смену с ростом жалоб, разберите звонок по таймкодам и проверьте ответ по регламенту.</p><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5H19V18"/></svg></a></section>
-<section class="block" id="services"><h2>Услуги<sup>03</sup></h2>
-<a class="line-link service" href="geo-ekaterinburg.html"><span class="code-no">01</span><h3>Аудит и внедрение SEO + GEO</h3><p>Подготовим разметку за 2–3 дня. После внедрения сравним результаты двух проверок.</p><span class="numbers">от 15 000 ₽</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5H19V18"/></svg></a>
-<a class="line-link service" href="ii-avtomatizaciya-biznesa.html"><span class="code-no">02</span><h3>Автоматизация бизнеса</h3><p>Настроим сегментацию базы, проверку звонков или поиск по документам компании.</p><span class="numbers">от 30 000 ₽</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5H19V18"/></svg></a>
-<a class="line-link service" href="vk-mini-apps.html"><span class="code-no">03</span><h3>Мини-приложения ВКонтакте</h3><p>Соберём каталог с расчётом цены и передадим заявку из сообщества менеджеру.</p><span class="numbers">от 15 000 ₽</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5H19V18"/></svg></a></section>
-<section class="block" id="faq"><h2>Частые вопросы</h2><details class="qa"><summary>Что означают высокие баллы SEO и GEO?</summary><p>Они показывают, какие технические требования выполняет главная страница. Частоту упоминаний компании в ответах ИИ нужно измерять отдельно по конкретным запросам.</p></details><details class="qa"><summary>Что понадобится для проверки?</summary><p>Публичный домен и город, в котором работает компания. Доступ к системе управления сайтом не требуется.</p></details><details class="qa"><summary>Как устроена работа с агентствами?</summary><p>Агентство ведёт проект и общается с заказчиком. Мы согласуем объём работ, подготовим изменения и передадим отчёт для проверки.</p></details><details class="qa"><summary>Как оформляется заказ?</summary><p>Автор проекта Арсений Буйнаков работает с 2025 года. До начала работ согласуем смету и сроки. Предоплата составляет 50%, остаток оплачивается после сдачи. После оплаты выдаём чек самозанятого.</p></details></section>
+<a class="line-link " href="horeca-ai.html"><span class="code-no">03</span><h3>Контроль смен в ресторане</h3><p>Найдите смену с ростом жалоб, разберите звонок по записи и проверьте ответ по регламенту.</p><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5H19V18"/></svg></a></section>
+<section class="block" id="faq"><h2>Частые вопросы</h2>
+<div class="qa"><h3>Что покажет бесплатная проверка сайта?</h3><p class="faq-answer" id="answer-1">Вы получите две оценки главной страницы и список технических замечаний. Первая оценка показывает, могут ли поисковые системы найти и разобрать страницу. Вторая помогает понять, какие сведения о компании доступны нейросетям. В отчёте можно посмотреть каждый критерий и выбрать, что исправить в первую очередь.</p></div>
+<div class="qa"><h3>Как проверить, упоминают ли компанию Алиса и ChatGPT?</h3><p class="faq-answer" id="answer-2">Составьте список вопросов покупателей и задайте их каждому сервису с указанием города. Запишите дату, текст запроса, упомянутые компании и ссылки на источники. Повторите проверку после обновления сайта на тех же вопросах. Упоминания бренда, ссылки на сайт и обращения из нейросетей считайте отдельно.</p></div>
+<div class="qa"><h3>Что выбрать, если посетители приходят, но не оставляют заявки?</h3><p class="faq-answer" id="answer-3">Начните с аудита пути покупателя. Пришлите ссылку на страницу и пример запроса или объявления, по которому к вам приходят. Мы пройдём путь с телефона, проверим условия заказа и отправку формы, затем сопоставим действия посетителей с тем, какие обращения действительно получил менеджер.</p></div>
+<div class="qa"><h3>Как оформить заказ в студии?</h3><p class="faq-answer" id="answer-4">Напишите Арсению Буйнакову в Телеграм, приложите ссылку на сайт или сообщество и опишите, как сейчас принимаете заказы. До начала работы согласуем состав проекта, срок, стоимость и способ проверки результата. Предоплата составляет 50%, остаток оплачивается после сдачи. После оплаты вы получите чек самозанятого.</p></div>
+</section><section class="block next-step">
+  <div><h2>Обсудим вашу задачу</h2><p>Пришлите ссылку на сайт или сообщество и опишите, что должен сделать клиент.</p></div>
+  <a class="action" href="https://t.me/Arsuxajayz">Написать Арсению ↗</a>
+</section>
 </main>
 <footer class="foot"><div class="wrap">
-  <div class="identity"><a class="brand" href="./"><img src="mark.svg" width="34" height="34" alt="Знак Bolshoi Studio" aria-hidden="true">Bolshoi Studio</a><span>Арсений Буйнаков · Екатеринбург</span><a class="textlink" href="https://t.me/Arsuxajayz">Телеграм @Arsuxajayz</a></div>
+  <div class="identity"><a class="brand" href="./"><img src="mark.svg" width="34" height="34" alt="Знак Bolshoi Studio" aria-hidden="true">Bolshoi Studio</a><span>Арсений Буйнаков · Екатеринбург</span><span>Пн–Сб 10:00–20:00 МСК</span><a class="textlink" href="https://t.me/Arsuxajayz">Телеграм @Arsuxajayz</a><a class="textlink" href="tel:+79961765595">+7 996 176-55-95</a><a class="textlink" href="mailto:arsbuinakov@gmail.com">arsbuinakov@gmail.com</a></div>
   <nav aria-label="Услуги"><strong>Услуги</strong>
     <a href="geo-ekaterinburg.html">SEO и GEO в Екатеринбурге</a>
     <a href="ii-avtomatizaciya-biznesa.html">Автоматизация бизнеса</a>
-    <a href="vk-mini-apps.html">VK Mini Apps</a><a href="kp.html">Предложение для агентств</a>
+    <a href="vk-mini-apps.html">Мини-приложения ВКонтакте</a>
+    <a href="sxo-audit.html">Аудит конверсии сайта</a>
+    <a href="kp.html">Предложение для агентств</a>
   </nav>
   <nav aria-label="Материалы"><strong>Материалы</strong>
     <a href="proverka-saita-dlya-ii.html">Проверка сайта для ИИ</a>
     <a href="geo-dostavki-ekaterinburg.html">Замер сайтов доставок</a>
-    <a href="./#faq">Частые вопросы</a><a href="llms.txt">llms.txt</a>
+    <a href="./#faq">Частые вопросы</a><a href="services.json">Каталог услуг в JSON</a><a href="llms.txt">Сведения для ИИ</a>
   </nav>
 </div></footer>
 </body>

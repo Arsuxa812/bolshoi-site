@@ -163,3 +163,65 @@ a:hover,summary:hover{color:var(--blue)}
 .offer h3{font-size:20px}.offer p,.offer td{font-size:15px}
 .offer aside{padding:22px}.offer *{print-color-adjust:exact}
 }
+
+/* Search, product pages and the shared catalogue */
+.hero img,.brand img{height:auto}
+.feature,.next-step{display:grid;grid-template-columns:1.35fr 1fr;align-items:center;gap:4%;padding:clamp(22px,4vw,48px);background:#fff6f1;border-radius:12px}
+.feature .service-drawing{width:100%;height:auto}
+.feature p,.next-step p,.routes p{color:var(--muted);font-size:16px}
+.feature h2,.next-step h2,.routes h3{margin:12px 0}
+.feature .inline-links a.action,.inline-links a.action,.inline-links a.action:hover{color:white;text-decoration:none}
+.routes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:32px}
+.routes a{border-top:1px solid var(--line);padding:24px 0}
+.routes a:hover h3{text-decoration:underline;text-underline-offset:4px}
+.routes b{font:700 15px var(--mono);color:var(--blue)}
+.routes b:after{content:" ↗"}
+#directions h2{margin-top:12px}
+.next-step{grid-template-columns:1fr auto;border-top:2px solid var(--blue);background:var(--soft)}
+.next-step h2{margin-top:0}
+.pricing .section-head h2{margin:0}
+.rates{width:100%;border-collapse:collapse;text-align:left;line-height:1.45}
+.rates :is(th,td){padding:18px 20px 18px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.rates thead th{font-weight:500;font-size:14px;color:var(--muted);border-bottom-color:var(--ink)}
+.rates tbody th{width:22%;font-size:17px;letter-spacing:-.02em;color:var(--ink);white-space:normal!important}
+.rates tbody th a{text-decoration:underline;text-underline-offset:4px;text-decoration-color:#cfc6bc}
+.rates tbody th a:hover{text-decoration-color:currentColor}
+.rates td{width:30%;color:var(--muted)}
+.rates td:first-of-type{width:18%}
+.rates [data-price]{display:block;font-weight:700;color:var(--blue);font-variant-numeric:tabular-nums}
+.rates [data-term]{display:block;margin-top:3px}
+#custom{margin-top:16px}
+#custom summary{padding:10px 0;font-weight:bold;font-size:18px}
+.lab-action,.offer .screen-only.action{margin-bottom:26px}
+.qa{display:grid;grid-template-columns:35% 1fr;gap:32px;padding:24px 0}
+.qa p{margin:0;line-height:1.6}
+@media(max-width:940px){
+.routes{grid-template-columns:repeat(2,minmax(0,1fr))}
+.rates :is(th,td){padding-right:10px}
+.rates tbody th{font-size:16px}
+}
+@media(max-width:800px){
+.mast .contact{display:none}.mast .toggle{margin-left:auto}
+.qa,.next-step,.feature{grid-template-columns:1fr;gap:14px}
+.feature .service-drawing{max-width:330px;justify-self:center}
+.pricing .rates,.pricing .rates tbody{display:block}
+.pricing .rates thead{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+.pricing .rates tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;padding:18px 0;border-top:1px solid var(--line)}
+.pricing .rates tr :is(td,th){border:0;width:auto;padding:0;grid-column:1/-1;white-space:normal}
+.pricing .rates tr th{grid-column:1;font-size:17px}
+.pricing .rates tr td:first-of-type{grid-column:2;max-width:136px;text-align:right}
+.pricing .rates tr td:last-child:before{content:"Проверка · ";color:var(--ink);font-weight:bold}
+}
+@media(max-width:640px){
+.hero{display:block;padding:28px 0 22px}
+.hero img{display:none}
+.routes{grid-template-columns:1fr}
+.routes a{padding:18px 0}
+.routes h3{margin:6px 0}
+.intro+.audit{margin-top:24px}
+.audit .section-head{gap:4px 12px}
+.block.next-step h2{font-size:26px}
+.next-step a.action{padding:12px 8px}
+.offer .action{padding:10px 12px}
+}
+@media print{.screen-only,.offer .screen-only.action{display:none!important}}
